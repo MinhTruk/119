@@ -74,11 +74,11 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- motion ---------- */
 .anim{opacity:0}
-@keyframes rise{from{opacity:0;transform:translate3d(0,28px,-50px) rotateX(8deg)}to{opacity:1;transform:none}}
-@keyframes fadeIn{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(.94) translateZ(-30px) rotateY(6deg)}to{opacity:1;transform:none}}
-@keyframes growX{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-@keyframes growY{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes rise{from{opacity:0;transform:translate3d(0,32px,-60px) rotateX(10deg) rotateY(-4deg)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0;transform:translate3d(0,10px,-24px) rotateX(4deg)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.92) translateZ(-40px) rotateY(8deg) rotateX(4deg)}to{opacity:1;transform:none}}
+@keyframes growX{from{transform:scaleX(0) translateZ(-18px) rotateY(-6deg)}to{transform:scaleX(1) translateZ(0) rotateY(0)}}
+@keyframes growY{from{transform:scaleY(0) translateZ(-18px) rotateX(6deg)}to{transform:scaleY(1) translateZ(0) rotateX(0)}}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes flipIn{from{opacity:0;transform:perspective(900px) rotateY(-70deg) translateZ(-80px)}to{opacity:1;transform:none}}
 @keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
@@ -93,7 +93,7 @@ a{color:inherit;text-decoration:none}
 .bar-cat{font-size:19px;color:var(--navy);line-height:1.2;padding-right:12px}
 .bar-track{height:34px;background:#F3F5F9;border-radius:3px;overflow:hidden}
 .bar-fill{display:block;width:var(--w);height:100%;transform-origin:left center;transform:scaleX(0);
-  background:var(--blue);border-radius:3px}
+  background:var(--blue);border-radius:3px;transform-style:preserve-3d}
 .bar-fill.navy{background:var(--navy)}
 .bar-fill.red{background:var(--red)}
 .bar-val{font-size:19px;font-weight:700;text-align:right;color:var(--blue);font-variant-numeric:tabular-nums}
@@ -103,7 +103,7 @@ a{color:inherit;text-decoration:none}
 
 .cols{position:absolute;display:flex;align-items:flex-end;gap:70px;height:230px}
 .col{width:96px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;position:relative}
-.col-fill{width:100%;background:var(--red);transform-origin:bottom center;transform:scaleY(0);border-radius:2px 2px 0 0}
+.col-fill{width:100%;background:var(--red);transform-origin:bottom center;transform:scaleY(0);border-radius:2px 2px 0 0;transform-style:preserve-3d}
 .slide.run .col-fill{animation:growY .8s var(--ease-out) var(--d,420ms) both}
 .col-cap{position:absolute;bottom:-34px;left:0;width:96px;text-align:center;font-size:19px;color:var(--navy)}
 .col-val{width:100%;text-align:center;font-size:22px;font-weight:700;color:var(--red);margin-bottom:10px}
@@ -113,6 +113,11 @@ a{color:inherit;text-decoration:none}
   box-shadow:0 30px 60px -30px rgba(20,33,61,.55);transform-style:preserve-3d;transition:transform .4s var(--ease-out)}
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion: no-preference){
   .phone:hover{transform:rotateY(-6deg) rotateX(4deg) translateZ(8px)}
+  .vcard:hover{transform:translateY(-3px) rotateX(-2deg) rotateY(2deg) translateZ(6px)}
+  .card.linkable:hover{transform:translateY(-2px) rotateX(-1.5deg) rotateY(1.5deg) translateZ(4px)}
+  .team-role:hover{transform:translateZ(6px) rotateY(2deg)}
+  .debate-card:hover{transform:translateZ(6px) rotateY(-2deg)}
+  .thumb:hover{transform:scale(1.03) translateZ(4px)}
 }
 .phone .screen{position:absolute;inset:11px;border-radius:20px;background:#fff;overflow:hidden}
 .phone .half{position:absolute;top:0;bottom:0;width:50%}
@@ -135,18 +140,21 @@ a{color:inherit;text-decoration:none}
 .conn-r{transform-origin:right center}
 
 /* ---------- cards ---------- */
-.card{position:absolute;background:#fff;border:1px solid var(--hair);border-radius:3px}
+.card{position:absolute;background:#fff;border:1px solid var(--hair);border-radius:3px;transform-style:preserve-3d}
 .soft{background:var(--lblue);border:0}
 .softred{background:var(--lred);border:0}
 .play{position:absolute;width:50px;height:50px;border-radius:50%;background:var(--navy);
   display:grid;place-items:center;transition:transform .2s var(--ease-out)}
 .play::after{content:"";width:0;height:0;border-left:13px solid #fff;border-top:8px solid transparent;
   border-bottom:8px solid transparent;margin-left:4px}
+.card.linkable{transition:transform .28s var(--ease-out),box-shadow .28s var(--ease-out)}
 .card.linkable:hover .play{transform:scale(1.08)}
 .card.linkable:hover .thumb{transform:scale(1.03)}
 .thumb{position:absolute;width:254px;height:143px;object-fit:cover;border-radius:2px;
   transition:transform .35s var(--ease-out);background:#dfe3ea}
-.vcard{position:absolute;background:#fff;border:1px solid var(--hair);overflow:hidden;border-radius:3px}
+.vcard{position:absolute;background:#fff;border:1px solid var(--hair);overflow:hidden;border-radius:3px;transform-style:preserve-3d;transition:transform .28s var(--ease-out),box-shadow .28s var(--ease-out)}
+.team-role,.debate-card,.phone,.thumb,.play,.soc{transform-style:preserve-3d}
+.team-role,.debate-card,.thumb{transition:transform .3s var(--ease-out)}
 .vcard .accent{position:absolute;top:0;left:0;right:0;height:6px;background:var(--blue)}
 .vcard .accent.red{background:var(--red)}
 .rowline{position:absolute;background:var(--hair);width:1px}
@@ -437,7 +445,8 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
 @media (prefers-reduced-motion: reduce){
   #chrome,#thumbs,#peek,#answerflow,.af,.card.anscard,.card.anscard .ans-go{transition:none!important}
   .phone,.phone-icons .soc{transition:none!important;transform:none!important}
-  .phone:hover,.card.anscard:hover{transform:none!important}
+  .phone:hover,.card.anscard:hover,.vcard:hover,.card.linkable:hover,.team-role:hover,.debate-card:hover,.thumb:hover{transform:none!important}
+  .vcard,.card.linkable,.team-role,.debate-card,.thumb{transition:none!important}
   .tw-caret{display:none}
   #framecursor{display:none!important}
 }
