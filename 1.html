@@ -28,10 +28,11 @@ html,body{height:100%;margin:0;overflow:hidden;background:#E2E8F0;
 }
 #stage{position:absolute;left:50%;top:50%;margin:-450px 0 0 -800px;
   width:1600px;height:900px;background:#fff;overflow:hidden;
-  transform-origin:center center;
+  transform-origin:center center;perspective:1800px;transform-style:preserve-3d;
   box-shadow:0 60px 140px -50px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.06)}
 .slide{position:absolute;inset:0;background:#fff;opacity:0;
-  transform:translate3d(var(--tx,0px),var(--ty,0px),0) scale(var(--sc,1));
+  transform:translate3d(var(--tx,0px),var(--ty,0px),var(--tz,0px)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) scale(var(--sc,1));
+  transform-style:preserve-3d
   transition:opacity var(--fdo,var(--fd,440ms)) var(--ease-slide) var(--od,0ms),
              transform var(--fd,600ms) var(--ease-slide) var(--td,0ms);
   pointer-events:none;visibility:hidden;
@@ -73,12 +74,14 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- motion ---------- */
 .anim{opacity:0}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translate3d(0,28px,-50px) rotateX(8deg)}to{opacity:1;transform:none}}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
-@keyframes pop{from{opacity:0;transform:scale(.955)}to{opacity:1;transform:none}}
+@keyframes pop{from{opacity:0;transform:scale(.94) translateZ(-30px) rotateY(6deg)}to{opacity:1;transform:none}}
 @keyframes growX{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes growY{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes flipIn{from{opacity:0;transform:perspective(900px) rotateY(-70deg) translateZ(-80px)}to{opacity:1;transform:none}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
 .slide.run .anim{animation:rise .58s var(--ease-out) var(--d,0ms) both}
 .slide.run .anim.fade{animation:fadeIn .5s var(--ease-out) var(--d,0ms) both}
 .slide.run .anim.pop{animation:pop .5s var(--ease-out) var(--d,0ms) both}
@@ -107,7 +110,10 @@ a{color:inherit;text-decoration:none}
 
 /* ---------- slide 01 cover ---------- */
 .phone{position:absolute;border-radius:28px;background:var(--navy);
-  box-shadow:0 30px 60px -30px rgba(20,33,61,.55)}
+  box-shadow:0 30px 60px -30px rgba(20,33,61,.55);transform-style:preserve-3d;transition:transform .4s var(--ease-out)}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion: no-preference){
+  .phone:hover{transform:rotateY(-6deg) rotateX(4deg) translateZ(8px)}
+}
 .phone .screen{position:absolute;inset:11px;border-radius:20px;background:#fff;overflow:hidden}
 .phone .half{position:absolute;top:0;bottom:0;width:50%}
 .phone .half.l{left:0;background:var(--lblue)}
@@ -116,8 +122,8 @@ a{color:inherit;text-decoration:none}
 .phone .notch{position:absolute;top:6px;left:50%;margin-left:-30px;width:60px;height:6px;border-radius:3px;background:#fff;z-index:3}
 .phone-icons{position:absolute;left:50%;top:50%;width:0;height:0;overflow:visible;opacity:0;transition:opacity .32s var(--ease-out);pointer-events:none;z-index:6}
 .phone-icons.show{opacity:1}
-.phone-icons .soc{position:absolute;left:-28px;top:-28px;width:56px;height:56px;border-radius:12px;display:grid;place-items:center;background:var(--c);overflow:hidden;opacity:0;transform:scale(.4) translate(0,0);transition:opacity .32s var(--ease-out),transform .42s var(--ease-out);box-shadow:0 6px 16px rgba(0,0,0,.18)}
-.phone-icons.show .soc{opacity:1;transform:scale(1) translate(var(--tx,0),var(--ty,0));transition-delay:calc(var(--i)*70ms)}
+.phone-icons .soc{position:absolute;left:-28px;top:-28px;width:56px;height:56px;border-radius:12px;display:grid;place-items:center;background:var(--c);overflow:hidden;opacity:0;transform:scale(.4) translate(0,0) rotateY(-80deg);transition:opacity .32s var(--ease-out),transform .46s var(--ease-out);box-shadow:0 6px 16px rgba(0,0,0,.18);transform-style:preserve-3d;backface-visibility:hidden}
+.phone-icons.show .soc{opacity:1;transform:scale(1) translate(var(--tx,0),var(--ty,0)) rotateY(0deg);transition-delay:calc(var(--i)*70ms)}
 .phone-icons .soc img{position:absolute;inset:6px;width:calc(100%-12px);height:calc(100%-12px);object-fit:contain}
 .phone-icons .soc .soc-fallback{font-size:12px;font-weight:800;color:#fff;text-transform:lowercase;letter-spacing:0}
 .bar-line{position:absolute;height:7px;border-radius:4px}
@@ -346,7 +352,10 @@ body.overview-open #overview{display:block}
 
 .card.anscard{appearance:none;font:inherit;text-align:left;cursor:pointer;padding:0;
   border:1px solid transparent;transition:transform .18s var(--ease-out),box-shadow .22s var(--ease-out),border-color .18s ease}
-.card.anscard:hover{transform:translateY(-3px);box-shadow:0 22px 40px -26px rgba(20,33,61,.45);border-color:#BBD0F8}
+.card.anscard:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(20,33,61,.45);border-color:#BBD0F8;transition:transform .22s var(--ease-out),box-shadow .22s var(--ease-out),border-color .18s ease}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion: no-preference){
+  .card.anscard:hover{transform:translateY(-4px) rotateX(-3deg) rotateY(2deg)}
+}
 .card.anscard:active{transform:translateY(-1px) scale(.995)}
 .card.anscard:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
 .card.anscard .ans-go{position:absolute;right:26px;bottom:18px;font-size:15px;font-weight:700;color:var(--blue);
@@ -427,6 +436,8 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
 
 @media (prefers-reduced-motion: reduce){
   #chrome,#thumbs,#peek,#answerflow,.af,.card.anscard,.card.anscard .ans-go{transition:none!important}
+  .phone,.phone-icons .soc{transition:none!important;transform:none!important}
+  .phone:hover,.card.anscard:hover{transform:none!important}
   .tw-caret{display:none}
   #framecursor{display:none!important}
 }
@@ -1297,11 +1308,11 @@ var navToken = 0, navTimer = 0, flowToken = 0;
    ============================================================ */
 var ZERO = {x:0,y:0,s:1};
 var KIND = {
-  push  :{mode:'cross',out:{x:-1600,y:0,s:1},  in:{x:1600,y:0,s:1}},
-  rise  :{mode:'cross',out:{x:0,y:-900,s:1},   in:{x:0,y:900,s:1}},
-  focus :{mode:'seq',  out:{x:0,y:-22,s:.955}, in:{x:0,y:28,s:1.035}},
-  depth :{mode:'seq',  out:{x:0,y:0,s:1.05},   in:{x:0,y:0,s:.945}},
-  shrink:{mode:'seq',  out:{x:0,y:0,s:.9},     in:{x:0,y:0,s:1.055}}
+  push  :{mode:'cross',out:{x:-1600,y:0,s:1,ry:14},   in:{x:1600,y:0,s:1,ry:-14}},
+  rise  :{mode:'cross',out:{x:0,y:-900,s:1,rx:-10},    in:{x:0,y:900,s:1,rx:10}},
+  focus :{mode:'seq',  out:{x:0,y:-22,s:.955,rx:-6,ry:4}, in:{x:0,y:28,s:1.035,rx:0,ry:0}},
+  depth :{mode:'seq',  out:{x:0,y:0,s:1.05,rx:0,ry:8}, in:{x:0,y:0,s:.945,rx:0,ry:-8}},
+  shrink:{mode:'seq',  out:{x:0,y:0,s:.9,ry:10},       in:{x:0,y:0,s:1.055,ry:-10}}
 };
 /* bảng transition tra cứu hai chiều cho 16 cặp slide liền kề */
 var SCORE = {
@@ -1323,9 +1334,12 @@ var SCORE = {
 };
 
 function setPose(el,p){
-  el.style.setProperty('--tx',p.x+'px');
-  el.style.setProperty('--ty',p.y+'px');
-  el.style.setProperty('--sc',p.s);
+  el.style.setProperty('--tx',(p.x||0)+'px');
+  el.style.setProperty('--ty',(p.y||0)+'px');
+  el.style.setProperty('--tz',(p.tz||0)+'px');
+  el.style.setProperty('--rx',(p.rx||0)+'deg');
+  el.style.setProperty('--ry',(p.ry||0)+'deg');
+  el.style.setProperty('--sc',p.s||1);
 }
 function setDur(el,d,od,td,fdo){
   el.style.setProperty('--fd',(d||0)+'ms');
@@ -1349,8 +1363,8 @@ function spec(from,to,dir){
   var outv=K.out, inv=K.in;
   if(dir<0){
     var t=outv;
-    outv={x:-inv.x,y:-inv.y,s:inv.s};
-    inv={x:-t.x,y:-t.y,s:t.s};
+    outv={x:-inv.x,y:-inv.y,s:inv.s,tz:inv.tz||0,rx:-(inv.rx||0),ry:-(inv.ry||0)};
+    inv={x:-t.x,y:-t.y,s:t.s,tz:t.tz||0,rx:-(t.rx||0),ry:-(t.ry||0)};
   }
   return {mode:K.mode,dOut:s.o,dIn:s.i,out:outv,in:inv,share:s.share,blade:s.blade};
 }
