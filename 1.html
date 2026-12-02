@@ -440,6 +440,26 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
   #hud,#hud button,#bar i,#notes,#notes .ntab{transition:none}
   #blade,#carrier{display:none!important}
 }
+
+/* ---------- dark mode (browser theme) ---------- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --muted: #94A3B8;
+    --hair: rgba(255,255,255,.14);
+    --lblue: rgba(37,99,235,.14);
+    --lred: rgba(239,68,68,.14);
+  }
+  html, body { background: #0A1020; }
+  #viewport { background: radial-gradient(120% 90% at 50% 0%, #13203a 0%, #0A1020 60%, #070b15 100%); }
+  .slide { background: #14213D; color: #E2E8F0; }
+  [style*="color:var(--navy)"] { color: #E2E8F0 !important; }
+  [style*="background:#fff"] { background: rgba(255,255,255,.06) !important; }
+  .card, .vcard { background: rgba(255,255,255,.06) !important; border-color: rgba(255,255,255,.14) !important; }
+  .soft { background: rgba(37,99,235,.12) !important; }
+  .softred { background: rgba(239,68,68,.12) !important; }
+  .bar-track { background: #1E293B !important; }
+  .rule, .rowline { background: rgba(255,255,255,.12) !important; }
+}
 </style>
 </head>
 <body>
