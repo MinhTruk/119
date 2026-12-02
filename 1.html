@@ -108,12 +108,12 @@ a{color:inherit;text-decoration:none}
 .phone .half.r{right:0;background:var(--lred)}
 .phone .split{position:absolute;top:0;bottom:0;left:50%;width:1px;background:var(--hair)}
 .phone .notch{position:absolute;top:6px;left:50%;margin-left:-30px;width:60px;height:6px;border-radius:3px;background:#fff;z-index:3}
-.phone-icons{position:absolute;inset:11px;border-radius:20px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:10px;padding:26px 18px;opacity:0;transform:scale(.85);transition:opacity .32s var(--ease-out),transform .32s var(--ease-out);pointer-events:none;z-index:2;background:rgba(255,255,255,.92)}
-.phone-icons.show{opacity:1;transform:scale(1)}
-.phone-icons .soc{position:relative;border-radius:16px;display:grid;place-items:center;background:var(--c);overflow:hidden;opacity:0;transform:scale(.7);transition:opacity .28s var(--ease-out),transform .28s var(--ease-out)}
-.phone-icons.show .soc{opacity:1;transform:scale(1);transition-delay:calc(var(--i)*90ms)}
-.phone-icons .soc img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8px}
-.phone-icons .soc .soc-fallback{font-size:13px;font-weight:800;color:#fff;text-transform:lowercase;letter-spacing:0}
+.phone-icons{position:absolute;left:50%;top:50%;width:0;height:0;overflow:visible;opacity:0;transition:opacity .32s var(--ease-out);pointer-events:none;z-index:6}
+.phone-icons.show{opacity:1}
+.phone-icons .soc{position:absolute;left:-28px;top:-28px;width:56px;height:56px;border-radius:12px;display:grid;place-items:center;background:var(--c);overflow:hidden;opacity:0;transform:scale(.4) translate(0,0);transition:opacity .32s var(--ease-out),transform .42s var(--ease-out);box-shadow:0 6px 16px rgba(0,0,0,.18)}
+.phone-icons.show .soc{opacity:1;transform:scale(1) translate(var(--tx,0),var(--ty,0));transition-delay:calc(var(--i)*70ms)}
+.phone-icons .soc img{position:absolute;inset:6px;width:calc(100%-12px);height:calc(100%-12px);object-fit:contain}
+.phone-icons .soc .soc-fallback{font-size:12px;font-weight:800;color:#fff;text-transform:lowercase;letter-spacing:0}
 .bar-line{position:absolute;height:7px;border-radius:4px}
 .tick{position:absolute;width:9px;height:9px;border-radius:2px}
 .wire{stroke-dasharray:1;stroke-dashoffset:1}
@@ -373,7 +373,7 @@ body.overview-open #overview{display:block}
 .debate-card{padding:22px 20px 24px;border:1px solid rgba(255,255,255,.14);
   background:rgba(255,255,255,.06);border-radius:14px}
 .debate-card .num{font-size:13px;font-weight:700;letter-spacing:.18em;color:#96B4F5}
-.debate-card .name{margin-top:12px;font-size:28px;font-weight:700;line-height:1.2;color:#fff}
+.debate-card .name{margin-top:14px;font-size:34px;font-weight:700;line-height:1.15;color:#fff}
 .team-role .d{margin-top:7px;font-size:17px;line-height:1.35;color:rgba(255,255,255,.62)}
 
 /* ================= typewriter ================= */
@@ -471,12 +471,12 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
     </div>
     <div class="notch"></div>
     <div class="phone-icons" id="phone-icons" aria-hidden="true">
-      <div class="soc" style="--i:0;--c:#1877F2"><span class="soc-fallback">f</span><img src="https://cdn.simpleicons.org/facebook/ffffff" alt="Facebook" onerror="this.style.display='none'" loading="lazy"></div>
-      <div class="soc" style="--i:1;--c:#E4405F"><span class="soc-fallback">ig</span><img src="https://cdn.simpleicons.org/instagram/ffffff" alt="Instagram" onerror="this.style.display='none'" loading="lazy"></div>
-      <div class="soc" style="--i:2;--c:#000000"><span class="soc-fallback">tt</span><img src="https://cdn.simpleicons.org/tiktok/ffffff" alt="TikTok" onerror="this.style.display='none'" loading="lazy"></div>
-      <div class="soc" style="--i:3;--c:#FF0000"><span class="soc-fallback">yt</span><img src="https://cdn.simpleicons.org/youtube/ffffff" alt="YouTube" onerror="this.style.display='none'" loading="lazy"></div>
-      <div class="soc" style="--i:4;--c:#0068FF"><span class="soc-fallback">Z</span><img src="https://cdn.simpleicons.org/zalo/ffffff" alt="Zalo" onerror="this.style.display='none'" loading="lazy"></div>
-      <div class="soc" style="--i:5;--c:#00B2FF"><span class="soc-fallback">m</span><img src="https://cdn.simpleicons.org/messenger/ffffff" alt="Messenger" onerror="this.style.display='none'" loading="lazy"></div>
+      <div class="soc" style="--i:0;--c:#1877F2;--tx:-150px;--ty:-210px"><span class="soc-fallback">f</span><img src="https://cdn.simpleicons.org/facebook/ffffff" alt="Facebook" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" loading="lazy"></div>
+      <div class="soc" style="--i:1;--c:#E4405F;--tx:150px;--ty:-210px"><span class="soc-fallback">ig</span><img src="https://cdn.simpleicons.org/instagram/ffffff" alt="Instagram" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" loading="lazy"></div>
+      <div class="soc" style="--i:2;--c:#000000;--tx:-190px;--ty:0px"><span class="soc-fallback">tt</span><img src="https://cdn.simpleicons.org/tiktok/ffffff" alt="TikTok" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" loading="lazy"></div>
+      <div class="soc" style="--i:3;--c:#FF0000;--tx:190px;--ty:0px"><span class="soc-fallback">yt</span><img src="https://cdn.simpleicons.org/youtube/ffffff" alt="YouTube" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" loading="lazy"></div>
+      <div class="soc" style="--i:4;--c:#0068FF;--tx:-150px;--ty:210px"><span class="soc-fallback">Z</span><img src="https://cdn.simpleicons.org/zalo/ffffff" alt="Zalo" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" loading="lazy"></div>
+      <div class="soc" style="--i:5;--c:#00B2FF;--tx:150px;--ty:210px"><span class="soc-fallback">m</span><img src="https://cdn.simpleicons.org/messenger/ffffff" alt="Messenger" onload="this.previousElementSibling.style.display='none'" onerror="this.style.display='none'" loading="lazy"></div>
     </div>
   </div>
 
@@ -1143,7 +1143,7 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
 /* Nhập tên thành viên: mỗi vai trò một chuỗi, phân tách bằng dấu phẩy.
    Ví dụ: leader:"Nguyễn Minh Anh, Trần Quốc Bảo". Để trống nếu chưa có. */
 var TEAM_MEMBERS = {
-  slide:        "Kỳ Thư, Minh Trúc, Tuấn",
+  slide:        "Kỳ Thư, Minh Trúc, Nhật Tuấn",
   research:     "Xuân Thắng, Hoàng My, Nhã Tú, Công Tú, Quang Thuận",
   presentation: "Đức Thiện, Nhật Tuấn",
   debate:       "Kỳ Thư, Đức Thiện, Hồng Phấn, Nhật Tuấn"
