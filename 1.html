@@ -225,6 +225,195 @@ body.help-open #help{display:grid}
 }
 @media (max-height:560px){ #hint{display:none} }
 
+/* ================= interactive chrome: toolbar, thumbnails, overview ================= */
+:root{--tb:56px;--rail:208px}
+#chrome{position:fixed;inset:0;z-index:38;pointer-events:none}
+#toolbar{position:absolute;left:0;right:0;top:0;height:var(--tb);display:flex;align-items:center;
+  gap:14px;padding:0 14px 0 18px;pointer-events:auto;
+  background:linear-gradient(180deg,rgba(9,14,28,.97),rgba(9,14,28,.86));
+  border-bottom:1px solid rgba(255,255,255,.1);backdrop-filter:blur(14px)}
+#toolbar .tb-title{font-size:13.5px;font-weight:700;color:#fff;letter-spacing:.01em;margin-right:auto;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#toolbar .tb-count{font-size:12.5px;color:#C9D3E6;letter-spacing:.08em;font-variant-numeric:tabular-nums;
+  padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.07);white-space:nowrap;flex:0 0 auto}
+#toolbar .tb-group{display:flex;align-items:center;gap:6px;flex:0 0 auto}
+#toolbar button{appearance:none;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);
+  color:#DCE5F4;font:inherit;font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:9px;
+  cursor:pointer;transition:background .18s ease,border-color .18s ease,transform .12s var(--ease-out)}
+#toolbar button:hover{background:rgba(255,255,255,.13)}
+#toolbar button:active{transform:scale(.97)}
+#toolbar button:focus-visible{outline:2px solid #7AA2FF;outline-offset:2px}
+#toolbar button:disabled{opacity:.35;cursor:default}
+#toolbar button.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+#toolbar button.primary:hover{background:#1D4FD7}
+#toolbar #tb-prev,#toolbar #tb-next{width:34px;padding:7px 0;font-size:16px;line-height:1;text-align:center}
+#toolbar button[aria-pressed="true"]{background:rgba(37,99,235,.22);border-color:rgba(122,162,255,.55);color:#fff}
+
+#thumbs{position:absolute;left:0;top:var(--tb);bottom:0;width:var(--rail);overflow:auto;pointer-events:auto;
+  padding:12px;background:rgba(9,14,28,.9);border-right:1px solid rgba(255,255,255,.08);
+  transition:transform .3s var(--ease-out),opacity .2s ease}
+body:not(.thumbs-open) #thumbs,body.rail-hidden #thumbs{transform:translateX(-100%);opacity:0;pointer-events:none}
+.thumb-item{display:block;width:100%;margin:0 0 10px;padding:0;border:0;background:transparent;
+  font:inherit;text-align:left;cursor:pointer;border-radius:6px;color:#9FB0CB}
+.thumb-item .tbox{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#fff;
+  border-radius:5px;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.16),
+  0 10px 22px -14px rgba(0,0,0,.9);transition:box-shadow .2s ease,transform .2s var(--ease-out)}
+.thumb-item .tnum{position:absolute;left:7px;top:6px;font-size:9px;font-weight:800;color:#8B93A7;letter-spacing:.1em}
+.thumb-item .ttitle{position:absolute;left:7px;right:7px;top:24px;font-size:11px;line-height:1.22;
+  font-weight:700;color:#14213D;max-height:52px;overflow:hidden}
+.thumb-item .tname{display:block;font-size:11.5px;margin-top:6px;line-height:1.3;color:#9FB0CB}
+.thumb-item:hover .tbox{transform:translateY(-1px);box-shadow:0 0 0 1px rgba(122,162,255,.55),0 14px 26px -14px rgba(0,0,0,.95)}
+.thumb-item:focus-visible{outline:2px solid #7AA2FF;outline-offset:3px}
+.thumb-item[aria-current="true"] .tbox{box-shadow:0 0 0 2px var(--blue),0 16px 28px -14px rgba(37,99,235,.85)}
+.thumb-item[aria-current="true"] .tname{color:#fff}
+
+#peek{position:fixed;left:0;right:0;top:0;height:72px;z-index:36;display:flex;justify-content:center;
+  align-items:flex-start;padding-top:10px;opacity:0;transform:translateY(-8px);pointer-events:none;
+  transition:opacity .22s ease,transform .22s var(--ease-out)}
+body.peek-on #peek{opacity:1;transform:none}
+body.peek-on #peek-count{pointer-events:auto}
+#peek-count{appearance:none;border:1px solid rgba(255,255,255,.2);background:rgba(12,20,36,.9);
+  color:#E7EEFB;font:inherit;font-size:12.5px;letter-spacing:.06em;padding:8px 16px;border-radius:999px;
+  cursor:pointer;backdrop-filter:blur(10px);box-shadow:0 10px 24px -14px rgba(0,0,0,.9)}
+#peek-count:hover{background:rgba(37,99,235,.9);border-color:rgba(122,162,255,.7);color:#fff}
+
+#overview{position:fixed;inset:0;z-index:58;display:none;padding:22px;
+  background:rgba(6,10,20,.72);backdrop-filter:blur(8px)}
+body.overview-open #overview{display:block}
+#overview .ov-sheet{max-width:1180px;margin:0 auto;height:100%;display:flex;flex-direction:column;
+  background:rgba(10,16,32,.97);border:1px solid rgba(255,255,255,.14);border-radius:18px;
+  padding:14px 16px 16px;box-shadow:0 40px 90px -40px rgba(0,0,0,.95)}
+.ov-head{display:flex;align-items:center;gap:12px;padding:2px 4px 12px;border-bottom:1px solid rgba(255,255,255,.1)}
+.ov-head b{font-size:12px;letter-spacing:.18em;color:var(--muted);margin-right:auto}
+.ov-head span{font-size:12.5px;color:#C9D3E6;font-variant-numeric:tabular-nums}
+.ov-head button{appearance:none;border:1px solid rgba(255,255,255,.16);background:transparent;color:#DCE5F4;
+  width:30px;height:30px;border-radius:9px;cursor:pointer;font:inherit;font-size:13px}
+.ov-head button:hover{background:rgba(255,255,255,.12)}
+#ov-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(196px,1fr));gap:12px;
+  overflow:auto;padding:14px 4px 4px;align-content:start}
+#ov-grid .thumb-item{margin:0;width:auto}
+#ov-grid .thumb-item .tname{color:#C9D3E6}
+
+/* ================= answer flow ================= */
+#answerflow{position:absolute;inset:0;z-index:5;opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .34s var(--ease-slide),visibility 0s .34s}
+#answerflow.open{opacity:1;visibility:visible;transition-delay:0s}
+#answerflow .anim{opacity:1}
+.af{position:absolute;inset:0;background:#fff;opacity:0;visibility:hidden;pointer-events:none;
+  transform:translateY(16px);transition:opacity .3s var(--ease-slide),transform .4s var(--ease-slide),visibility 0s .3s}
+.af.active{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition-delay:0s}
+.af .af-h{position:absolute;left:84px;top:188px;width:1180px;margin:0;font-size:52px;font-weight:800;
+  line-height:1.1;letter-spacing:-.02em;color:var(--navy)}
+.af .af-p{position:absolute;left:84px;top:330px;width:1040px;margin:0;font-size:26px;line-height:1.5;color:#2C3A56}
+.af .af-q{position:absolute;left:84px;top:334px;width:1180px;margin:0;padding-left:30px;
+  font-size:42px;font-weight:700;line-height:1.28;color:var(--navy);border-left:6px solid var(--blue)}
+.af .af-copy{position:absolute;left:84px;top:340px;width:1120px;margin:0;font-size:27px;line-height:1.55;color:#2C3A56}
+.af .af-list{position:absolute;left:84px;top:318px;width:1240px;list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.af .af-list li{position:relative;padding-left:30px;font-size:24px;line-height:1.45;color:#2C3A56}
+.af .af-list li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;background:var(--blue)}
+.af .af-list.three li{font-size:25px}
+#answerflow .af-chip{position:absolute;z-index:3;right:84px;top:74px;width:340px;min-height:96px;
+  padding:14px 20px 16px;background:var(--lblue);border-left:7px solid var(--blue);border-radius:3px}
+#answerflow .af-chip-k{font-size:11.5px;font-weight:700;letter-spacing:.16em;color:var(--blue)}
+#answerflow .af-chip-row{display:flex;align-items:baseline;gap:12px;margin-top:6px}
+#answerflow .af-chip-row b{font-size:30px;font-weight:800;color:var(--blue);line-height:1}
+#answerflow .af-chip-row span{font-size:21px;font-weight:700;color:var(--navy);line-height:1.2}
+.af .af-step{position:absolute;right:84px;bottom:58px;font-size:15px;font-weight:700;letter-spacing:.16em;
+  color:var(--muted);font-variant-numeric:tabular-nums}
+.af .af-note{position:absolute;left:84px;bottom:118px;width:900px;margin:0;font-size:16px;line-height:1.45;color:var(--muted)}
+.af .af-rule{position:absolute;left:84px;bottom:96px;width:1432px;height:1px;background:var(--hair)}
+.af .af-foot{position:absolute;left:84px;right:84px;bottom:30px;display:flex;align-items:center;gap:10px}
+.af .af-foot .sp{flex:1}
+.af button{appearance:none;font:inherit;font-size:17px;font-weight:700;padding:13px 22px;border-radius:10px;
+  cursor:pointer;transition:background .18s ease,border-color .18s ease,transform .12s var(--ease-out)}
+.af button:active{transform:scale(.98)}
+.af button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.af .af-next{background:var(--navy);border:1px solid var(--navy);color:#fff}
+.af .af-next:hover{background:#1B2C4F}
+.af .af-back{background:#fff;border:1px solid var(--hair);color:var(--navy)}
+.af .af-back:hover{border-color:#C9D3E6;background:#F7F9FC}
+.af .af-skip{background:transparent;border:1px solid transparent;color:var(--muted);font-weight:600;font-size:15px}
+.af .af-skip:hover{color:var(--navy);background:#F3F5F9}
+
+.card.anscard{appearance:none;font:inherit;text-align:left;cursor:pointer;padding:0;
+  border:1px solid transparent;transition:transform .18s var(--ease-out),box-shadow .22s var(--ease-out),border-color .18s ease}
+.card.anscard:hover{transform:translateY(-3px);box-shadow:0 22px 40px -26px rgba(20,33,61,.45);border-color:#BBD0F8}
+.card.anscard:active{transform:translateY(-1px) scale(.995)}
+.card.anscard:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+.card.anscard .ans-go{position:absolute;right:26px;bottom:18px;font-size:15px;font-weight:700;color:var(--blue);
+  opacity:0;transition:opacity .2s ease,transform .2s var(--ease-out);transform:translateX(-4px)}
+.card.anscard:hover .ans-go,.card.anscard:focus-visible .ans-go{opacity:1;transform:none}
+
+/* ================= frame cursor ================= */
+#framecursor{position:absolute;left:0;top:0;width:1600px;height:900px;z-index:4;pointer-events:none;opacity:0}
+#framecursor path{fill:none;stroke-width:2;stroke-dasharray:1;stroke-dashoffset:1}
+#framecursor circle{fill:var(--blue)}
+
+/* the carrier clones whole elements: keep them visible and un-animated */
+#carrier *{animation:none!important;opacity:1!important;visibility:visible!important}
+#carrier .col-fill,#carrier .bar-fill{transform:none!important}
+#carrier .wire{stroke-dashoffset:0!important}
+#carrier .conn{transform:none!important}
+#carrier .ans-go{opacity:0!important}
+
+/* ================= team grid ================= */
+.team-grid{position:absolute;left:84px;top:244px;width:1432px;display:grid;
+  grid-template-columns:1fr 1fr;column-gap:56px;row-gap:22px}
+.team-role .k{font-size:14px;font-weight:700;letter-spacing:.16em;color:#96B4F5}
+.team-role .n{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:7px;font-size:29px;font-weight:700;
+  line-height:1.24;color:#fff}
+.team-role .n .empty{color:rgba(255,255,255,.34);font-weight:600;font-size:24px}
+.team-role .d{margin-top:7px;font-size:17px;line-height:1.35;color:rgba(255,255,255,.62)}
+
+/* ================= typewriter ================= */
+.tw-caret{display:inline-block;width:3px;height:.92em;margin-left:2px;vertical-align:-.08em;
+  background:var(--blue);animation:twBlink .72s steps(1) infinite}
+@keyframes twBlink{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+
+/* ================= mode switches ================= */
+body.mode-present #chrome,body.mode-present #hud,body.mode-present #hint,body.mode-present #notes{display:none!important}
+body.mode-present #viewport{background:#05080F}
+body.cssfull #viewport{position:fixed;inset:0;z-index:70}
+
+@media (min-width:901px){
+  #notes{left:auto;right:16px;transform:translateX(calc(100% + 28px))}
+  body.notes-open #notes{transform:none}
+}
+@media (max-width:900px){
+  body.thumbs-open #thumbs{display:flex;gap:8px;left:0;right:0;top:auto;bottom:56px;width:auto;height:96px;
+    padding:8px;overflow-x:auto;overflow-y:hidden;border-right:0;border-top:1px solid rgba(255,255,255,.1);
+    transform:none;opacity:1;pointer-events:auto}
+  body.thumbs-open #thumbs .thumb-item{flex:0 0 150px;width:150px;margin:0}
+  body.thumbs-open #thumbs .tname{display:none}
+  body.notes-open #thumbs{display:none}
+  #toolbar{padding:0 8px;gap:4px}
+  #toolbar .tb-title{display:none}
+  #toolbar button{font-size:12px;padding:6px 9px}
+  #toolbar .tb-count{font-size:11.5px;padding:5px 8px}
+  #toolbar #tb-prev,#toolbar #tb-next{width:30px}
+  #overview{padding:8px}
+  .af .af-h{left:40px;top:170px;width:1000px;font-size:46px}
+  #answerflow .af-chip{right:40px;width:300px}
+  .af .af-p,.af .af-copy,.af .af-q,.af .af-list{left:40px;width:1000px}
+  .af .af-foot{left:40px;right:40px}
+  .ov-head{padding-bottom:8px}
+  #ov-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+}
+@media (max-width:900px) and (min-width:601px){
+  body.thumbs-open #thumbs{display:none}
+}
+@media (max-width:480px){
+  #toolbar #tb-prev,#toolbar #tb-next{display:none}
+  #toolbar .tb-count{font-size:11px;padding:4px 7px}
+  #toolbar button{font-size:11px;padding:6px 8px}
+}
+
+@media (prefers-reduced-motion: reduce){
+  #chrome,#thumbs,#peek,#answerflow,.af,.card.anscard,.card.anscard .ans-go{transition:none!important}
+  .tw-caret{display:none}
+  #framecursor{display:none!important}
+}
+
 @media (prefers-reduced-motion: reduce){
   .slide{transition-duration:.14s}
   .slide.run .anim,.slide.run .anim.fade,.slide.run .anim.pop,.slide.run .anim.wide{
@@ -304,21 +493,24 @@ body.help-open #help{display:grid}
     Bạn mở mạng xã hội vì muốn giải trí,<br>hay vì đã thành thói quen?</h1>
   <p class="t p anim muted" style="--d:260ms;left:84px;top:400px;width:960px;font-size:23px">Chọn một dòng đúng nhất với bạn.</p>
 
-  <div class="card soft anim" style="--d:340ms;left:84px;top:474px;width:446px;height:222px">
+  <button type="button" class="card soft anscard anim" data-ans="A" data-no-advance aria-label="Chọn đáp án A: Tôi sử dụng để học tập." style="--d:340ms;left:84px;top:474px;width:446px;height:222px">
     <div style="position:absolute;left:0;right:0;top:0;height:7px;background:var(--blue)"></div>
     <div class="t" style="left:34px;top:60px;font-size:37px;font-weight:800;color:var(--blue)">A</div>
     <div class="t" style="left:34px;top:132px;width:378px;font-size:24px;line-height:1.35">Tôi sử dụng để học tập.</div>
-  </div>
-  <div class="card soft anim" style="--d:420ms;left:562px;top:474px;width:446px;height:222px">
+    <span class="ans-go">Chọn đáp án này →</span>
+  </button>
+  <button type="button" class="card soft anscard anim" data-ans="B" data-no-advance aria-label="Chọn đáp án B: Tôi sử dụng để kết nối và giải trí." style="--d:420ms;left:562px;top:474px;width:446px;height:222px">
     <div style="position:absolute;left:0;right:0;top:0;height:7px;background:var(--blue)"></div>
     <div class="t" style="left:34px;top:60px;font-size:37px;font-weight:800;color:var(--blue)">B</div>
     <div class="t" style="left:34px;top:132px;width:378px;font-size:24px;line-height:1.35">Tôi sử dụng để kết nối và giải trí.</div>
-  </div>
-  <div class="card soft anim" style="--d:500ms;left:1040px;top:474px;width:446px;height:222px">
+    <span class="ans-go">Chọn đáp án này →</span>
+  </button>
+  <button type="button" class="card soft anscard anim" data-ans="C" data-no-advance aria-label="Chọn đáp án C: Đôi lúc tôi không biết mình đang sử dụng vì điều gì." style="--d:500ms;left:1040px;top:474px;width:446px;height:222px">
     <div style="position:absolute;left:0;right:0;top:0;height:7px;background:var(--blue)"></div>
     <div class="t" style="left:34px;top:60px;font-size:37px;font-weight:800;color:var(--blue)">C</div>
     <div class="t" style="left:34px;top:132px;width:378px;font-size:24px;line-height:1.35">Đôi lúc tôi không biết mình đang sử dụng vì điều gì.</div>
-  </div>
+    <span class="ans-go">Chọn đáp án này →</span>
+  </button>
 
   <div class="rule anim" style="--d:600ms;left:84px;top:750px;width:1432px"></div>
   <p class="t mini anim" style="--d:680ms;left:84px;top:770px;width:1200px;font-size:19px">Giơ tay để chọn. Chưa có kết luận ở slide này.</p>
@@ -401,7 +593,7 @@ body.help-open #help{display:grid}
 <!-- ==================================================== 05 BRIGHT SIDE -->
 <section class="slide" data-title="Mặt tích cực">
   <div class="eyebrow anim" style="--d:60ms;top:86px">Mặt tích cực / 04</div>
-  <h1 class="t h1 anim" style="--d:140ms;left:84px;top:122px;width:1020px">Cánh cửa của cơ hội</h1>
+  <h1 class="t h1 anim" data-typewriter data-typewriter-speed="24" style="--d:140ms;left:84px;top:122px;width:1020px">Cánh cửa của cơ hội</h1>
   <p class="t anim" style="--d:220ms;left:1104px;top:139px;width:414px;text-align:right;font-size:19px;line-height:1.35;color:var(--muted)">Bốn lợi ích phổ biến<br>ở người trẻ.</p>
   <div class="rule anim" style="--d:260ms;left:84px;top:252px;width:1432px"></div>
 
@@ -474,7 +666,7 @@ body.help-open #help{display:grid}
 <!-- ==================================================== 07 DARK SIDE -->
 <section class="slide" data-title="Mặt tiêu cực">
   <div class="eyebrow red anim" style="--d:60ms;top:86px">Mặt tiêu cực / 06</div>
-  <h1 class="t h1 anim" style="--d:140ms;left:84px;top:122px;width:1080px">Cái giá của sự kết nối</h1>
+  <h1 class="t h1 anim" data-typewriter data-typewriter-speed="24" style="--d:140ms;left:84px;top:122px;width:1080px">Cái giá của sự kết nối</h1>
   <p class="t anim" style="--d:200ms;left:1152px;top:139px;width:360px;text-align:right;font-size:19px;line-height:1.35;color:var(--muted)">Bốn rủi ro thường gặp<br>ở người trẻ.</p>
   <div class="rule anim" style="--d:240ms;left:84px;top:246px;width:1432px"></div>
 
@@ -787,27 +979,8 @@ body.help-open #help{display:grid}
   <h1 class="t h2 anim" style="--d:140ms;left:84px;top:138px;width:1120px;color:#fff">The people behind this presentation</h1>
   <div class="rule anim" style="--d:220ms;left:84px;top:222px;width:840px;background:rgba(255,255,255,.22)"></div>
 
-  <div class="anim" style="--d:300ms;position:absolute;left:84px;top:252px;font-size:14px;font-weight:700;letter-spacing:.16em;color:#96B4F5">PROJECT LEADER</div>
-  <div class="anim" style="--d:320ms;position:absolute;left:84px;top:282px;font-size:32px;font-weight:700;color:#fff">[Tên thành viên]</div>
-  <div class="anim" style="--d:340ms;position:absolute;left:84px;top:336px;font-size:18px;color:rgba(255,255,255,.62)">Điều phối nội dung và tổng hợp.</div>
-
-  <div class="anim" style="--d:360ms;position:absolute;left:810px;top:252px;font-size:14px;font-weight:700;letter-spacing:.16em;color:#96B4F5">RESEARCH TEAM</div>
-  <div class="anim" style="--d:380ms;position:absolute;left:810px;top:282px;font-size:32px;font-weight:700;color:#fff">[Tên thành viên]</div>
-  <div class="anim" style="--d:400ms;position:absolute;left:810px;top:336px;font-size:18px;color:rgba(255,255,255,.62)">Tìm kiếm số liệu và kiểm chứng nguồn.</div>
-
-  <div class="anim" style="--d:440ms;position:absolute;left:84px;top:422px;font-size:14px;font-weight:700;letter-spacing:.16em;color:#96B4F5">CONTENT TEAM</div>
-  <div class="anim" style="--d:460ms;position:absolute;left:84px;top:452px;font-size:32px;font-weight:700;color:#fff">[Tên thành viên]</div>
-  <div class="anim" style="--d:480ms;position:absolute;left:84px;top:506px;font-size:18px;color:rgba(255,255,255,.62)">Xây dựng lập luận và phản biện.</div>
-
-  <div class="anim" style="--d:500ms;position:absolute;left:810px;top:422px;font-size:14px;font-weight:700;letter-spacing:.16em;color:#96B4F5">DESIGN TEAM</div>
-  <div class="anim" style="--d:520ms;position:absolute;left:810px;top:452px;font-size:32px;font-weight:700;color:#fff">[Tên thành viên]</div>
-  <div class="anim" style="--d:540ms;position:absolute;left:810px;top:506px;font-size:18px;color:rgba(255,255,255,.62)">Thiết kế slide và hình ảnh.</div>
-
-  <div class="anim" style="--d:580ms;position:absolute;left:84px;top:592px;font-size:14px;font-weight:700;letter-spacing:.16em;color:#96B4F5">PRESENTATION TEAM</div>
-  <div class="anim" style="--d:600ms;position:absolute;left:84px;top:622px;font-size:32px;font-weight:700;color:#fff">[Tên thành viên]</div>
-  <div class="anim" style="--d:620ms;position:absolute;left:84px;top:676px;font-size:18px;color:rgba(255,255,255,.62)">Thuyết trình và kết nối nội dung.</div>
-
-  <p class="t mini anim" style="--d:680ms;left:84px;top:810px;width:1080px;font-size:15px;color:rgba(255,255,255,.45)">Thay [Tên thành viên] bằng tên thật trước khi trình bày.</p>
+  <div class="team-grid" id="team-grid"></div>
+  <p class="t mini anim" id="team-hint" style="--d:680ms;left:84px;top:812px;width:1200px;font-size:15px;color:rgba(255,255,255,.45)">Nhập tên trong <b style="color:rgba(255,255,255,.7)">TEAM_MEMBERS</b> ở cuối file, mỗi vai trò một chuỗi phân tách bằng dấu phẩy.</p>
 </section>
 
 <!-- ==================================================== 17 FINAL -->
@@ -828,9 +1001,111 @@ body.help-open #help{display:grid}
   <span class="tick anim fade" style="--d:560ms;left:1114px;top:500px;background:var(--red)"></span>
 </section>
 
+<div id="answerflow" aria-hidden="true">
+  <section class="af" id="af1" aria-label="Bước 1 trên 4: đáp án đã chọn">
+    <div class="eyebrow anim" style="--d:40ms;top:88px">Câu hỏi mở đầu · nhánh đáp án</div>
+    <h1 class="af-h" id="af1-title">Bạn đã chọn một đáp án.</h1>
+    <p class="af-p" id="af1-lead"></p>
+    <div class="af-rule"></div>
+    <p class="af-note">Không có đáp án đúng hay sai ở đây. Cả ba lựa chọn đều là trải nghiệm có thật của người dùng mạng xã hội.</p>
+    <div class="af-foot">
+      <button type="button" class="af-back" data-af="close">Chọn đáp án khác</button>
+      <button type="button" class="af-skip" data-af="skip">Bỏ qua 4 trang đáp án</button>
+      <span class="sp"></span>
+      <button type="button" class="af-next" data-af="next">Tiếp theo</button>
+    </div>
+    <div class="af-step">01 / 04</div>
+  </section>
+
+  <section class="af" id="af2" aria-label="Bước 2 trên 4: gợi ý suy nghĩ">
+    <div class="eyebrow anim" style="--d:40ms;top:88px">Câu hỏi mở đầu · nhánh đáp án</div>
+    <p class="af-q" id="af2-q"></p>
+    <p class="af-note" style="bottom:118px">Một câu hỏi để tự soi lại, không phải để chấm điểm.</p>
+    <div class="af-rule"></div>
+    <div class="af-foot">
+      <button type="button" class="af-back" data-af="back">Quay lại</button>
+      <button type="button" class="af-skip" data-af="skip">Bỏ qua 4 trang đáp án</button>
+      <span class="sp"></span>
+      <button type="button" class="af-next" data-af="next">Tiếp theo</button>
+    </div>
+    <div class="af-step">02 / 04</div>
+  </section>
+
+  <section class="af" id="af3" aria-label="Bước 3 trên 4: giải thích cân bằng">
+    <div class="eyebrow anim" style="--d:40ms;top:88px">Câu hỏi mở đầu · nhánh đáp án</div>
+    <h1 class="af-h" style="font-size:48px">Hai mặt của cùng một lựa chọn</h1>
+    <p class="af-copy" id="af3-copy"></p>
+    <p class="af-note" style="bottom:118px">Nội dung này chỉ dựa trên những gì đã nêu trong bài, không thêm số liệu mới.</p>
+    <div class="af-rule"></div>
+    <div class="af-foot">
+      <button type="button" class="af-back" data-af="back">Quay lại</button>
+      <button type="button" class="af-skip" data-af="skip">Bỏ qua 4 trang đáp án</button>
+      <span class="sp"></span>
+      <button type="button" class="af-next" data-af="next">Tiếp theo</button>
+    </div>
+    <div class="af-step">03 / 04</div>
+  </section>
+
+  <section class="af" id="af4" aria-label="Bước 4 trên 4: kết nối với bài chính">
+    <div class="eyebrow anim" style="--d:40ms;top:88px">Câu hỏi mở đầu · nhánh đáp án</div>
+    <h1 class="af-h" style="font-size:48px">Từ câu trả lời của bạn đến bài chính</h1>
+    <ul class="af-list three">
+      <li>Cả ba lựa chọn đều là trải nghiệm có thể gặp ở người trẻ; không lựa chọn nào là bất thường.</li>
+      <li>Điểm khác biệt nằm ở <b>mục đích</b> khi mở ứng dụng và <b>cách sử dụng</b> sau đó.</li>
+      <li>Môi trường nền tảng — thuật toán, thiết kế, kiểm duyệt — cũng góp phần định hình trải nghiệm.</li>
+    </ul>
+    <p class="af-note" style="bottom:118px">Tiếp theo: bối cảnh sử dụng mạng xã hội của người trẻ Việt Nam.</p>
+    <div class="af-rule"></div>
+    <div class="af-foot">
+      <button type="button" class="af-back" data-af="back">Quay lại</button>
+      <button type="button" class="af-skip" data-af="skip">Bỏ qua 4 trang đáp án</button>
+      <span class="sp"></span>
+      <button type="button" class="af-next" data-af="main">Vào nội dung chính</button>
+    </div>
+    <div class="af-step">04 / 04</div>
+  </section>
+
+  <div class="af-chip" id="af-chip" data-tid="picked" aria-live="polite">
+    <div class="af-chip-k">ĐÁP ÁN ĐÃ CHỌN</div>
+    <div class="af-chip-row"><b id="af-chip-letter">A</b><span id="af-chip-label">Học tập</span></div>
+  </div>
+</div>
+
+<svg id="framecursor" aria-hidden="true" viewBox="0 0 1600 900" preserveAspectRatio="none">
+  <path id="fcpath" pathLength="1" d="M34 34 H1566 V866" stroke="#2563EB"/>
+  <circle id="fcdot" r="5" cx="0" cy="0"/>
+</svg>
 <div id="blade" aria-hidden="true"></div>
 <div id="carrier" aria-hidden="true"></div>
 </div>
+</div>
+
+<div id="chrome">
+  <header id="toolbar">
+    <span class="tb-title">Mạng xã hội là con dao hai lưỡi? — Bài thuyết trình</span>
+    <span class="tb-count" id="tb-count" role="status" aria-live="polite">01 / 17</span>
+    <div class="tb-group">
+      <button id="tb-prev" type="button" aria-label="Slide trước" title="Slide trước (←)">‹</button>
+      <button id="tb-next" type="button" aria-label="Slide sau" title="Slide sau (→)">›</button>
+      <button id="tb-thumbs" type="button" aria-pressed="true" title="Ẩn/hiện danh sách slide">Danh sách</button>
+      <button id="tb-notes" type="button" aria-pressed="false" title="Ghi chú thuyết trình (N)">Ghi chú</button>
+      <button id="tb-present" type="button" class="primary" title="Trình chiếu toàn màn hình (F)">Trình chiếu</button>
+    </div>
+  </header>
+  <aside id="thumbs" aria-label="Danh sách 17 slide"></aside>
+</div>
+
+<div id="peek"><button id="peek-count" type="button" aria-label="Xem nhanh các slide">01 / 17</button></div>
+
+<div id="overview" role="dialog" aria-modal="true" aria-label="Xem nhanh các slide" aria-hidden="true">
+  <div class="ov-sheet">
+    <div class="ov-head">
+      <b>XEM NHANH</b>
+      <span id="ov-count">01 / 17</span>
+      <button id="ov-close" type="button" aria-label="Đóng xem nhanh">✕</button>
+    </div>
+    <div id="ov-grid"></div>
+  </div>
 </div>
 
 <div id="hud">
@@ -875,438 +1150,979 @@ body.help-open #help{display:grid}
 
 <script>
 (function(){
-  'use strict';
+'use strict';
 
-  var stage=document.getElementById('stage');
-  var slides=[].slice.call(document.querySelectorAll('#stage > .slide'));
-  var counter=document.getElementById('counter');
-  var barFill=document.querySelector('#bar i');
-  var blade=document.getElementById('blade');
-  var carrier=document.getElementById('carrier');
-  var notesEl=document.getElementById('notes');
-  var nbody=document.getElementById('nbody');
-  var notesBtn=document.getElementById('notes-btn');
-  var prevBtn=document.getElementById('prev');
-  var nextBtn=document.getElementById('next');
-  var helpEl=document.getElementById('help');
-  var hintEl=document.getElementById('hint');
-  var NOTES={"slides": {"1": "<p>Mở bằng một câu, không mở bằng lời cảm ơn: “Cùng một chiếc điện thoại, cùng một ứng dụng, nhưng hai người có thể bước ra với hai kết quả rất khác nhau. Bài này đi tìm lý do.”</p>\n<p>Chỉ vào hai nhánh trên hình: bên xanh là những gì ta hay kể, bên đỏ là những gì ta hay bỏ qua.</p>", "2": "<p>Đọc câu hỏi, sau đó yêu cầu giơ tay theo ba lựa chọn A, B, C. Đếm nhanh và nói lại kết quả bằng lời: “Khoảng một nửa lớp chọn B.”</p>\n<p>Không bình luận đúng sai. Chỉ nói: “Câu trả lời của lớp mình chính là dữ liệu đầu tiên của buổi này.”</p>\n<p>Nếu lớp im lặng, chuyển sang hỏi một người: “Lần gần nhất bạn mở ứng dụng mà không có lý do là khi nào?”</p>", "3": "<p>Thông điệp: người trẻ Việt Nam đã ở trong môi trường số, đây không còn là chuyện lựa chọn.</p>\n<p>Nói rõ hai biểu đồ đo hai thứ khác nhau. Đây là chỗ dễ bị bắt lỗi nhất và cũng là chỗ thể hiện sự cẩn thận:</p>\n<blockquote>“Bên trái là tỷ lệ dùng Internet, bên phải là tỷ lệ tham gia mạng xã hội. Hai con số này không thay thế nhau được, và tôi không gộp chúng lại.”</blockquote>", "4": "<p>Đây là slide trung tâm của bài. Đi từ trên xuống, không đọc hết cả mười ô.</p>\n<blockquote>“Điểm chung không phải là nền tảng. Điểm chung là cách chúng ta dùng nó. Cùng một thuật toán, cùng một bảng tin, nhưng kết quả khác nhau.”</blockquote>\n<p>Nhấn vào câu dưới cùng: cùng một nền tảng, không phải ai cũng nhận được cùng một kết quả.</p>", "5": "<p>Chọn hai trong bốn ý để nói kỹ, thường là LEARNING và CREATIVITY vì gần với học sinh nhất. Hai ý còn lại nói lướt.</p>\n<p>Ví dụ cụ thể: một nhóm học tập trên mạng giúp giải bài khó hơn là ngồi một mình. Không phóng đại thành “mạng xã hội giúp học giỏi hơn”.</p>", "6": "<p>Đọc ba con số, rồi nói ngay giới hạn:</p>\n<blockquote>“Đây là khảo sát ở Mỹ, thực hiện năm 2024, công bố năm 2025. Tôi dùng nó để nói về xu hướng, không dùng để kết luận về học sinh Việt Nam.”</blockquote>\n<p>Chỉ rõ 34% là mức độ tiếp cận thông tin sức khỏe tinh thần, không phải một kết quả tích cực trực tiếp. Nói câu này trước khi bị hỏi.</p>", "7": "<p>Không dùng hình ảnh gây sốc. Nói bằng cơ chế: so sánh, áp lực công nhận, FOMO.</p>\n<blockquote>“Rủi ro không đến từ một lần dùng. Nó đến từ việc lặp lại mỗi ngày, cho đến khi thành thói quen.”</blockquote>", "8": "<p>Hai biểu đồ của hai nghiên cứu khác nhau. Nói rõ điều đó ngay từ câu đầu:</p>\n<blockquote>“Bên trái là khảo sát ở Mỹ. Bên phải là WHO Europe, gần 280.000 thanh thiếu niên ở 44 quốc gia. Hai mẫu khác nhau, nên tôi không cộng chúng lại thành một kết luận.”</blockquote>\n<p>Kết bằng câu về nhân quả: tương quan không phải nhân quả.</p>", "9": "<p>Chọn chiếu một video, tối đa 60 giây, thường là video VTV7 vì nó mở ra tranh luận đúng chủ đề.</p>\n<p>Nói trước khi bấm phát: “Tôi chiếu một đoạn ngắn, phần còn lại mời các bạn xem sau bằng mã QR hoặc đường link.”</p>\n<p>Nếu không chiếu được, dùng slide như danh sách tài liệu và đọc tiêu đề từng video.</p>", "10": "<p>Trình bày công bằng, không dựng ai làm bia. Ba quan điểm đều có lý:</p>\n<ol><li>Đồng ý: con dao hai lưỡi.</li><li>Không đồng ý: công cụ, trách nhiệm ở người dùng.</li><li>Đồng ý một phần: có hai mặt, nhưng không phải mọi tác động đều từ người dùng.</li></ol>\n<p>Có thể hỏi lớp: “Bạn đứng gần quan điểm nào nhất, và vì sao?” Ghi lại tỷ lệ để dùng ở slide 14.</p>", "11": "<p>Đi theo cấu trúc ba tầng, nói to tên tầng: “Đây là điều họ nói. Đây là chỗ tôi không đồng ý. Đây là bằng chứng.”</p>\n<p>Quan trọng: thừa nhận giới hạn.</p>\n<blockquote>“Với phạm vi này tôi chưa có con số đủ mạnh. Nên đây là lập luận dựa trên cơ chế, không phải kết quả đo. Tôi nói rõ để các bạn biết mức độ chắc chắn.”</blockquote>", "12": "<p>Cùng cấu trúc. Bằng chứng là hai con số Pew, kèm ngay câu giới hạn về mẫu Mỹ.</p>\n<p>Kết: giải pháp không phải tránh xa, mà là năng lực sử dụng.</p>", "13": "<p>Kể hai tình huống như hai câu chuyện ngắn, không đọc chữ.</p>\n<p>Nhấn mạnh đây là ví dụ minh hoạ, không phải sự kiện có thật và không dựa trên một cá nhân cụ thể.</p>\n<p>Dừng ở câu hỏi lớn và cho lớp 20 giây im lặng. Im lặng ở đây là một phần của bài nói.</p>", "14": "<p>Thông điệp: trách nhiệm chia ba, không đẩy hết cho cá nhân.</p>\n<blockquote>“Nếu chỉ dạy học sinh tự bảo vệ, ta đang bắt người yếu nhất gánh phần khó nhất. Nền tảng cũng phải làm phần của mình.”</blockquote>", "15": "<p>Không đọc hết. Nói: “Bốn nguồn, bốn mã QR, mời các bạn quét nếu muốn kiểm tra lại.”</p>\n<p>Nếu bị hỏi về độ tin cậy, mời quét mã ngay tại chỗ. Đây là điểm mạnh của bài.</p>", "16": "<p>Giới thiệu ngắn từng người và phần việc. Không đọc tiểu sử.</p>", "17": "<p>Đọc chậm, rồi im lặng hai giây.</p>\n<blockquote>“Công nghệ không quyết định tương lai của bạn. Cách bạn sử dụng nó thì có thể.” “Vậy ai đang cầm con dao?”</blockquote>\n<p>Kết bằng câu hỏi mở, không thêm lời cảm ơn dài. Chỉ “Cảm ơn các bạn đã lắng nghe” và dừng.</p>"}, "general": "<p>Ghi chú thuyết trình cho 17 slide. Tổng thời lượng dự kiến 18 đến 20 phút, chưa tính phần hỏi đáp.</p>\n<h2>Nguyên tắc chung khi nói</h2>\n<ul><li>Không kết luận sớm rằng mạng xã hội tốt hay xấu. Sự cân bằng là nội dung, không phải cách nói giảm.</li><li>Mỗi lần nêu số liệu, nói kèm ba thông tin: ai khảo sát, khảo sát ở đâu, năm nào. Đây là điểm khiến bài nói đáng tin.</li><li>Khi bị hỏi dồn, quay về cấu trúc: lợi ích, rủi ro, trách nhiệm chia cho ba lớp.</li><li>Không đọc nguyên văn chữ trên slide. Slide giữ con số và từ khoá, người nói giữ lời.</li></ul>\n<h2>Điều cần điền trước khi trình bày</h2>\n<ol><li>Slide 01: tên nhóm, lớp, ngày trình bày.</li><li>Slide 16: thay toàn bộ <code>[Tên thành viên]</code> bằng tên thật, sửa lại số thành viên và vai trò nếu nhóm không đủ năm người.</li></ol>\n<h2>Chuẩn bị cho phần hỏi đáp</h2>\n<p><strong>“Số liệu Mỹ thì liên quan gì đến Việt Nam?”</strong> Dùng để nói về xu hướng và cơ chế, không để kết luận về hành vi người Việt. Số liệu Việt Nam có ở slide 03, nhưng chỉ đo mức độ tiếp cận, chưa đo tác động.</p>\n<p><strong>“Vậy mạng xã hội tốt hay xấu?”</strong> Cả hai, tuỳ cách dùng và tuỳ thiết kế nền tảng. Bài này không chọn sẵn đáp án, nhưng có nêu ba lớp trách nhiệm.</p>\n<p><strong>“Có nên cấm học sinh dùng mạng xã hội?”</strong> Cấm không tạo ra năng lực sử dụng an toàn. Video VTV7 ở slide 09 tranh luận đúng câu này, có thể dẫn lại.</p>\n<p><strong>“Thuật toán gây hại, có bằng chứng không?”</strong> Slide 11 nói rõ: với phạm vi bài này, đó là lập luận dựa trên cơ chế, chưa có con số đủ mạnh. Không nói quá.</p>\n<p><strong>“Số 34% nghĩa là gì?”</strong> Là tỷ lệ ít nhất đôi khi tìm kiếm thông tin sức khỏe tinh thần qua mạng xã hội. Đây là tiếp cận thông tin, không phải kết quả tích cực.</p>\n<h2>Phân bổ thời gian</h2>\n<table><thead><tr><th>Phần</th><th>Slide</th><th>Phút</th></tr></thead><tbody><tr><td>Mở đầu</td><td>01–02</td><td>2</td></tr><tr><td>Bối cảnh và sơ đồ</td><td>03–04</td><td>3</td></tr><tr><td>Hai mặt</td><td>05–08</td><td>6</td></tr><tr><td>Video</td><td>09</td><td>2</td></tr><tr><td>Tranh luận và phản biện</td><td>10–12</td><td>5</td></tr><tr><td>Tình huống và giải pháp</td><td>13–14</td><td>4</td></tr><tr><td>Nguồn, nhóm, kết</td><td>15–17</td><td>2,5</td></tr></tbody></table>\n<p>Nếu bị cắt thời gian, bỏ slide 05 hoặc 07 xuống còn hai ý, không bỏ slide 10 đến 12 vì đó là phần tranh biện.</p>"};
-  var ntab='slide';
-  var idx=-1, busy=false, fitT=0, idleT=0, shareTimer=0;
+/* ============================================================
+   0. CẤU HÌNH
+   ============================================================ */
 
-  var MQ=(window.matchMedia)?window.matchMedia('(prefers-reduced-motion: reduce)'):{matches:false};
+/* Nhập tên thành viên: mỗi vai trò một chuỗi, phân tách bằng dấu phẩy.
+   Ví dụ: leader:"Nguyễn Minh Anh, Trần Quốc Bảo". Để trống nếu chưa có. */
+var TEAM_MEMBERS = {
+  leader:       "",
+  research:     "",
+  content:      "",
+  design:       "",
+  presentation: ""
+};
+var TEAM_ROLES = [
+  {key:'leader',       label:'PROJECT LEADER',    note:'Điều phối nội dung và tổng hợp.'},
+  {key:'research',     label:'RESEARCH TEAM',     note:'Tìm kiếm số liệu và kiểm chứng nguồn.'},
+  {key:'content',      label:'CONTENT TEAM',      note:'Xây dựng lập luận và phản biện.'},
+  {key:'design',       label:'DESIGN TEAM',       note:'Thiết kế slide và hình ảnh.'},
+  {key:'presentation', label:'PRESENTATION TEAM', note:'Thuyết trình và kết nối nội dung.'}
+];
 
-  /* ---------------- transition score ---------------- */
-  var ZERO={x:0,y:0,s:1};
-
-  var KIND={
-    push  :{mode:'cross',out:{x:-1600,y:0,s:1},  in:{x:1600,y:0,s:1}},
-    rise  :{mode:'cross',out:{x:0,y:-900,s:1},   in:{x:0,y:900,s:1}},
-    focus :{mode:'seq',  out:{x:0,y:-22,s:.955}, in:{x:0,y:28,s:1.035}},
-    depth :{mode:'seq',  out:{x:0,y:0,s:1.05},   in:{x:0,y:0,s:.945}},
-    shrink:{mode:'seq',  out:{x:0,y:0,s:.9},     in:{x:0,y:0,s:1.055}}
-  };
-
-  var SCORE={
-    '1-2'  :{k:'focus', o:360,i:560,blade:{y:312,c:'blue'}},
-    '2-3'  :{k:'push',  o:540,i:540},
-    '3-4'  :{k:'depth', o:320,i:540},
-    '4-5'  :{k:'push',  o:560,i:560,share:['pos','learn'],blade:{y:252,c:'blue'}},
-    '5-6'  :{k:'push',  o:520,i:520},
-    '6-7'  :{k:'focus', o:340,i:540,blade:{y:246,c:'red'}},
-    '7-8'  :{k:'push',  o:520,i:520},
-    '8-9'  :{k:'shrink',o:380,i:580,share:['col2022','accent1'],blade:{y:196,c:'navy'}},
-    '9-10' :{k:'push',  o:560,i:560,blade:{y:240,c:'navy'}},
-    '10-11':{k:'rise',  o:540,i:540},
-    '11-12':{k:'push',  o:480,i:480},
-    '12-13':{k:'depth', o:340,i:560},
-    '13-14':{k:'push',  o:560,i:560,share:['qbar','sharebar'],blade:{y:192,c:'blue'}},
-    '14-15':{k:'push',  o:520,i:520},
-    '15-16':{k:'focus', o:340,i:540},
-    '16-17':{k:'depth', o:520,i:820,blade:{y:552,c:'blue'}}
-  };
-
-  function wait(ms){ return new Promise(function(r){ setTimeout(r,ms||0); }); }
-  function pad(n){ return (n<10?'0':'')+n; }
-
-  function setPose(el,p){
-    el.style.setProperty('--tx',p.x+'px');
-    el.style.setProperty('--ty',p.y+'px');
-    el.style.setProperty('--sc',p.s);
+var ANSWERS = {
+  A:{
+    letter:'A', short:'Học tập',
+    title:'Bạn chọn: dùng mạng xã hội để học tập.',
+    lead:'Một mục đích rõ ràng. Điều đáng xem tiếp là nguồn học liệu bạn dùng và cách bạn kiểm chứng những gì mình đọc được.',
+    ask:'Nguồn nội dung bạn dùng để học có đáng tin cậy và giúp bạn hiểu sâu hơn không?',
+    balance:'Mạng xã hội có thể mở rộng cơ hội học tập, chia sẻ tài liệu và tiếp cận cộng đồng. Hiệu quả còn phụ thuộc vào việc chọn lọc nội dung và kiểm chứng nguồn.'
+  },
+  B:{
+    letter:'B', short:'Kết nối và giải trí',
+    title:'Bạn chọn: dùng mạng xã hội để kết nối và giải trí.',
+    lead:'Một nhu cầu bình thường. Điều đáng xem tiếp là bạn có đang chủ động chọn nội dung, hay bị cuốn theo bảng tin được đề xuất.',
+    ask:'Bạn đang chủ động kết nối và giải trí, hay đôi khi bị cuốn theo bảng tin?',
+    balance:'Kết nối và giải trí là nhu cầu bình thường. Cần phân biệt việc sử dụng có chủ đích với việc lướt kéo dài ngoài dự định.'
+  },
+  C:{
+    letter:'C', short:'Không rõ mục đích',
+    title:'Bạn chọn: đôi lúc không biết mình mở ứng dụng để làm gì.',
+    lead:'Một quan sát trung thực. Điều đáng xem tiếp là thói quen mở ứng dụng của bạn được hình thành từ đâu.',
+    ask:'Trước khi mở ứng dụng, bạn có thường biết mình đang tìm kiếm điều gì không?',
+    balance:'Đôi khi mở ứng dụng theo thói quen không đồng nghĩa với điều gì bất thường. Đây là cơ hội để nhận diện mục đích, tác nhân khiến mình mở ứng dụng và cách chủ động điều chỉnh.'
   }
-  function setDur(el,d,od,td,fdo){
-    el.style.setProperty('--fd',(d||0)+'ms');
-    el.style.setProperty('--od',(od||0)+'ms');
-    el.style.setProperty('--td',(td||0)+'ms');
-    el.style.setProperty('--fdo',(fdo===undefined?(d||0):fdo)+'ms');
-  }
+};
 
-  /* waits for real animation completion, with a bounded safety cap */
-  function settle(el,cap){
-    var list=[];
-    if(el.getAnimations){ try{ list=el.getAnimations(); }catch(e){ list=[]; } }
-    if(!list.length) return wait(cap?Math.min(cap,60):0);
-    var all=Promise.all(list.map(function(a){
-      return (a.finished)?a.finished.catch(function(){}):Promise.resolve();
-    }));
-    return Promise.race([all,wait((cap||0)+140)]);
-  }
-
-  /* waits for one transitioned property only (the exit transform), bounded */
-  function settleProp(el,prop,cap){
-    var list=[];
-    if(el.getAnimations){ try{ list=el.getAnimations(); }catch(e){ list=[]; } }
-    list=list.filter(function(a){ return a.transitionProperty===prop; });
-    if(!list.length) return wait(cap?Math.min(cap,60):0);
-    var all=Promise.all(list.map(function(a){
-      return (a.finished)?a.finished.catch(function(){}):Promise.resolve();
-    }));
-    return Promise.race([all,wait((cap||0)+140)]);
-  }
-
-  function spec(from,to,dir){
-    var a=Math.min(from,to)+1, b=Math.max(from,to)+1;
-    var s=SCORE[a+'-'+b]||{k:'push',o:540,i:540};
-    var K=KIND[s.k]||KIND.push;
-    var outv=K.out, inv=K.in;
-    if(dir<0){
-      var t=outv;
-      outv={x:-inv.x,y:-inv.y,s:inv.s};
-      inv={x:-t.x,y:-t.y,s:t.s};
+/* ============================================================
+   1. TIỆN ÍCH
+   ============================================================ */
+function $(id){ return document.getElementById(id); }
+function wait(ms){ return new Promise(function(r){ setTimeout(r, ms||0); }); }
+function pad(n){ return (n<10?'0':'')+n; }
+function clamp(n,a,b){ return Math.max(a, Math.min(b, n)); }
+function graphemes(s){
+  try{
+    if(window.Intl && Intl.Segmenter){
+      var seg = new Intl.Segmenter('vi',{granularity:'grapheme'});
+      var out = [];
+      for(var it=seg.segment(s), r=it.next(); !r.done; r=it.next()) out.push(r.value.segment);
+      return out;
     }
-    return {mode:K.mode,dOut:s.o,dIn:s.i,out:outv,in:inv,share:s.share,blade:s.blade};
+  }catch(e){}
+  return Array.from ? Array.from(s) : s.split('');
+}
+
+var stage   = $('stage');
+var slides  = [].slice.call(document.querySelectorAll('#stage > .slide'));
+var counter = $('counter');
+var barFill = document.querySelector('#bar i');
+var blade   = $('blade');
+var carrier = $('carrier');
+var notesEl = $('notes');
+var nbody   = $('nbody');
+var helpEl  = $('help');
+var hintEl  = $('hint');
+var flowEl  = $('answerflow');
+var NOTES   = {"slides": {"1": "<p>Mở bằng một câu, không mở bằng lời cảm ơn: “Cùng một chiếc điện thoại, cùng một ứng dụng, nhưng hai người có thể bước ra với hai kết quả rất khác nhau. Bài này đi tìm lý do.”</p>\n<p>Chỉ vào hai nhánh trên hình: bên xanh là những gì ta hay kể, bên đỏ là những gì ta hay bỏ qua.</p>", "2": "<p>Đọc câu hỏi, sau đó yêu cầu giơ tay theo ba lựa chọn A, B, C. Đếm nhanh và nói lại kết quả bằng lời: “Khoảng một nửa lớp chọn B.”</p>\n<p>Không bình luận đúng sai. Chỉ nói: “Câu trả lời của lớp mình chính là dữ liệu đầu tiên của buổi này.”</p>\n<p>Nếu lớp im lặng, chuyển sang hỏi một người: “Lần gần nhất bạn mở ứng dụng mà không có lý do là khi nào?”</p>", "3": "<p>Thông điệp: người trẻ Việt Nam đã ở trong môi trường số, đây không còn là chuyện lựa chọn.</p>\n<p>Nói rõ hai biểu đồ đo hai thứ khác nhau. Đây là chỗ dễ bị bắt lỗi nhất và cũng là chỗ thể hiện sự cẩn thận:</p>\n<blockquote>“Bên trái là tỷ lệ dùng Internet, bên phải là tỷ lệ tham gia mạng xã hội. Hai con số này không thay thế nhau được, và tôi không gộp chúng lại.”</blockquote>", "4": "<p>Đây là slide trung tâm của bài. Đi từ trên xuống, không đọc hết cả mười ô.</p>\n<blockquote>“Điểm chung không phải là nền tảng. Điểm chung là cách chúng ta dùng nó. Cùng một thuật toán, cùng một bảng tin, nhưng kết quả khác nhau.”</blockquote>\n<p>Nhấn vào câu dưới cùng: cùng một nền tảng, không phải ai cũng nhận được cùng một kết quả.</p>", "5": "<p>Chọn hai trong bốn ý để nói kỹ, thường là LEARNING và CREATIVITY vì gần với học sinh nhất. Hai ý còn lại nói lướt.</p>\n<p>Ví dụ cụ thể: một nhóm học tập trên mạng giúp giải bài khó hơn là ngồi một mình. Không phóng đại thành “mạng xã hội giúp học giỏi hơn”.</p>", "6": "<p>Đọc ba con số, rồi nói ngay giới hạn:</p>\n<blockquote>“Đây là khảo sát ở Mỹ, thực hiện năm 2024, công bố năm 2025. Tôi dùng nó để nói về xu hướng, không dùng để kết luận về học sinh Việt Nam.”</blockquote>\n<p>Chỉ rõ 34% là mức độ tiếp cận thông tin sức khỏe tinh thần, không phải một kết quả tích cực trực tiếp. Nói câu này trước khi bị hỏi.</p>", "7": "<p>Không dùng hình ảnh gây sốc. Nói bằng cơ chế: so sánh, áp lực công nhận, FOMO.</p>\n<blockquote>“Rủi ro không đến từ một lần dùng. Nó đến từ việc lặp lại mỗi ngày, cho đến khi thành thói quen.”</blockquote>", "8": "<p>Hai biểu đồ của hai nghiên cứu khác nhau. Nói rõ điều đó ngay từ câu đầu:</p>\n<blockquote>“Bên trái là khảo sát ở Mỹ. Bên phải là WHO Europe, gần 280.000 thanh thiếu niên ở 44 quốc gia. Hai mẫu khác nhau, nên tôi không cộng chúng lại thành một kết luận.”</blockquote>\n<p>Kết bằng câu về nhân quả: tương quan không phải nhân quả.</p>", "9": "<p>Chọn chiếu một video, tối đa 60 giây, thường là video VTV7 vì nó mở ra tranh luận đúng chủ đề.</p>\n<p>Nói trước khi bấm phát: “Tôi chiếu một đoạn ngắn, phần còn lại mời các bạn xem sau bằng mã QR hoặc đường link.”</p>\n<p>Nếu không chiếu được, dùng slide như danh sách tài liệu và đọc tiêu đề từng video.</p>", "10": "<p>Trình bày công bằng, không dựng ai làm bia. Ba quan điểm đều có lý:</p>\n<ol><li>Đồng ý: con dao hai lưỡi.</li><li>Không đồng ý: công cụ, trách nhiệm ở người dùng.</li><li>Đồng ý một phần: có hai mặt, nhưng không phải mọi tác động đều từ người dùng.</li></ol>\n<p>Có thể hỏi lớp: “Bạn đứng gần quan điểm nào nhất, và vì sao?” Ghi lại tỷ lệ để dùng ở slide 14.</p>", "11": "<p>Đi theo cấu trúc ba tầng, nói to tên tầng: “Đây là điều họ nói. Đây là chỗ tôi không đồng ý. Đây là bằng chứng.”</p>\n<p>Quan trọng: thừa nhận giới hạn.</p>\n<blockquote>“Với phạm vi này tôi chưa có con số đủ mạnh. Nên đây là lập luận dựa trên cơ chế, không phải kết quả đo. Tôi nói rõ để các bạn biết mức độ chắc chắn.”</blockquote>", "12": "<p>Cùng cấu trúc. Bằng chứng là hai con số Pew, kèm ngay câu giới hạn về mẫu Mỹ.</p>\n<p>Kết: giải pháp không phải tránh xa, mà là năng lực sử dụng.</p>", "13": "<p>Kể hai tình huống như hai câu chuyện ngắn, không đọc chữ.</p>\n<p>Nhấn mạnh đây là ví dụ minh hoạ, không phải sự kiện có thật và không dựa trên một cá nhân cụ thể.</p>\n<p>Dừng ở câu hỏi lớn và cho lớp 20 giây im lặng. Im lặng ở đây là một phần của bài nói.</p>", "14": "<p>Thông điệp: trách nhiệm chia ba, không đẩy hết cho cá nhân.</p>\n<blockquote>“Nếu chỉ dạy học sinh tự bảo vệ, ta đang bắt người yếu nhất gánh phần khó nhất. Nền tảng cũng phải làm phần của mình.”</blockquote>", "15": "<p>Không đọc hết. Nói: “Bốn nguồn, bốn mã QR, mời các bạn quét nếu muốn kiểm tra lại.”</p>\n<p>Nếu bị hỏi về độ tin cậy, mời quét mã ngay tại chỗ. Đây là điểm mạnh của bài.</p>", "16": "<p>Giới thiệu ngắn từng người và phần việc. Không đọc tiểu sử.</p>", "17": "<p>Đọc chậm, rồi im lặng hai giây.</p>\n<blockquote>“Công nghệ không quyết định tương lai của bạn. Cách bạn sử dụng nó thì có thể.” “Vậy ai đang cầm con dao?”</blockquote>\n<p>Kết bằng câu hỏi mở, không thêm lời cảm ơn dài. Chỉ “Cảm ơn các bạn đã lắng nghe” và dừng.</p>"}, "general": "<p>Ghi chú thuyết trình cho 17 slide. Tổng thời lượng dự kiến 18 đến 20 phút, chưa tính phần hỏi đáp.</p>\n<h2>Nguyên tắc chung khi nói</h2>\n<ul><li>Không kết luận sớm rằng mạng xã hội tốt hay xấu. Sự cân bằng là nội dung, không phải cách nói giảm.</li><li>Mỗi lần nêu số liệu, nói kèm ba thông tin: ai khảo sát, khảo sát ở đâu, năm nào. Đây là điểm khiến bài nói đáng tin.</li><li>Khi bị hỏi dồn, quay về cấu trúc: lợi ích, rủi ro, trách nhiệm chia cho ba lớp.</li><li>Không đọc nguyên văn chữ trên slide. Slide giữ con số và từ khoá, người nói giữ lời.</li></ul>\n<h2>Điều cần điền trước khi trình bày</h2>\n<ol><li>Slide 01: tên nhóm, lớp, ngày trình bày.</li><li>Slide 16: thay toàn bộ <code>[Tên thành viên]</code> bằng tên thật, sửa lại số thành viên và vai trò nếu nhóm không đủ năm người.</li></ol>\n<h2>Chuẩn bị cho phần hỏi đáp</h2>\n<p><strong>“Số liệu Mỹ thì liên quan gì đến Việt Nam?”</strong> Dùng để nói về xu hướng và cơ chế, không để kết luận về hành vi người Việt. Số liệu Việt Nam có ở slide 03, nhưng chỉ đo mức độ tiếp cận, chưa đo tác động.</p>\n<p><strong>“Vậy mạng xã hội tốt hay xấu?”</strong> Cả hai, tuỳ cách dùng và tuỳ thiết kế nền tảng. Bài này không chọn sẵn đáp án, nhưng có nêu ba lớp trách nhiệm.</p>\n<p><strong>“Có nên cấm học sinh dùng mạng xã hội?”</strong> Cấm không tạo ra năng lực sử dụng an toàn. Video VTV7 ở slide 09 tranh luận đúng câu này, có thể dẫn lại.</p>\n<p><strong>“Thuật toán gây hại, có bằng chứng không?”</strong> Slide 11 nói rõ: với phạm vi bài này, đó là lập luận dựa trên cơ chế, chưa có con số đủ mạnh. Không nói quá.</p>\n<p><strong>“Số 34% nghĩa là gì?”</strong> Là tỷ lệ ít nhất đôi khi tìm kiếm thông tin sức khỏe tinh thần qua mạng xã hội. Đây là tiếp cận thông tin, không phải kết quả tích cực.</p>\n<h2>Phân bổ thời gian</h2>\n<table><thead><tr><th>Phần</th><th>Slide</th><th>Phút</th></tr></thead><tbody><tr><td>Mở đầu</td><td>01–02</td><td>2</td></tr><tr><td>Bối cảnh và sơ đồ</td><td>03–04</td><td>3</td></tr><tr><td>Hai mặt</td><td>05–08</td><td>6</td></tr><tr><td>Video</td><td>09</td><td>2</td></tr><tr><td>Tranh luận và phản biện</td><td>10–12</td><td>5</td></tr><tr><td>Tình huống và giải pháp</td><td>13–14</td><td>4</td></tr><tr><td>Nguồn, nhóm, kết</td><td>15–17</td><td>2,5</td></tr></tbody></table>\n<p>Nếu bị cắt thời gian, bỏ slide 05 hoặc 07 xuống còn hai ý, không bỏ slide 10 đến 12 vì đó là phần tranh biện.</p>"};
+
+var tbCount = $('tb-count'), tbPrev = $('tb-prev'), tbNext = $('tb-next');
+var tbThumbs = $('tb-thumbs'), tbNotes = $('tb-notes'), tbPresent = $('tb-present');
+var thumbsEl = $('thumbs'), ovGrid = $('ov-grid'), ovCount = $('ov-count');
+var overviewEl = $('overview'), peekCount = $('peek-count');
+var prevBtn = $('prev'), nextBtn = $('next'), notesBtn = $('notes-btn');
+
+var MQ = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+var reduce = !!(MQ && MQ.matches);
+
+/* ============================================================
+   2. STATE — một nguồn trạng thái duy nhất
+   ============================================================ */
+var state = {
+  index:-1,            /* slide chính 0..16 */
+  viewMode:'preview',  /* preview | presentation */
+  flowOpen:false,
+  answer:null,         /* A | B | C */
+  step:1,              /* 1..4 */
+  thumbs:true,
+  notes:false,
+  overview:false
+};
+var navToken = 0, navTimer = 0, flowToken = 0;
+
+/* ============================================================
+   3. TRANSITION ENGINE
+   ============================================================ */
+var ZERO = {x:0,y:0,s:1};
+var KIND = {
+  push  :{mode:'cross',out:{x:-1600,y:0,s:1},  in:{x:1600,y:0,s:1}},
+  rise  :{mode:'cross',out:{x:0,y:-900,s:1},   in:{x:0,y:900,s:1}},
+  focus :{mode:'seq',  out:{x:0,y:-22,s:.955}, in:{x:0,y:28,s:1.035}},
+  depth :{mode:'seq',  out:{x:0,y:0,s:1.05},   in:{x:0,y:0,s:.945}},
+  shrink:{mode:'seq',  out:{x:0,y:0,s:.9},     in:{x:0,y:0,s:1.055}}
+};
+/* bảng transition tra cứu hai chiều cho 16 cặp slide liền kề */
+var SCORE = {
+  '1-2'  :{k:'focus', o:360,i:460,blade:{y:312,c:'blue'}},
+  '2-3'  :{k:'push',  o:440,i:440},
+  '3-4'  :{k:'depth', o:320,i:460},
+  '4-5'  :{k:'push',  o:460,i:460,share:['pos','learn'],blade:{y:252,c:'blue'}},
+  '5-6'  :{k:'push',  o:440,i:440},
+  '6-7'  :{k:'focus', o:340,i:460,blade:{y:246,c:'red'}},
+  '7-8'  :{k:'push',  o:440,i:440},
+  '8-9'  :{k:'shrink',o:380,i:470,share:['col2022','accent1'],blade:{y:196,c:'navy'}},
+  '9-10' :{k:'push',  o:460,i:460,blade:{y:240,c:'navy'}},
+  '10-11':{k:'rise',  o:460,i:460},
+  '11-12':{k:'push',  o:420,i:420},
+  '12-13':{k:'depth', o:340,i:470},
+  '13-14':{k:'push',  o:460,i:460,share:['qbar','sharebar'],blade:{y:192,c:'blue'}},
+  '14-15':{k:'push',  o:440,i:440},
+  '15-16':{k:'focus', o:340,i:460},
+  '16-17':{k:'depth', o:460,i:560,blade:{y:552,c:'blue'}}
+};
+
+function setPose(el,p){
+  el.style.setProperty('--tx',p.x+'px');
+  el.style.setProperty('--ty',p.y+'px');
+  el.style.setProperty('--sc',p.s);
+}
+function setDur(el,d,od,td,fdo){
+  el.style.setProperty('--fd',(d||0)+'ms');
+  el.style.setProperty('--od',(od||0)+'ms');
+  el.style.setProperty('--td',(td||0)+'ms');
+  el.style.setProperty('--fdo',(fdo===undefined?(d||0):fdo)+'ms');
+}
+function resetSlide(s){
+  setDur(s,0,0,0,0);
+  setPose(s,ZERO);
+}
+function killAnims(el){
+  if(!el || !el.getAnimations) return;
+  try{ el.getAnimations().forEach(function(a){ try{ a.cancel(); }catch(e){} }); }catch(e){}
+}
+/* hai chiều: đảo pose khi dir < 0 */
+function spec(from,to,dir){
+  var a=Math.min(from,to)+1, b=Math.max(from,to)+1;
+  var s=SCORE[a+'-'+b]||{k:'push',o:440,i:440};
+  var K=KIND[s.k]||KIND.push;
+  var outv=K.out, inv=K.in;
+  if(dir<0){
+    var t=outv;
+    outv={x:-inv.x,y:-inv.y,s:inv.s};
+    inv={x:-t.x,y:-t.y,s:t.s};
   }
+  return {mode:K.mode,dOut:s.o,dIn:s.i,out:outv,in:inv,share:s.share,blade:s.blade};
+}
 
-  /* ---------------- knife motif ---------------- */
-  var bladeAn=null;
-  function bladeRun(b,total){
-    if(!blade||!b||MQ.matches||!blade.animate) return;
-    var col = b.c==='red' ? '#EF4444' : b.c==='navy' ? '#8FB2FF' : '#2563EB';
-    blade.style.background='linear-gradient(90deg,rgba(37,99,235,0),'+col+' 14%,'+col+' 86%,rgba(239,68,68,0))';
-    blade.style.boxShadow='0 0 14px '+col;
-    if(bladeAn){ try{ bladeAn.cancel(); }catch(e){} }
-    try{
-      bladeAn=blade.animate([
-        {transform:'translate3d(0,'+b.y+'px,0) scaleX(.02)',opacity:0},
-        {transform:'translate3d(0,'+b.y+'px,0) scaleX(1)',opacity:.92,offset:.3},
-        {transform:'translate3d(0,'+b.y+'px,0) scaleX(1)',opacity:0,offset:1}
-      ],{duration:Math.max(760,Math.min(1120,total||900)),
-         easing:'cubic-bezier(.23,1,.32,1)',fill:'both'});
-      if(bladeAn.finished) bladeAn.finished.catch(function(){});
-    }catch(e){}
+/* ---- knife motif ---- */
+var bladeAn=null;
+function bladeRun(b,total){
+  if(!blade||!b||reduce||!blade.animate) return;
+  var col = b.c==='red' ? '#EF4444' : b.c==='navy' ? '#8FB2FF' : '#2563EB';
+  blade.style.background='linear-gradient(90deg,rgba(37,99,235,0),'+col+' 14%,'+col+' 86%,rgba(239,68,68,0))';
+  blade.style.boxShadow='0 0 14px '+col;
+  try{
+    bladeAn=blade.animate([
+      {transform:'translate3d(0,'+b.y+'px,0) scaleX(.02)',opacity:0},
+      {transform:'translate3d(0,'+b.y+'px,0) scaleX(1)',opacity:.92,offset:.3},
+      {transform:'translate3d(0,'+b.y+'px,0) scaleX(1)',opacity:0,offset:1}
+    ],{duration:clamp(total||900,760,1120),easing:'cubic-bezier(.23,1,.32,1)',fill:'both'});
+    if(bladeAn.finished) bladeAn.finished.catch(function(){});
+  }catch(e){}
+}
+function stopBlade(){
+  if(blade){ killAnims(blade); blade.style.opacity='0'; }
+  bladeAn=null;
+}
+
+/* ---- frame cursor ---- */
+var fcEl=$('framecursor'), fcPath=$('fcpath'), fcDot=$('fcdot'), fcAnims=[];
+function stopCursor(){
+  fcAnims.forEach(function(a){ try{ a.cancel(); }catch(e){} });
+  fcAnims=[];
+  if(fcEl) fcEl.style.opacity='0';
+}
+function frameCursor(){
+  if(!fcEl||!fcPath||reduce||!fcPath.animate) return;
+  stopCursor();
+  fcEl.style.opacity='1';
+  try{
+    fcAnims.push(fcPath.animate(
+      [{strokeDashoffset:1},{strokeDashoffset:0}],
+      {duration:620,easing:'cubic-bezier(.4,0,.2,1)',fill:'both'}));
+    fcAnims.push(fcDot.animate(
+      [{transform:'translate(34px,34px)',opacity:0},
+       {transform:'translate(34px,34px)',opacity:1,offset:.08},
+       {transform:'translate(1566px,34px)',opacity:1,offset:.52},
+       {transform:'translate(1566px,866px)',opacity:1}],
+      {duration:700,easing:'cubic-bezier(.4,0,.2,1)',fill:'both'}));
+    var fade=fcEl.animate([{opacity:1},{opacity:1,offset:.62},{opacity:0}],{duration:1100,fill:'both'});
+    fade.finished.then(function(){ try{ fcEl.style.opacity='0'; }catch(e){} },function(){});
+    fcAnims.push(fade);
+  }catch(e){}
+}
+
+/* ---- shared element carrier ---- */
+var shareState=null, shareTimer=0;
+function box(el){
+  var x=0,y=0,n=el;
+  while(n && n!==stage){ x+=n.offsetLeft||0; y+=n.offsetTop||0; n=n.offsetParent; }
+  return {x:x,y:y,w:el.offsetWidth,h:el.offsetHeight};
+}
+function sharePair(a,b){
+  if(!a||!b||!carrier) return null;
+  var A=box(a), B=box(b);
+  if(!A.w||!A.h||!B.w||!B.h) return null;
+  return {a:a,b:b,A:A,B:B};
+}
+function shareStart(ids){
+  if(!ids||ids.length<2) return null;
+  return sharePair(document.querySelector('[data-tid="'+ids[0]+'"]'),
+                   document.querySelector('[data-tid="'+ids[1]+'"]'));
+}
+function shareRun(st,dOut,dIn){
+  if(!st) return;
+  var clone=null;
+  try{ clone=st.a.cloneNode(true); }catch(e){ clone=null; }
+  carrier.style.display='block';
+  carrier.style.left=st.A.x+'px';
+  carrier.style.top=st.A.y+'px';
+  carrier.style.width=st.A.w+'px';
+  carrier.style.height=st.A.h+'px';
+  carrier.innerHTML='';
+  if(clone){
+    clone.removeAttribute('data-tid');
+    clone.removeAttribute('id');
+    clone.setAttribute('aria-hidden','true');
+    clone.style.position='absolute';
+    clone.style.left='0'; clone.style.top='0';
+    clone.style.width=st.A.w+'px'; clone.style.height=st.A.h+'px';
+    clone.style.margin='0'; clone.style.transform='none';
+    carrier.appendChild(clone);
   }
-
-  /* ---------------- shared element carrier ---------------- */
-  var shareState=null;
-
-  function box(el){
-    var x=0,y=0,n=el;
-    while(n && n!==stage){ x+=n.offsetLeft||0; y+=n.offsetTop||0; n=n.offsetParent; }
-    return {x:x,y:y,w:el.offsetWidth,h:el.offsetHeight};
+  var cs=null;
+  try{ cs=window.getComputedStyle(st.a); }catch(e){}
+  if(!clone && cs){
+    carrier.style.background=cs.backgroundColor;
+    carrier.style.borderRadius=cs.borderRadius;
   }
+  st.a.style.visibility='hidden';
+  st.b.style.visibility='hidden';
+  shareState=st;
 
-  function shareStart(ids){
-    if(!carrier||!ids||ids.length<2) return null;
-    var a=document.querySelector('[data-tid="'+ids[0]+'"]');
-    var b=document.querySelector('[data-tid="'+ids[1]+'"]');
-    if(!a||!b) return null;
-    var A=box(a), B=box(b);
-    if(!A.w||!A.h||!B.w||!B.h) return null;
-    return {a:a,b:b,A:A,B:B};
+  var dx=st.B.x-st.A.x, dy=st.B.y-st.A.y;
+  var sx=st.B.w/st.A.w, sy=st.B.h/st.A.h;
+  var d=Math.max(240,Math.round(dIn*0.9));
+  var dl=Math.max(0,Math.round(dOut*0.5));
+  try{
+    var an=carrier.animate([
+      {transform:'translate3d(0,0,0) scale(1,1)',opacity:1},
+      {transform:'translate3d('+dx+'px,'+dy+'px,0) scale('+sx+','+sy+')',opacity:1,offset:.8},
+      {transform:'translate3d('+dx+'px,'+dy+'px,0) scale('+sx+','+sy+')',opacity:0,offset:1}
+    ],{duration:d,delay:dl,easing:'cubic-bezier(.23,1,.32,1)',fill:'both'});
+    if(an.finished) an.finished.then(shareRestore,shareRestore);
+  }catch(e){}
+  clearTimeout(shareTimer);
+  shareTimer=setTimeout(shareRestore,dl+d+420);
+}
+function shareRestore(){
+  if(!shareState){
+    if(carrier){ carrier.style.display='none'; }
+    return;
   }
-
-  function shareRun(st,dOut,dIn){
-    if(!st) return;
-    var cs;
-    try{ cs=window.getComputedStyle(st.a); }catch(e){ cs=null; }
-    carrier.style.display='block';
-    carrier.style.left=st.A.x+'px';
-    carrier.style.top=st.A.y+'px';
-    carrier.style.width=st.A.w+'px';
-    carrier.style.height=st.A.h+'px';
-    carrier.style.background=cs?cs.backgroundColor:'#2563EB';
-    carrier.style.borderRadius=cs?cs.borderRadius:'1px';
-    st.a.style.visibility='hidden';
-    st.b.style.visibility='hidden';
-    shareState=st;
-
-    var dx=st.B.x-st.A.x, dy=st.B.y-st.A.y;
-    var sx=st.B.w/st.A.w, sy=st.B.h/st.A.h;
-    var d=Math.max(240,Math.round(dIn*0.9));
-    var dl=Math.max(0,Math.round(dOut*0.5));
-    try{
-      var an=carrier.animate([
-        {transform:'translate3d(0,0,0) scale(1,1)',opacity:1},
-        {transform:'translate3d('+dx+'px,'+dy+'px,0) scale('+sx+','+sy+')',opacity:1,offset:.78},
-        {transform:'translate3d('+dx+'px,'+dy+'px,0) scale('+sx+','+sy+')',opacity:0,offset:1}
-      ],{duration:d,delay:dl,easing:'cubic-bezier(.23,1,.32,1)',fill:'both'});
-      if(an.finished) an.finished.then(shareRestore,shareRestore);
-    }catch(e){}
-    clearTimeout(shareTimer);
-    shareTimer=setTimeout(shareRestore,dl+d+420);
+  clearTimeout(shareTimer);
+  try{
+    if(shareState.a) shareState.a.style.visibility='';
+    if(shareState.b) shareState.b.style.visibility='';
+  }catch(e){}
+  if(carrier){
+    carrier.style.display='none';
+    killAnims(carrier);
+    carrier.innerHTML='';
   }
+  shareState=null;
+}
 
-  function shareRestore(){
-    if(!shareState) return;
-    clearTimeout(shareTimer);
-    try{
-      if(shareState.a) shareState.a.style.visibility='';
-      if(shareState.b) shareState.b.style.visibility='';
-    }catch(e){}
-    if(carrier){
-      carrier.style.display='none';
-      if(carrier.getAnimations){
-        carrier.getAnimations().forEach(function(a){ try{ a.cancel(); }catch(e){} });
+/* ---- typewriter ---- */
+var tw=null;
+function stopTypewriter(){
+  if(!tw) return;
+  var s=tw;
+  tw=null;
+  if(s.raf) cancelAnimationFrame(s.raf);
+  s.parts.forEach(function(p){ p.node.nodeValue=p.text; });
+  if(s.caret && s.caret.parentNode) s.caret.parentNode.removeChild(s.caret);
+  s.el.removeAttribute('data-tw-running');
+}
+function startTypewriter(root){
+  stopTypewriter();
+  if(!root||reduce) return;
+  var el=root.querySelector('[data-typewriter]');
+  if(!el) return;
+  var speed=parseInt(el.getAttribute('data-typewriter-speed')||'26',10);
+  var walker=document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null);
+  var parts=[], total=0, node;
+  while((node=walker.nextNode())){
+    if(!node.nodeValue) continue;
+    if(!node.nodeValue.trim()){ node.nodeValue=''; continue; }
+    var chars=graphemes(node.nodeValue);
+    parts.push({node:node, chars:chars, text:node.nodeValue, i:0});
+    node.nodeValue='';
+    total+=chars.length;
+  }
+  if(!total) return;
+  var caret=document.createElement('span');
+  caret.className='tw-caret';
+  caret.setAttribute('aria-hidden','true');
+  el.appendChild(caret);
+  el.setAttribute('data-tw-running','');
+  var st={el:el,parts:parts,caret:caret,raf:0};
+  var t0=null;
+  function frame(t){
+    if(tw!==st) return;
+    if(t0===null) t0=t;
+    var n=Math.min(total, Math.floor((t-t0)/Math.max(8,speed))+1);
+    var left=n;
+    for(var i=0;i<st.parts.length;i++){
+      var p=st.parts[i];
+      if(left<=0) break;
+      var take=Math.min(p.chars.length-p.i, left);
+      if(take>0){
+        p.i+=take; left-=take;
+        p.node.nodeValue=p.chars.slice(0,p.i).join('');
       }
     }
-    shareState=null;
-  }
-
-  /* ---------------- notes ---------------- */
-  function isOpen(){ return document.body.classList.contains('notes-open'); }
-
-  function renderNotes(){
-    if(!nbody) return;
-    if(ntab==='general'){ nbody.innerHTML=NOTES.general||''; }
-    else { nbody.innerHTML=(NOTES.slides&&NOTES.slides[String(idx+1)])||'<p>Slide này không có ghi chú riêng.</p>'; }
-    nbody.scrollTop=0;
-  }
-
-  function toggleNotes(force){
-    var open=(force===undefined)?!isOpen():!!force;
-    document.body.classList.toggle('notes-open',open);
-    if(notesEl) notesEl.setAttribute('aria-hidden',open?'false':'true');
-    if(open) renderNotes();
-    fit(true); wake();
-  }
-
-  /* ---------------- help ---------------- */
-  function isHelp(){ return document.body.classList.contains('help-open'); }
-  function toggleHelp(force){
-    var open=(force===undefined)?!isHelp():!!force;
-    document.body.classList.toggle('help-open',open);
-    if(helpEl) helpEl.setAttribute('aria-hidden',open?'false':'true');
-    wake();
-  }
-
-  /* ---------------- fit / hud ---------------- */
-  function fit(smooth){
-    var w=window.innerWidth, h=window.innerHeight, open=isOpen();
-    var s, tx=0, ty=0, pw;
-    if(open && w>900){
-      pw=Math.min(430,w-32);
-      s=Math.min((w-pw-32)/1600,h/900);
-      tx=Math.round(pw/2);
-    }else if(open){
-      var sheet=Math.min(Math.round(h*0.46),520);
-      s=Math.min(w/1600,Math.max(160,h-sheet-10)/900);
-      ty=-Math.round(sheet/2);
-    }else{
-      s=Math.min(w/1600,h/900);
+    if(n>=total){
+      st.parts.forEach(function(p){ p.node.nodeValue=p.text; });
+      if(st.caret.parentNode) st.caret.parentNode.removeChild(st.caret);
+      st.el.removeAttribute('data-tw-running');
+      tw=null;
+      return;
     }
-    if(!isFinite(s)||s<=0) s=.2;
-    if(smooth){
-      stage.style.transition='transform .5s cubic-bezier(.23,1,.32,1)';
-      clearTimeout(fitT);
-      fitT=setTimeout(function(){ stage.style.transition=''; },560);
+    st.raf=requestAnimationFrame(frame);
+  }
+  tw=st;
+  st.raf=requestAnimationFrame(frame);
+}
+
+/* ============================================================
+   4. NAVIGATION
+   ============================================================ */
+function writeHash(n){
+  try{
+    var h='#'+(n+1);
+    if(location.hash!==h) history.replaceState(null,'',h);
+  }catch(e){}
+}
+
+function goTo(n,dir,opts){
+  opts=opts||{};
+  n=clamp(n,0,slides.length-1);
+  if(!opts.force && state.index===n) return;
+
+  var token=++navToken;
+  clearTimeout(navTimer);
+  stopTypewriter();
+  stopCursor();
+  stopBlade();
+  shareRestore();
+
+  var cur = state.index>=0 ? slides[state.index] : null;
+  var nxt = slides[n];
+  var dist = state.index<0 ? 1 : Math.abs(n-state.index);
+  var instant = !!opts.instant || (state.index>=0 && dist>=2);
+
+  /* dọn slide còn sót từ transition bị ngắt */
+  for(var i=0;i<slides.length;i++){
+    var s=slides[i];
+    if(s===cur||s===nxt) continue;
+    if(s.classList.contains('out')||s.classList.contains('active')){
+      s.classList.remove('out','active','run');
+      resetSlide(s);
+      s.setAttribute('aria-hidden','true');
     }
-    stage.style.transform='translate3d('+tx+'px,'+ty+'px,0) scale('+s+')';
-    document.documentElement.style.setProperty('--hudx',tx+'px');
   }
 
-  function hud(){
-    counter.textContent=pad(idx+1)+' / '+pad(slides.length);
-    if(barFill) barFill.style.transform='scaleX('+((idx+1)/slides.length)+')';
-    if(prevBtn) prevBtn.disabled=idx<=0;
-    if(nextBtn) nextBtn.disabled=idx>=slides.length-1;
+  var S;
+  if(instant)             S={mode:'jump',dOut:70,dIn:90,out:ZERO,in:ZERO};
+  else if(!cur)           S={mode:'seq', dOut:0, dIn:660,out:ZERO,in:{x:0,y:26,s:1.012}};
+  else                    S=spec(state.index,n,dir);
+
+  var dOut = reduce ? 0 : clamp(S.dOut||0,0,480);
+  var dIn  = reduce ? 0 : clamp(S.dIn||0,0,480);
+
+  var share = (!reduce && !instant && S.share) ? shareStart(S.share) : null;
+  if(!reduce && !instant && S.blade) bladeRun(S.blade, dOut+dIn+140);
+
+  if(cur && cur!==nxt){
+    cur.classList.remove('active');
+    cur.classList.add('out');
+    cur.setAttribute('aria-hidden','true');
+    setDur(cur,dOut,0,0,Math.max(dOut,dIn)+220);
+    setPose(cur,S.out);
   }
 
-  function countUp(slide){
-    var els=[].slice.call(slide.querySelectorAll('[data-count]'));
-    if(!els.length) return;
-    els.forEach(function(el){
-      var to=parseFloat(el.getAttribute('data-count'));
-      var suffix=el.getAttribute('data-suffix')||'';
-      var tok=el._cu=(el._cu||0)+1;
-      if(MQ.matches||!window.requestAnimationFrame){ el.textContent=to+suffix; return; }
-      var t0=null,dur=900;
-      el.textContent='0'+suffix;
-      function step(t){
-        if(t0===null) t0=t;
-        var p=Math.min((t-t0)/dur,1), e=1-Math.pow(1-p,3);
-        el.textContent=Math.round(to*e)+suffix;
-        if(p<1&&el.isConnected&&el._cu===tok) requestAnimationFrame(step);
-      }
-      requestAnimationFrame(step);
-    });
+  nxt.classList.remove('out');
+  nxt.setAttribute('aria-hidden','false');
+  resetSlide(nxt);
+  setPose(nxt,S.in);
+  void nxt.offsetWidth;
+  setDur(nxt,dIn,0,(S.mode==='cross'||S.mode==='jump')?0:Math.round(dOut*0.62),Math.round(dIn*0.55));
+  nxt.classList.add('active','run');
+  setPose(nxt,ZERO);
+
+  /* commit ngay: state, chrome, ghi chú, hash */
+  state.index=n;
+  syncChrome();
+  if(state.notes) renderNotes();
+  writeHash(n);
+  countUp(nxt);
+  startTypewriter(nxt);
+  if(!reduce && !instant) frameCursor();
+  if(share) shareRun(share,dOut,dIn);
+
+  navTimer=setTimeout(function(){
+    if(token!==navToken) return;
+    if(cur && cur!==nxt){
+      cur.classList.remove('out','run');
+      resetSlide(cur);
+    }
+    resetSlide(nxt);
+    stopBlade();
+    stopCursor();
+    shareRestore();
+  }, Math.max(140, dIn+100));
+}
+
+function next(){
+  if(state.flowOpen) return flowNext();
+  if(state.index<slides.length-1) goTo(state.index+1, 1);
+}
+function prev(){
+  if(state.flowOpen) return flowPrev();
+  if(state.index>0) goTo(state.index-1, -1);
+}
+
+/* ============================================================
+   5. ANSWER FLOW (nhánh con của slide 02)
+   ============================================================ */
+function renderFlow(){
+  var d=ANSWERS[state.answer];
+  if(!d) return;
+  var set=function(id,txt){ var el=$(id); if(el) el.textContent=txt; };
+  set('af1-title', d.title);
+  set('af1-lead', d.lead);
+  set('af2-q', d.ask);
+  set('af3-copy', d.balance);
+  set('af-chip-letter', d.letter);
+  set('af-chip-label', d.short);
+}
+function showStep(n){
+  state.step=n;
+  for(var i=1;i<=4;i++){
+    var el=$('af'+i);
+    if(!el) continue;
+    el.classList.toggle('active', i===n);
   }
+  var chip=$('af-chip');
+  if(chip) chip.setAttribute('aria-label','Đáp án đã chọn: '+state.answer);
+}
+function openFlow(ans){
+  if(state.flowOpen || !ANSWERS[ans]) return;
+  state.answer=ans;
+  state.flowOpen=true;
+  state.step=1;
+  renderFlow();
 
-  /* ---------------- the transition manager ---------------- */
-  function show(n,dir){
-    n=Math.max(0,Math.min(slides.length-1,n));
-    if(n===idx||busy) return;
-    var first=idx<0;
-    var cur=first?null:slides[idx];
-    var nxt=slides[n];
-    var S=first
-      ? {mode:'seq',dOut:0,dIn:660,out:ZERO,in:{x:0,y:26,s:1.012}}
-      : spec(idx,n,dir);
-    var red=MQ.matches;
-    var dOut=red?0:S.dOut, dIn=red?0:S.dIn;
-    busy=true;
+  var card=document.querySelector('.anscard[data-ans="'+ans+'"]');
+  var chip=$('af-chip');
+  flowEl.setAttribute('aria-hidden','false');
+  flowEl.classList.add('open');
+  showStep(1);
 
-    var share=(!red&&S.share)?shareStart(S.share):null;
-    if(!red) bladeRun(S.blade,dOut+dIn);
-
-    var exitP=Promise.resolve();
+  var share=(!reduce && card && chip) ? sharePair(card,chip) : null;
+  var cur=slides[state.index];
+  if(cur){
+    cur.classList.remove('active');
+    cur.classList.add('out');
+    setDur(cur,220,0,0,300);
+    setPose(cur,{x:0,y:-14,s:.99});
+  }
+  if(share) shareRun(share,200,420);
+  syncChrome();
+  var token=++flowToken;
+  navTimer=setTimeout(function(){
+    if(token!==flowToken) return;
     if(cur){
-      cur.setAttribute('aria-hidden','true');
-      /* the outgoing keeps full opacity while it leaves, so the stage is never blank */
-      setDur(cur,dOut,dOut+dIn+240,0,1);
-      cur.classList.remove('active');
-      cur.classList.add('out');
-      setPose(cur,S.out);
-      void cur.offsetWidth;
-      exitP=settleProp(cur,'transform',dOut);
+      cur.classList.remove('out','run');
+      resetSlide(cur);
     }
+    shareRestore();
+  },520);
+}
+function closeFlow(silent){
+  if(!state.flowOpen) return;
+  state.flowOpen=false;
+  state.answer=null;
+  state.step=1;
+  flowEl.classList.remove('open');
+  flowEl.setAttribute('aria-hidden','true');
+  for(var i=1;i<=4;i++){
+    var el=$('af'+i);
+    if(el) el.classList.remove('active');
+  }
+  clearTimeout(navTimer);
+  var cur=slides[state.index];
+  if(cur){
+    cur.classList.remove('out');
+    setDur(cur,0,0,0,0);
+    setPose(cur,{x:0,y:-12,s:.995});
+    void cur.offsetWidth;
+    setDur(cur,420,0,0,260);
+    cur.classList.add('active');
+    setPose(cur,ZERO);
+  }
+  syncChrome();
+}
+function flowNext(){
+  if(state.step>=4){ flowToMain(false); return; }
+  showStep(state.step+1);
+}
+function flowPrev(){
+  if(state.step<=1){ closeFlow(); return; }
+  showStep(state.step-1);
+}
+function flowToMain(instant){
+  closeFlow();
+  goTo(2,1,{instant:!!instant,force:true});
+}
 
-    nxt.classList.remove('out','run');
-    nxt.setAttribute('aria-hidden','false');
-    setDur(nxt,0,0,0,0);
-    setPose(nxt,S.in);
-    void nxt.offsetWidth;
-    setDur(nxt,dIn,0,0,Math.round(dIn*.5));
-
-    function enter(){
-      idx=n;
-      nxt.classList.add('active','run');
-      setPose(nxt,ZERO);
-      hud(); countUp(nxt);
-      if(isOpen()) renderNotes();
-      try{ history.replaceState(null,'','#'+(n+1)); }catch(e){}
-      if(share) shareRun(share,dOut,dIn);
-      return settle(nxt,dIn);
-    }
-
-    var chain;
-    if(!cur){
-      chain=wait(40).then(enter);
+/* ============================================================
+   6. PREVIEW / PRESENTATION
+   ============================================================ */
+function setThumbs(open){
+  state.thumbs=!!open;
+  document.body.classList.toggle('thumbs-open',state.thumbs);
+  if(tbThumbs) tbThumbs.setAttribute('aria-pressed',state.thumbs?'true':'false');
+  fit(true);
+}
+function setNotes(open){
+  state.notes=!!open;
+  document.body.classList.toggle('notes-open',state.notes);
+  if(notesEl) notesEl.setAttribute('aria-hidden',state.notes?'false':'true');
+  if(tbNotes) tbNotes.setAttribute('aria-pressed',state.notes?'true':'false');
+  if(state.notes) renderNotes();
+  fit(true);
+}
+function startPresent(){
+  if(state.viewMode==='present') return;
+  state.viewMode='present';
+  document.body.classList.remove('mode-preview','peek-on');
+  document.body.classList.add('mode-present');
+  setNotes(false);
+  state.thumbsBefore=state.thumbs;
+  setThumbs(false);
+  fit(true);
+  /* fullscreen trên documentElement: #viewport fullscreen sẽ nằm ở top layer
+     và che mất thanh counter + overview (không thể click) */
+  var vp=document.documentElement;
+  try{
+    if(vp && vp.requestFullscreen){
+      var p=vp.requestFullscreen();
+      if(p && p.catch) p.catch(function(){ document.body.classList.add('cssfull'); });
     }else{
-      chain=Promise.all([exitP,wait(S.mode==='cross'?50:110)]).then(enter);
+      document.body.classList.add('cssfull');
     }
-
-    chain.then(done,done);
-
-    function done(){
-      if(cur){
-        cur.classList.remove('out','run');
-        setDur(cur,0,0,0,0);
-        setPose(cur,ZERO);
-      }
-      busy=false;
-      if(!share) shareRestore();
+  }catch(e){ document.body.classList.add('cssfull'); }
+  if(tbPresent) tbPresent.setAttribute('aria-pressed','true');
+}
+function exitPresent(){
+  if(state.viewMode!=='present') return;
+  state.viewMode='preview';
+  document.body.classList.remove('mode-present','peek-on','cssfull');
+  document.body.classList.add('mode-preview');
+  setThumbs(state.thumbsBefore!==false);
+  fit(true);
+  try{
+    if(document.fullscreenElement && document.exitFullscreen){
+      var q=document.exitFullscreen();
+      if(q && q.catch) q.catch(function(){});
     }
+  }catch(e){}
+  if(tbPresent) tbPresent.setAttribute('aria-pressed','false');
+}
+function togglePresent(){ if(state.viewMode==='present') exitPresent(); else startPresent(); }
+
+/* ============================================================
+   7. OVERVIEW
+   ============================================================ */
+var ovReturnFocus=null;
+function openOverview(){
+  if(state.overview) return;
+  state.overview=true;
+  ovReturnFocus=document.activeElement;
+  document.body.classList.add('overview-open');
+  overviewEl.setAttribute('aria-hidden','false');
+  markThumbs();
+  var cur=ovGrid.querySelector('.thumb-item[aria-current="true"]');
+  if(cur){ try{ cur.focus(); }catch(e){} }
+}
+function closeOverview(){
+  if(!state.overview) return;
+  state.overview=false;
+  document.body.classList.remove('overview-open');
+  overviewEl.setAttribute('aria-hidden','true');
+  try{ if(ovReturnFocus && ovReturnFocus.focus) ovReturnFocus.focus(); }catch(e){}
+  ovReturnFocus=null;
+}
+
+/* ============================================================
+   8. CHROME / NOTES / HELP
+   ============================================================ */
+function syncChrome(){
+  var label=pad(state.index+1)+' / '+pad(slides.length);
+  if(counter) counter.textContent=label;
+  if(tbCount) tbCount.textContent=label;
+  if(ovCount) ovCount.textContent=label;
+  if(peekCount){
+    var t=slides[state.index] ? (slides[state.index].getAttribute('data-title')||'') : '';
+    peekCount.textContent=label+' · '+t;
   }
+  if(barFill) barFill.style.transform='scaleX('+((state.index+1)/slides.length)+')';
+  [prevBtn,tbPrev].forEach(function(b){ if(b) b.disabled=state.index<=0; });
+  [nextBtn,tbNext].forEach(function(b){ if(b) b.disabled=state.index>=slides.length-1; });
+  markThumbs();
+}
+function markThumbs(){
+  [].slice.call(document.querySelectorAll('.thumb-item')).forEach(function(b){
+    if(parseInt(b.getAttribute('data-i'),10)===state.index) b.setAttribute('aria-current','true');
+    else b.removeAttribute('aria-current');
+  });
+}
+function buildThumbs(){
+  var frag1=document.createDocumentFragment(), frag2=document.createDocumentFragment();
+  slides.forEach(function(s,i){
+    var title=s.getAttribute('data-title')||('Slide '+(i+1));
+    var mk=function(cls){
+      var b=document.createElement('button');
+      b.type='button'; b.className=cls; b.setAttribute('data-i',i);
+      b.setAttribute('aria-label','Slide '+(i+1)+': '+title);
+      var tbox=document.createElement('span'); tbox.className='tbox';
+      var tnum=document.createElement('span'); tnum.className='tnum'; tnum.textContent=pad(i+1);
+      var tt=document.createElement('span'); tt.className='ttitle'; tt.textContent=title;
+      tbox.appendChild(tnum); tbox.appendChild(tt);
+      var nm=document.createElement('span'); nm.className='tname'; nm.textContent=pad(i+1)+' · '+title;
+      b.appendChild(tbox); b.appendChild(nm);
+      return b;
+    };
+    frag1.appendChild(mk('thumb-item'));
+    frag2.appendChild(mk('thumb-item'));
+  });
+  thumbsEl.appendChild(frag1);
+  ovGrid.appendChild(frag2);
+}
+function renderNotes(){
+  if(!nbody) return;
+  if(ntab==='general'){ nbody.innerHTML=NOTES.general||''; }
+  else { nbody.innerHTML=(NOTES.slides&&NOTES.slides[String(state.index+1)])||'<p>Slide này không có ghi chú riêng.</p>'; }
+  nbody.scrollTop=0;
+}
+var ntab='slide';
+function setHelp(open){
+  document.body.classList.toggle('help-open',!!open);
+  if(helpEl) helpEl.setAttribute('aria-hidden',open?'false':'true');
+}
 
-  function next(){ if(idx<slides.length-1) show(idx+1,1); }
-  function prev(){ if(idx>0) show(idx-1,-1); }
-
-  /* ---------------- idle ---------------- */
-  function wake(){
-    document.body.classList.remove('idle');
-    clearTimeout(idleT);
-    idleT=setTimeout(function(){
-      if(!isOpen()&&!isHelp()) document.body.classList.add('idle');
-    },3200);
+/* ============================================================
+   9. FIT / HUD
+   ============================================================ */
+var fitT=0, TB=56, RAIL=208;
+function fit(smooth){
+  var w=window.innerWidth, h=window.innerHeight;
+  var top=0,left=0,right=0,bottom=0;
+  if(state.viewMode==='preview'){
+    top=TB;
+    var notesW=state.notes ? Math.min(430,w-32)+26 : 0;
+    var railOn=state.thumbs && w>860 && (w-RAIL-notesW)>=700;
+    var railStrip=state.thumbs && w<=860;
+    if(railOn) left=RAIL;
+    if(railStrip) bottom=96;
+    document.body.classList.toggle('rail-hidden', state.thumbs && !railOn && !railStrip);
+    if(state.notes){
+      if(w>900) right=notesW;
+      else bottom=Math.max(bottom, Math.min(Math.round(h*0.46),520));
+    }
+  }else{
+    document.body.classList.remove('rail-hidden');
   }
+  var availW=Math.max(200,w-left-right);
+  var availH=Math.max(160,h-top-bottom);
+  var s=Math.min(availW/1600, availH/900);
+  if(!isFinite(s)||s<=0) s=.2;
+  var cx=left+availW/2, cy=top+availH/2;
+  var tx=Math.round(cx-w/2), ty=Math.round(cy-h/2);
+  if(smooth){
+    stage.style.transition='transform .5s cubic-bezier(.23,1,.32,1)';
+    clearTimeout(fitT);
+    fitT=setTimeout(function(){ stage.style.transition=''; },560);
+  }
+  stage.style.transform='translate3d('+tx+'px,'+ty+'px,0) scale('+s+')';
+  document.documentElement.style.setProperty('--hudx',tx+'px');
+}
 
-  /* ---------------- controls ---------------- */
-  if(nextBtn) nextBtn.addEventListener('click',function(e){ e.stopPropagation(); next(); });
-  if(prevBtn) prevBtn.addEventListener('click',function(e){ e.stopPropagation(); prev(); });
-  if(notesBtn) notesBtn.addEventListener('click',function(e){ e.stopPropagation(); toggleNotes(); });
+/* ============================================================
+   10. COUNT-UP
+   ============================================================ */
+function countUp(slide){
+  var els=[].slice.call(slide.querySelectorAll('[data-count]'));
+  if(!els.length) return;
+  els.forEach(function(el){
+    var to=parseFloat(el.getAttribute('data-count'));
+    var suffix=el.getAttribute('data-suffix')||'';
+    var tok=el._cu=(el._cu||0)+1;
+    if(reduce||!window.requestAnimationFrame){ el.textContent=to+suffix; return; }
+    var t0=null,dur=900;
+    el.textContent='0'+suffix;
+    function step(t){
+      if(t0===null) t0=t;
+      var p=Math.min((t-t0)/dur,1), e=1-Math.pow(1-p,3);
+      el.textContent=Math.round(to*e)+suffix;
+      if(p<1&&el.isConnected&&el._cu===tok) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  });
+}
 
-  [].slice.call(document.querySelectorAll('#notes .ntab[data-ntab]')).forEach(function(b){
-    b.addEventListener('click',function(){
-      ntab=b.getAttribute('data-ntab');
-      [].slice.call(document.querySelectorAll('#notes .ntab[data-ntab]')).forEach(function(x){
-        x.setAttribute('aria-selected',x===b?'true':'false');
+/* ============================================================
+   11. TEAM
+   ============================================================ */
+function parseNames(v){
+  if(!v) return [];
+  var list=Array.isArray(v)?v:String(v).split(',');
+  var out=[];
+  list.forEach(function(s){
+    s=String(s).replace(/\s+/g,' ').trim();
+    if(s) out.push(s);
+  });
+  return out;
+}
+function renderTeam(){
+  var host=$('team-grid');
+  if(!host) return;
+  host.innerHTML='';
+  var any=false;
+  TEAM_ROLES.forEach(function(role,i){
+    var names=parseNames(TEAM_MEMBERS[role.key]);
+    if(names.length) any=true;
+    var b=document.createElement('div');
+    b.className='team-role anim';
+    b.style.setProperty('--d',(300+i*70)+'ms');
+    var k=document.createElement('div'); k.className='k'; k.textContent=role.label;
+    var n=document.createElement('div'); n.className='n';
+    if(names.length){
+      names.forEach(function(txt){
+        var sp=document.createElement('span'); sp.textContent=txt; n.appendChild(sp);
       });
-      renderNotes();
-    });
-  });
-  var nclose=document.getElementById('nclose');
-  if(nclose) nclose.addEventListener('click',function(){ toggleNotes(false); });
-
-  if(hintEl) hintEl.addEventListener('click',function(){ toggleHelp(true); });
-  if(helpEl) helpEl.addEventListener('click',function(e){
-    if(e.target===helpEl) toggleHelp(false);
-  });
-
-  stage.addEventListener('click',function(e){
-    if(e.target.closest('a,button,summary')) return;
-    next();
-  });
-  stage.addEventListener('contextmenu',function(e){
-    e.preventDefault();
-    prev();
-  });
-
-  document.addEventListener('keydown',function(e){
-    if(e.metaKey||e.ctrlKey||e.altKey) return;
-    var k=e.key;
-    var onControl=!!(e.target&&e.target.closest&&e.target.closest('button,a,input,select,textarea'));
-    if(k==='ArrowRight'||k==='ArrowDown'||k==='PageDown'){ e.preventDefault(); next(); }
-    else if(k===' '||k==='Spacebar'){ if(!onControl){ e.preventDefault(); next(); } }
-    else if(k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp'){ e.preventDefault(); prev(); }
-    else if(k==='Home'){ e.preventDefault(); show(0,-1); }
-    else if(k==='End'){ e.preventDefault(); show(slides.length-1,1); }
-    else if(k==='n'||k==='N'){ e.preventDefault(); toggleNotes(); }
-    else if(k==='?'||k==='h'||k==='H'){ e.preventDefault(); toggleHelp(); }
-    else if(k==='Escape'){ toggleHelp(false); toggleNotes(false); }
-    else if(k==='f'||k==='F'){
-      e.preventDefault();
-      if(!document.fullscreenElement&&document.documentElement.requestFullscreen){
-        var p=document.documentElement.requestFullscreen();
-        if(p&&p.catch) p.catch(function(){});
-      }else if(document.exitFullscreen){
-        var q=document.exitFullscreen();
-        if(q&&q.catch) q.catch(function(){});
-      }
+    }else{
+      var ph=document.createElement('span'); ph.className='empty'; ph.textContent='[Tên thành viên]';
+      n.appendChild(ph);
     }
+    var d=document.createElement('div'); d.className='d'; d.textContent=role.note;
+    b.appendChild(k); b.appendChild(n); b.appendChild(d);
+    host.appendChild(b);
   });
+  var hint=$('team-hint');
+  if(hint && any) hint.style.display='none';
+}
 
-  var tx0=0,ty0=0,swiping=false;
-  stage.addEventListener('touchstart',function(e){
-    if(e.touches.length!==1){ swiping=false; return; }
-    swiping=true;
-    tx0=e.touches[0].clientX; ty0=e.touches[0].clientY;
-  },{passive:true});
-  stage.addEventListener('touchend',function(e){
-    if(!swiping||busy) return;
-    swiping=false;
-    var dx=e.changedTouches[0].clientX-tx0;
-    var dy=e.changedTouches[0].clientY-ty0;
-    if(Math.abs(dx)>56&&Math.abs(dx)>Math.abs(dy)*1.4){ if(dx<0) next(); else prev(); }
-  },{passive:true});
+/* ============================================================
+   12. IDLE
+   ============================================================ */
+var idleT=0;
+function wake(){
+  document.body.classList.remove('idle');
+  clearTimeout(idleT);
+  idleT=setTimeout(function(){
+    if(!state.notes && !state.overview && !document.body.classList.contains('help-open'))
+      document.body.classList.add('idle');
+  },3200);
+}
 
-  ['mousemove','keydown','touchstart'].forEach(function(ev){
-    document.addEventListener(ev,wake,{passive:true});
+/* ============================================================
+   13. EVENTS
+   ============================================================ */
+function on(id,ev,fn){ var el=$(id); if(el) el.addEventListener(ev,fn); }
+
+on('next','click',function(e){ e.stopPropagation(); next(); });
+on('prev','click',function(e){ e.stopPropagation(); prev(); });
+on('notes-btn','click',function(e){ e.stopPropagation(); setNotes(!state.notes); });
+on('tb-next','click',function(e){ e.stopPropagation(); next(); });
+on('tb-prev','click',function(e){ e.stopPropagation(); prev(); });
+on('tb-thumbs','click',function(){ setThumbs(!state.thumbs); });
+on('tb-notes','click',function(){ setNotes(!state.notes); });
+on('tb-present','click',function(){ togglePresent(); });
+on('peek-count','click',function(){ openOverview(); });
+on('ov-close','click',function(){ closeOverview(); });
+on('overview','click',function(e){ if(e.target===overviewEl) closeOverview(); });
+on('counter','click',function(){ openOverview(); });
+
+thumbsEl.addEventListener('click',function(e){
+  var b=e.target.closest('.thumb-item'); if(!b) return;
+  e.stopPropagation();
+  closeFlow(true);
+  goTo(parseInt(b.getAttribute('data-i'),10), 1, {instant:true, force:true});
+});
+ovGrid.addEventListener('click',function(e){
+  var b=e.target.closest('.thumb-item'); if(!b) return;
+  closeOverview();
+  closeFlow(true);
+  goTo(parseInt(b.getAttribute('data-i'),10), 1, {instant:true, force:true});
+});
+
+/* A/B/C cards */
+[].slice.call(document.querySelectorAll('.anscard')).forEach(function(card){
+  card.addEventListener('click',function(e){
+    e.stopPropagation();
+    openFlow(card.getAttribute('data-ans'));
   });
+  card.addEventListener('keydown',function(e){
+    if(e.key==='Enter'||e.key===' '){ e.preventDefault(); e.stopPropagation(); openFlow(card.getAttribute('data-ans')); }
+  });
+});
 
-  /* ---------------- boot ---------------- */
-  fit();
-  var start=parseInt((location.hash||'').replace('#',''),10);
-  if(!(start>=1&&start<=slides.length)) start=1;
-  show(start-1,1);
+/* answer flow buttons */
+flowEl.addEventListener('click',function(e){
+  var b=e.target.closest('[data-af]');
+  if(!b) return;
+  e.stopPropagation();
+  var act=b.getAttribute('data-af');
+  if(act==='next') flowNext();
+  else if(act==='back') flowPrev();
+  else if(act==='close') closeFlow();
+  else if(act==='skip') flowToMain(true);
+  else if(act==='main') flowToMain(false);
+});
+
+/* notes tabs */
+[].slice.call(document.querySelectorAll('#notes .ntab[data-ntab]')).forEach(function(b){
+  b.addEventListener('click',function(){
+    ntab=b.getAttribute('data-ntab');
+    [].slice.call(document.querySelectorAll('#notes .ntab[data-ntab]')).forEach(function(x){
+      x.setAttribute('aria-selected',x===b?'true':'false');
+    });
+    renderNotes();
+  });
+});
+on('nclose','click',function(){ setNotes(false); });
+if(hintEl) hintEl.addEventListener('click',function(){ setHelp(true); });
+if(helpEl) helpEl.addEventListener('click',function(e){ if(e.target===helpEl) setHelp(false); });
+
+/* click nền slide = next, nhưng bỏ qua mọi thứ tương tác */
+stage.addEventListener('click',function(e){
+  if(state.flowOpen) return;
+  if(e.target.closest('a,button,[data-no-advance],input,select,textarea,label')) return;
+  next();
+});
+stage.addEventListener('contextmenu',function(e){
+  if(state.flowOpen) return;
+  e.preventDefault();
+  prev();
+});
+
+document.addEventListener('keydown',function(e){
+  if(e.metaKey||e.ctrlKey||e.altKey) return;
+  var k=e.key;
+  if(k==='Escape'){
+    if(state.overview){ e.preventDefault(); closeOverview(); return; }
+    if(state.flowOpen){ e.preventDefault(); closeFlow(); return; }
+    if(document.body.classList.contains('help-open')){ e.preventDefault(); setHelp(false); return; }
+    if(state.viewMode==='present'){ e.preventDefault(); exitPresent(); return; }
+    if(state.notes){ e.preventDefault(); setNotes(false); return; }
+    return;
+  }
+  if(state.overview) return;
+  var onControl=!!(e.target&&e.target.closest&&e.target.closest('button,a,input,select,textarea'));
+  if(k==='ArrowRight'||k==='ArrowDown'||k==='PageDown'){ e.preventDefault(); next(); }
+  else if(k===' '||k==='Spacebar'){ if(!onControl){ e.preventDefault(); next(); } }
+  else if(k==='ArrowLeft'||k==='ArrowUp'||k==='PageUp'){ e.preventDefault(); prev(); }
+  else if(k==='Home'){ e.preventDefault(); closeFlow(true); goTo(0,-1,{force:true}); }
+  else if(k==='End'){ e.preventDefault(); closeFlow(true); goTo(slides.length-1,1,{force:true}); }
+  else if(k==='n'||k==='N'){ if(state.viewMode==='preview'){ e.preventDefault(); setNotes(!state.notes); } }
+  else if(k==='?'||k==='h'||k==='H'){ if(state.viewMode==='preview'){ e.preventDefault(); setHelp(!document.body.classList.contains('help-open')); } }
+  else if(k==='f'||k==='F'){ e.preventDefault(); togglePresent(); }
+});
+
+/* vuốt ngang */
+var tx0=0,ty0=0,swiping=false;
+stage.addEventListener('touchstart',function(e){
+  if(e.touches.length!==1){ swiping=false; return; }
+  swiping=true; tx0=e.touches[0].clientX; ty0=e.touches[0].clientY;
+},{passive:true});
+stage.addEventListener('touchend',function(e){
+  if(!swiping) return;
+  swiping=false;
+  var dx=e.changedTouches[0].clientX-tx0;
+  var dy=e.changedTouches[0].clientY-ty0;
+  if(Math.abs(dx)>56 && Math.abs(dx)>Math.abs(dy)*1.4){ if(dx<0) next(); else prev(); }
+},{passive:true});
+
+document.addEventListener('mousemove',function(e){
   wake();
+  var near=state.viewMode==='present' && e.clientY<=72;
+  document.body.classList.toggle('peek-on',near);
+});
+['keydown','touchstart'].forEach(function(ev){ document.addEventListener(ev,wake,{passive:true}); });
+window.addEventListener('mousemove',function(e){ if(state.viewMode==='present' && e.clientY>90) document.body.classList.remove('peek-on'); });
 
-  window.addEventListener('resize',function(){ fit(); });
-  window.addEventListener('hashchange',function(){
-    var n=parseInt((location.hash||'').replace('#',''),10);
-    if(n>=1&&n<=slides.length&&n-1!==idx) show(n-1,(n-1>idx)?1:-1);
-  });
-  if(MQ.addEventListener) MQ.addEventListener('change',function(){ fit(); });
-  else if(MQ.addListener) MQ.addListener(function(){ fit(); });
+window.addEventListener('resize',function(){ fit(); });
+window.addEventListener('hashchange',function(){
+  var n=parseInt((location.hash||'').replace('#',''),10);
+  if(!(n>=1&&n<=slides.length)) return;
+  if(n-1===state.index) return;
+  closeFlow(true);
+  goTo(n-1,(n-1>state.index)?1:-1,{force:true});
+});
+document.addEventListener('fullscreenchange',function(){
+  if(!document.fullscreenElement && state.viewMode==='present'){
+    state.viewMode='preview';
+    document.body.classList.remove('mode-present','peek-on','cssfull');
+    document.body.classList.add('mode-preview');
+    setThumbs(state.thumbsBefore!==false);
+    fit(true);
+  }
+});
+if(MQ){
+  var onMQ=function(){ reduce=MQ.matches; fit(true); };
+  if(MQ.addEventListener) MQ.addEventListener('change',onMQ);
+  else if(MQ.addListener) MQ.addListener(onMQ);
+}
+
+/* ============================================================
+   14. BOOT
+   ============================================================ */
+buildThumbs();
+renderTeam();
+document.body.classList.add('mode-preview','thumbs-open');
+state.thumbs=true;
+fit();
+var start=parseInt((location.hash||'').replace('#',''),10);
+if(!(start>=1&&start<=slides.length)) start=1;
+goTo(start-1,1,{force:true});
+syncChrome();
+wake();
+
+/* expose một cửa sổ điều khiển nhỏ để kiểm thử / nhúng */
+window.__deck = {
+  state:state,
+  go:function(n,inst){ goTo(n,1,{instant:!!inst,force:true}); },
+  next:next, prev:prev,
+  flow:openFlow, closeFlow:closeFlow, present:startPresent, exit:exitPresent,
+  overview:openOverview, closeOverview:closeOverview,
+  notes:setNotes, thumbs:setThumbs, fit:fit
+};
 })();
 </script>
 </body>
