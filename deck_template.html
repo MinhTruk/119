@@ -5,21 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mạng xã hội là con dao hai lưỡi? — Bài thuyết trình</title>
 <style>
-@font-face{font-family:"Be Vietnam Pro";src:url(data:font/ttf;base64,__FONT_REG__) format("truetype");font-weight:400;font-style:normal;font-display:block}
-@font-face{font-family:"Be Vietnam Pro";src:url(data:font/ttf;base64,__FONT_SB__) format("truetype");font-weight:600;font-style:normal;font-display:block}
-@font-face{font-family:"Be Vietnam Pro";src:url(data:font/ttf;base64,__FONT_BOLD__) format("truetype");font-weight:700;font-style:normal;font-display:block}
-@font-face{font-family:"Be Vietnam Pro";src:url(data:font/ttf;base64,__FONT_XB__) format("truetype");font-weight:800;font-style:normal;font-display:block}
+@font-face{font-family:"Roboto Slab";src:url(__FONT_SLAB__) format("truetype");font-weight:100 900;font-style:normal;font-display:block}
 
 :root{
   --white:#fff; --blue:#2563EB; --red:#EF4444; --navy:#14213D;
-  --lblue:#EFF6FF; --lred:#FEF2F2; --hair:#E3E6EC; --muted:#8B93A7;
+  --lblue:#EFF6FF; --lred:#FEF2F2; --hair:#E3E6EC; --muted:#475569;
   --ease-out:cubic-bezier(.23,1,.32,1);
   --ease-slide:cubic-bezier(.4,0,.2,1);
   --ease-in-out:cubic-bezier(.77,0,.175,1);
 }
 *{box-sizing:border-box}
 html,body{height:100%;margin:0;overflow:hidden;background:#0A1020;
-  font-family:"Be Vietnam Pro","Inter",Aptos,Arial,sans-serif;color:var(--navy);
+  font-family:"Roboto Slab",serif;color:var(--navy);
   -webkit-font-smoothing:antialiased}
 #viewport{position:fixed;inset:0;overflow:hidden;
   background:radial-gradient(120% 90% at 50% 0%,#13203a 0%,#0A1020 60%,#070b15 100%)}
@@ -47,12 +44,12 @@ html,body{height:100%;margin:0;overflow:hidden;background:#0A1020;
   letter-spacing:.22em;color:var(--blue);text-transform:uppercase}
 .eyebrow.red{color:var(--red)}
 .kicker{font-size:17px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin:0}
-.p{font-size:23px;line-height:1.45;margin:0}
+.p{font-size:25px;line-height:1.45;margin:0}
 .muted{color:var(--muted)}
 .rule{position:absolute;height:1px;background:var(--hair)}
-.pn{position:absolute;right:84px;bottom:34px;font-size:16px;color:var(--muted);font-weight:600}
-.src{font-size:15px;line-height:1.35;color:var(--muted);margin:0}
-.mini{font-size:15px;line-height:1.4;color:var(--muted);margin:0}
+.pn{position:absolute;right:84px;bottom:34px;font-size:18px;color:var(--muted);font-weight:600}
+.src{font-size:17px;line-height:1.35;color:var(--muted);margin:0}
+.mini{font-size:17px;line-height:1.4;color:var(--muted);margin:0}
 a{color:inherit;text-decoration:none}
 .link:hover{text-decoration:underline}
 .dim{opacity:.75}
@@ -60,7 +57,7 @@ a{color:inherit;text-decoration:none}
 /* ---------- primitives ---------- */
 .t{position:absolute}
 .bullets{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.bullets li{position:relative;padding-left:24px;font-size:22px;line-height:1.34}
+.bullets li{position:relative;padding-left:24px;font-size:24px;line-height:1.34}
 .bullets li::before{content:"";position:absolute;left:0;top:.6em;width:7px;height:7px;background:var(--navy)}
 .bullets.blue li::before{background:var(--blue)}
 .bullets.red li::before{background:var(--red)}
@@ -111,6 +108,12 @@ a{color:inherit;text-decoration:none}
 .phone .half.r{right:0;background:var(--lred)}
 .phone .split{position:absolute;top:0;bottom:0;left:50%;width:1px;background:var(--hair)}
 .phone .notch{position:absolute;top:6px;left:50%;margin-left:-30px;width:60px;height:6px;border-radius:3px;background:#fff;z-index:3}
+.phone-icons{position:absolute;inset:11px;border-radius:20px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:10px;padding:26px 18px;opacity:0;transform:scale(.85);transition:opacity .32s var(--ease-out),transform .32s var(--ease-out);pointer-events:none;z-index:2;background:rgba(255,255,255,.92)}
+.phone-icons.show{opacity:1;transform:scale(1)}
+.phone-icons .soc{position:relative;border-radius:16px;display:grid;place-items:center;background:var(--c);overflow:hidden;opacity:0;transform:scale(.7);transition:opacity .28s var(--ease-out),transform .28s var(--ease-out)}
+.phone-icons.show .soc{opacity:1;transform:scale(1);transition-delay:calc(var(--i)*90ms)}
+.phone-icons .soc img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:8px}
+.phone-icons .soc .soc-fallback{font-size:13px;font-weight:800;color:#fff;text-transform:lowercase;letter-spacing:0}
 .bar-line{position:absolute;height:7px;border-radius:4px}
 .tick{position:absolute;width:9px;height:9px;border-radius:2px}
 .wire{stroke-dasharray:1;stroke-dashoffset:1}
@@ -318,8 +321,8 @@ body.overview-open #overview{display:block}
 #answerflow .af-chip-row{display:flex;align-items:baseline;gap:12px;margin-top:6px}
 #answerflow .af-chip-row b{font-size:30px;font-weight:800;color:var(--blue);line-height:1}
 #answerflow .af-chip-row span{font-size:21px;font-weight:700;color:var(--navy);line-height:1.2}
-.af .af-step{position:absolute;right:84px;bottom:58px;font-size:15px;font-weight:700;letter-spacing:.16em;
-  color:var(--muted);font-variant-numeric:tabular-nums}
+.af .af-step{position:absolute;right:84px;bottom:108px;font-size:18px;font-weight:700;letter-spacing:.16em;
+  color:var(--navy);font-variant-numeric:tabular-nums;pointer-events:none}
 .af .af-note{position:absolute;left:84px;bottom:118px;width:900px;margin:0;font-size:16px;line-height:1.45;color:var(--muted)}
 .af .af-rule{position:absolute;left:84px;bottom:96px;width:1432px;height:1px;background:var(--hair)}
 .af .af-foot{position:absolute;left:84px;right:84px;bottom:30px;display:flex;align-items:center;gap:10px}
@@ -357,12 +360,20 @@ body.overview-open #overview{display:block}
 #carrier .ans-go{opacity:0!important}
 
 /* ================= team grid ================= */
-.team-grid{position:absolute;left:84px;top:244px;width:1432px;display:grid;
+.team-grid{position:absolute;left:84px;top:272px;width:1432px;display:grid;
   grid-template-columns:1fr 1fr;column-gap:56px;row-gap:22px}
 .team-role .k{font-size:14px;font-weight:700;letter-spacing:.16em;color:#96B4F5}
 .team-role .n{display:flex;flex-wrap:wrap;gap:2px 20px;margin-top:7px;font-size:29px;font-weight:700;
   line-height:1.24;color:#fff}
 .team-role .n .empty{color:rgba(255,255,255,.34);font-weight:600;font-size:24px}
+
+/* ================= debate grid ================= */
+.debate-grid{position:absolute;left:84px;top:560px;width:1432px;display:grid;
+  grid-template-columns:repeat(4,1fr);column-gap:24px}
+.debate-card{padding:22px 20px 24px;border:1px solid rgba(255,255,255,.14);
+  background:rgba(255,255,255,.06);border-radius:14px}
+.debate-card .num{font-size:13px;font-weight:700;letter-spacing:.18em;color:#96B4F5}
+.debate-card .name{margin-top:12px;font-size:28px;font-weight:700;line-height:1.2;color:#fff}
 .team-role .d{margin-top:7px;font-size:17px;line-height:1.35;color:rgba(255,255,255,.62)}
 
 /* ================= typewriter ================= */
@@ -443,10 +454,10 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
   <p class="t p anim muted" style="--d:520ms;left:84px;top:604px;width:744px;font-size:33px">Một góc nhìn đa chiều từ thế hệ trẻ.</p>
   <div class="rule anim" style="--d:600ms;left:84px;top:690px;width:732px"></div>
   <p class="t anim mini" style="--d:660ms;left:84px;top:714px;width:768px;font-size:18px;line-height:1.5">
-    Nhóm thực hiện: [Tên nhóm] &nbsp;·&nbsp; Lớp: [Lớp] &nbsp;·&nbsp; [Ngày trình bày]</p>
+    Nhóm thực hiện: Nhóm 1 &nbsp;·&nbsp; Lớp: 11/9 &nbsp;·&nbsp; 08/12/2026</p>
 
   <!-- phone -->
-  <div class="phone anim pop" style="--d:420ms;left:1146px;top:144px;width:192px;height:462px">
+  <div class="phone anim pop" id="cover-phone" role="button" tabindex="0" aria-label="Mở mạng xã hội trên điện thoại" style="--d:420ms;left:1146px;top:144px;width:192px;height:462px;cursor:pointer">
     <div class="screen">
       <div class="half l"></div><div class="half r"></div><div class="split"></div>
       <div class="bar-line" style="left:22px;top:56px;width:52px;background:#B9C6DE"></div>
@@ -459,6 +470,14 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
       <div class="bar-line" style="right:22px;top:240px;width:30px;background:#F2BFBF"></div>
     </div>
     <div class="notch"></div>
+    <div class="phone-icons" id="phone-icons" aria-hidden="true">
+      <div class="soc" style="--i:0;--c:#1877F2"><span class="soc-fallback">f</span><img src="https://cdn.simpleicons.org/facebook/ffffff" alt="Facebook" onerror="this.style.display='none'" loading="lazy"></div>
+      <div class="soc" style="--i:1;--c:#E4405F"><span class="soc-fallback">ig</span><img src="https://cdn.simpleicons.org/instagram/ffffff" alt="Instagram" onerror="this.style.display='none'" loading="lazy"></div>
+      <div class="soc" style="--i:2;--c:#000000"><span class="soc-fallback">tt</span><img src="https://cdn.simpleicons.org/tiktok/ffffff" alt="TikTok" onerror="this.style.display='none'" loading="lazy"></div>
+      <div class="soc" style="--i:3;--c:#FF0000"><span class="soc-fallback">yt</span><img src="https://cdn.simpleicons.org/youtube/ffffff" alt="YouTube" onerror="this.style.display='none'" loading="lazy"></div>
+      <div class="soc" style="--i:4;--c:#0068FF"><span class="soc-fallback">Z</span><img src="https://cdn.simpleicons.org/zalo/ffffff" alt="Zalo" onerror="this.style.display='none'" loading="lazy"></div>
+      <div class="soc" style="--i:5;--c:#00B2FF"><span class="soc-fallback">m</span><img src="https://cdn.simpleicons.org/messenger/ffffff" alt="Messenger" onerror="this.style.display='none'" loading="lazy"></div>
+    </div>
   </div>
 
   <!-- left connectors: benefits -->
@@ -820,53 +839,17 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
   <div class="pn anim fade" style="--d:640ms">10</div>
 </section>
 
-<!-- ==================================================== 11 REBUTTAL A -->
-<section class="slide" data-title="Phản biện 10A">
-  <div class="eyebrow red anim" style="--d:60ms;top:74px">Phản biện / 10A</div>
-  <h1 class="t h3 anim" style="--d:130ms;left:84px;top:108px;width:1368px">Trách nhiệm chỉ thuộc về người dùng?</h1>
-  <div class="rule anim" style="--d:190ms;left:84px;top:194px;width:1432px"></div>
-
-  <div class="anim" style="--d:260ms;position:absolute;left:84px;top:214px;font-size:15px;font-weight:700;letter-spacing:.14em;color:var(--red)">CLAIM</div>
-  <p class="t anim" style="--d:290ms;left:252px;top:209px;width:1248px;font-size:32px;font-weight:700;line-height:1.25">“Mạng xã hội chỉ là công cụ, nên người dùng hoàn toàn chịu trách nhiệm.”</p>
-
-  <div class="anim fade" style="--d:380ms;position:absolute;left:245px;top:342px;width:2px;height:36px;background:var(--muted)"></div>
-  <div class="anim" style="--d:420ms;position:absolute;left:84px;top:372px;font-size:15px;font-weight:700;letter-spacing:.14em;color:var(--navy)">PHẢN BIỆN</div>
-  <ul class="bullets navy anim" style="--d:450ms;position:absolute;left:252px;top:374px;width:1236px;font-size:22px;gap:22px">
-    <li>Người dùng có trách nhiệm, nhưng không phải yếu tố duy nhất.</li>
-    <li>Thuật toán đề xuất, thiết kế nền tảng và cơ chế kiểm duyệt nội dung cũng định hình trải nghiệm.</li>
-    <li>Trách nhiệm cần chia sẻ giữa cá nhân, nền tảng và xã hội.</li></ul>
-
-  <div class="anim fade" style="--d:620ms;position:absolute;left:245px;top:612px;width:2px;height:36px;background:var(--muted)"></div>
-  <div class="anim" style="--d:660ms;position:absolute;left:84px;top:642px;font-size:15px;font-weight:700;letter-spacing:.14em;color:var(--blue)">BẰNG CHỨNG</div>
-  <p class="t anim" style="--d:690ms;left:252px;top:638px;width:1248px;font-size:21px;line-height:1.4">Lập luận này dựa trên cơ chế, không dựa trên một con số: thứ tự nội dung người dùng nhìn thấy do hệ thống đề xuất quyết định, và người dùng không kiểm soát được thứ tự đó.</p>
-  <p class="t src anim" style="--d:760ms;left:252px;top:762px;width:1248px;font-size:15px">Giới hạn: chưa có bằng chứng định lượng đủ mạnh cho phạm vi học sinh Việt Nam, nên đây là lập luận định tính.</p>
-  <div class="pn anim fade" style="--d:800ms">11</div>
+<!-- ==================================================== 11 PHẢN BIỆN -->
+<section class="slide" data-title="Phản biện">
+  <div class="eyebrow anim" style="--d:60ms;top:110px">Phản biện / 10</div>
+  <h1 class="t h-xl anim" style="--d:180ms;left:84px;top:230px;width:1432px;text-align:center">PHẢN BIỆN</h1>
+  <p class="t anim" style="--d:320ms;left:84px;top:470px;width:1432px;text-align:center;font-size:24px;color:var(--muted)">Mời người phản biện tiếp quản phần trình bày.</p>
+  <div class="t anim" style="--d:360ms;left:84px;top:520px;width:1432px;text-align:center;font-size:15px;font-weight:700;letter-spacing:.18em;color:#96B4F5">ĐẠI DIỆN TRANH BIỆN</div>
+  <div class="debate-grid" id="debate-grid"></div>
+  <div class="pn anim fade" style="--d:420ms">11</div>
 </section>
 
-<!-- ==================================================== 12 REBUTTAL B -->
-<section class="slide" data-title="Phản biện 10B">
-  <div class="eyebrow red anim" style="--d:60ms;top:74px">Phản biện / 10B</div>
-  <h1 class="t h3 anim" style="--d:130ms;left:84px;top:108px;width:1368px">Nên tránh xa hoàn toàn mạng xã hội?</h1>
-  <div class="rule anim" style="--d:190ms;left:84px;top:194px;width:1432px"></div>
-
-  <div class="anim" style="--d:260ms;position:absolute;left:84px;top:214px;font-size:15px;font-weight:700;letter-spacing:.14em;color:var(--red)">CLAIM</div>
-  <p class="t anim" style="--d:290ms;left:252px;top:209px;width:1248px;font-size:32px;font-weight:700;line-height:1.25">“Người trẻ nên tránh xa hoàn toàn mạng xã hội.”</p>
-
-  <div class="anim fade" style="--d:380ms;position:absolute;left:245px;top:342px;width:2px;height:36px;background:var(--muted)"></div>
-  <div class="anim" style="--d:420ms;position:absolute;left:84px;top:372px;font-size:15px;font-weight:700;letter-spacing:.14em;color:var(--navy)">PHẢN BIỆN</div>
-  <ul class="bullets navy anim" style="--d:450ms;position:absolute;left:252px;top:374px;width:1236px;font-size:22px;gap:22px">
-    <li>Mạng xã hội cũng hỗ trợ học tập, sáng tạo và kết nối.</li>
-    <li>Cấm đoán không tạo ra năng lực sử dụng an toàn.</li>
-    <li>Giải pháp nên tập trung vào kỹ năng số và hỗ trợ từ gia đình, nhà trường.</li></ul>
-
-  <div class="anim fade" style="--d:620ms;position:absolute;left:245px;top:612px;width:2px;height:36px;background:var(--muted)"></div>
-  <div class="anim" style="--d:660ms;position:absolute;left:84px;top:642px;font-size:15px;font-weight:700;letter-spacing:.14em;color:var(--blue)">BẰNG CHỨNG</div>
-  <p class="t anim" style="--d:690ms;left:252px;top:638px;width:1248px;font-size:21px;line-height:1.4">74% thanh thiếu niên được khảo sát cảm thấy kết nối hơn với cuộc sống của bạn bè; 63% cho rằng mạng xã hội là không gian thể hiện sự sáng tạo.</p>
-  <p class="t src anim" style="--d:760ms;left:252px;top:762px;width:1248px;font-size:15px">Nguồn: Pew Research Center, khảo sát thanh thiếu niên Mỹ, thực hiện 2024, công bố 2025. Không đại diện cho Việt Nam.</p>
-  <div class="pn anim fade" style="--d:800ms">12</div>
-</section>
-
-<!-- ==================================================== 13 SCENARIOS -->
+<!-- ==================================================== 12 SCENARIOS -->
 <section class="slide" data-title="Tình huống">
   <div class="eyebrow anim" style="--d:60ms;top:86px">Tình huống / 11</div>
   <h1 class="t h1s anim" style="--d:140ms;left:84px;top:122px;width:1200px">Khi con dao được sử dụng</h1>
@@ -890,10 +873,10 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
     <p style="margin:0;font-size:35px;font-weight:700;color:#fff">Vấn đề nằm ở nền tảng, người sử dụng hay cả hai?</p></div>
 
   <p class="t mini anim" style="--d:560ms;left:84px;top:780px;width:1260px;font-size:16px">Hai tình huống trên là ví dụ minh họa, không phải sự kiện có thật và không dựa trên một cá nhân cụ thể.</p>
-  <div class="pn anim fade" style="--d:600ms">13</div>
+  <div class="pn anim fade" style="--d:600ms">12</div>
 </section>
 
-<!-- ==================================================== 14 SOLUTION -->
+<!-- ==================================================== 13 SOLUTION -->
 <section class="slide" data-title="Giải pháp">
   <div class="eyebrow anim" style="--d:60ms;top:74px">Giải pháp / 12</div>
   <h1 class="t h2 anim" style="--d:130ms;left:84px;top:108px;width:1368px">Làm chủ mạng xã hội, đừng để mạng xã hội làm chủ bạn</h1>
@@ -927,10 +910,10 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
 
   <div class="rule anim" style="--d:860ms;left:84px;top:714px;width:1432px"></div>
   <p class="t anim" style="--d:890ms;left:84px;top:732px;width:1428px;font-size:22px;line-height:1.4;color:var(--muted)">Ba lớp trách nhiệm này chỉ có hiệu quả khi được thực hiện cùng lúc. Không lớp nào thay thế được lớp nào.</p>
-  <div class="pn anim fade" style="--d:920ms">14</div>
+  <div class="pn anim fade" style="--d:920ms">13</div>
 </section>
 
-<!-- ==================================================== 15 SOURCES + QR -->
+<!-- ==================================================== 14 SOURCES + QR -->
 <section class="slide" data-title="Nguồn">
   <div class="eyebrow anim" style="--d:60ms;top:74px">Nguồn / 13</div>
   <h1 class="t h1 anim" style="--d:130ms;left:84px;top:108px;width:1080px;font-size:50px">Facts. Sources. Credibility.</h1>
@@ -970,20 +953,21 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
   </a>
 
   <p class="t src anim" style="--d:600ms;left:84px;top:718px;width:1428px;font-size:15px">Chú thích nguồn xuất hiện trực tiếp trên từng slide sử dụng số liệu. Không có hình ảnh nào ngoài thumbnail YouTube gốc.</p>
-  <div class="pn anim fade" style="--d:640ms">15</div>
+  <div class="pn anim fade" style="--d:640ms">14</div>
 </section>
 
-<!-- ==================================================== 16 CREDITS -->
+<!-- ==================================================== 15 CREDITS -->
 <section class="slide" data-title="Nhóm thực hiện" style="background:#14213D">
-  <div class="eyebrow anim" style="--d:60ms;top:102px;color:#96B4F5">Nhóm thực hiện / 14</div>
-  <h1 class="t h2 anim" style="--d:140ms;left:84px;top:138px;width:1120px;color:#fff">The people behind this presentation</h1>
-  <div class="rule anim" style="--d:220ms;left:84px;top:222px;width:840px;background:rgba(255,255,255,.22)"></div>
+  <div class="eyebrow anim" style="--d:60ms;top:102px;color:#96B4F5">Nhóm thực hiện / 15</div>
+  <h1 class="t h2 anim" style="--d:140ms;left:84px;top:138px;width:1180px;color:#fff">Mạng xã hội là con dao hai lưỡi?</h1>
+  <p class="t anim" style="--d:180ms;left:84px;top:196px;width:1360px;font-size:21px;font-weight:600;line-height:1.35;color:#96B4F5">Nhóm thực hiện · Lớp 11/9 · Nhóm 1 · Ngày trình bày 08/12/2026</p>
+  <div class="rule anim" style="--d:220ms;left:84px;top:236px;width:840px;background:rgba(255,255,255,.22)"></div>
 
   <div class="team-grid" id="team-grid"></div>
   <p class="t mini anim" id="team-hint" style="--d:680ms;left:84px;top:812px;width:1200px;font-size:15px;color:rgba(255,255,255,.45)">Nhập tên trong <b style="color:rgba(255,255,255,.7)">TEAM_MEMBERS</b> ở cuối file, mỗi vai trò một chuỗi phân tách bằng dấu phẩy.</p>
 </section>
 
-<!-- ==================================================== 17 FINAL -->
+<!-- ==================================================== 16 FINAL -->
 <section class="slide" data-title="Kết" style="background:#14213D">
   <h1 class="t anim" style="--d:200ms;left:108px;top:150px;width:1032px;font-size:52px;font-weight:800;line-height:1.18;color:#fff;letter-spacing:-.01em;margin:0">
     CÔNG NGHỆ KHÔNG<br>QUYẾT ĐỊNH TƯƠNG LAI<br>CỦA BẠN. CÁCH BẠN<br>SỬ DỤNG NÓ THÌ CÓ THỂ.</h1>
@@ -1083,7 +1067,7 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
 <div id="chrome">
   <header id="toolbar">
     <span class="tb-title">Mạng xã hội là con dao hai lưỡi? — Bài thuyết trình</span>
-    <span class="tb-count" id="tb-count" role="status" aria-live="polite">01 / 17</span>
+    <span class="tb-count" id="tb-count" role="status" aria-live="polite">01 / 16</span>
     <div class="tb-group">
       <button id="tb-prev" type="button" aria-label="Slide trước" title="Slide trước (←)">‹</button>
       <button id="tb-next" type="button" aria-label="Slide sau" title="Slide sau (→)">›</button>
@@ -1092,16 +1076,16 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
       <button id="tb-present" type="button" class="primary" title="Trình chiếu toàn màn hình (F)">Trình chiếu</button>
     </div>
   </header>
-  <aside id="thumbs" aria-label="Danh sách 17 slide"></aside>
+  <aside id="thumbs" aria-label="Danh sách 16 slide"></aside>
 </div>
 
-<div id="peek"><button id="peek-count" type="button" aria-label="Xem nhanh các slide">01 / 17</button></div>
+<div id="peek"><button id="peek-count" type="button" aria-label="Xem nhanh các slide">01 / 16</button></div>
 
 <div id="overview" role="dialog" aria-modal="true" aria-label="Xem nhanh các slide" aria-hidden="true">
   <div class="ov-sheet">
     <div class="ov-head">
       <b>XEM NHANH</b>
-      <span id="ov-count">01 / 17</span>
+      <span id="ov-count">01 / 16</span>
       <button id="ov-close" type="button" aria-label="Đóng xem nhanh">✕</button>
     </div>
     <div id="ov-grid"></div>
@@ -1112,7 +1096,7 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
   <button id="prev" aria-label="Trang trước" title="Trang trước (← hoặc chuột phải)">
     <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
   </button>
-  <span id="counter" role="status" aria-live="polite">01 / 17</span>
+  <span id="counter" role="status" aria-live="polite">01 / 16</span>
   <button id="next" aria-label="Trang sau" title="Trang sau (→ hoặc chuột trái)">
     <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
   </button>
@@ -1159,18 +1143,16 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
 /* Nhập tên thành viên: mỗi vai trò một chuỗi, phân tách bằng dấu phẩy.
    Ví dụ: leader:"Nguyễn Minh Anh, Trần Quốc Bảo". Để trống nếu chưa có. */
 var TEAM_MEMBERS = {
-  leader:       "",
-  research:     "",
-  content:      "",
-  design:       "",
-  presentation: ""
+  slide:        "Kỳ Thư, Minh Trúc, Tuấn",
+  research:     "Xuân Thắng, Hoàng My, Nhã Tú, Công Tú, Quang Thuận",
+  presentation: "Đức Thiện, Nhật Tuấn",
+  debate:       "Kỳ Thư, Đức Thiện, Hồng Phấn, Nhật Tuấn"
 };
 var TEAM_ROLES = [
-  {key:'leader',       label:'PROJECT LEADER',    note:'Điều phối nội dung và tổng hợp.'},
-  {key:'research',     label:'RESEARCH TEAM',     note:'Tìm kiếm số liệu và kiểm chứng nguồn.'},
-  {key:'content',      label:'CONTENT TEAM',      note:'Xây dựng lập luận và phản biện.'},
-  {key:'design',       label:'DESIGN TEAM',       note:'Thiết kế slide và hình ảnh.'},
-  {key:'presentation', label:'PRESENTATION TEAM', note:'Thuyết trình và kết nối nội dung.'}
+  {key:'slide',        label:'SLIDE',         note:'Thiết kế slide và hình ảnh.'},
+  {key:'research',     label:'TÌM NỘI DUNG',  note:'Tìm kiếm số liệu và kiểm chứng nguồn.'},
+  {key:'presentation', label:'THUYẾT TRÌNH',  note:'Thuyết trình và kết nối nội dung.'},
+  {key:'debate',       label:'TRANH BIỆN',    note:''}
 ];
 
 var ANSWERS = {
@@ -1238,6 +1220,35 @@ var prevBtn = $('prev'), nextBtn = $('next'), notesBtn = $('notes-btn');
 var MQ = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
 var reduce = !!(MQ && MQ.matches);
 
+/* phone icons (slide 01) */
+var phoneEl = $('cover-phone');
+var phoneIcons = $('phone-icons');
+var phoneTimers = [];
+function clearPhoneTimers(){ phoneTimers.forEach(function(t){ clearTimeout(t); }); phoneTimers=[]; }
+function setPhoneIcons(show){ if(phoneIcons) phoneIcons.classList.toggle('show', !!show); }
+function startPhoneAuto(){
+  clearPhoneTimers();
+  if(!phoneIcons) return;
+  setPhoneIcons(false);
+  if(reduce){ setPhoneIcons(true); return; }
+  var t1=setTimeout(function(){
+    setPhoneIcons(true);
+    var t2=setTimeout(function(){ setPhoneIcons(false); }, 2200);
+    phoneTimers.push(t2);
+  }, 2000);
+  phoneTimers.push(t1);
+}
+function phoneActivate(){
+  clearPhoneTimers();
+  setPhoneIcons(true);
+  var t=setTimeout(function(){ setPhoneIcons(false); }, 2200);
+  phoneTimers.push(t);
+}
+if(phoneEl){
+  phoneEl.addEventListener('click', function(e){ e.stopPropagation(); phoneActivate(); });
+  phoneEl.addEventListener('keydown', function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); e.stopPropagation(); phoneActivate(); } });
+}
+
 /* ============================================================
    2. STATE — một nguồn trạng thái duy nhất
    ============================================================ */
@@ -1280,8 +1291,7 @@ var SCORE = {
   '12-13':{k:'depth', o:340,i:470},
   '13-14':{k:'push',  o:460,i:460,share:['qbar','sharebar'],blade:{y:192,c:'blue'}},
   '14-15':{k:'push',  o:440,i:440},
-  '15-16':{k:'focus', o:340,i:460},
-  '16-17':{k:'depth', o:460,i:560,blade:{y:552,c:'blue'}}
+  '15-16':{k:'focus', o:340,i:460,blade:{y:552,c:'blue'}}
 };
 
 function setPose(el,p){
@@ -1581,6 +1591,7 @@ function goTo(n,dir,opts){
   writeHash(n);
   countUp(nxt);
   startTypewriter(nxt);
+  if(n===0) startPhoneAuto(); else { clearPhoneTimers(); setPhoneIcons(false); }
   if(!reduce && !instant) frameCursor();
   if(share) shareRun(share,dOut,dIn);
 
@@ -1665,6 +1676,7 @@ function openFlow(ans){
 }
 function closeFlow(silent){
   if(!state.flowOpen) return;
+  flowToken++; /* vô hiệu hoá mọi timer cũ của flow */
   state.flowOpen=false;
   state.answer=null;
   state.step=1;
@@ -1675,15 +1687,25 @@ function closeFlow(silent){
     if(el) el.classList.remove('active');
   }
   clearTimeout(navTimer);
+  navTimer=0;
+  shareRestore();
+  /* khôi phục các card A/B/C */
+  [].slice.call(document.querySelectorAll('.anscard')).forEach(function(c){
+    c.style.visibility='';
+    c.classList.remove('out');
+  });
+  var chip=$('af-chip');
+  if(chip) chip.style.visibility='';
+
   var cur=slides[state.index];
   if(cur){
-    cur.classList.remove('out');
-    setDur(cur,0,0,0,0);
-    setPose(cur,{x:0,y:-12,s:.995});
+    killAnims(cur);
+    cur.classList.remove('out','active','run');
+    resetSlide(cur);
     void cur.offsetWidth;
-    setDur(cur,420,0,0,260);
-    cur.classList.add('active');
+    cur.classList.add('active','run');
     setPose(cur,ZERO);
+    setDur(cur,0,0,0,0);
   }
   syncChrome();
 }
@@ -1930,12 +1952,27 @@ function renderTeam(){
       var ph=document.createElement('span'); ph.className='empty'; ph.textContent='[Tên thành viên]';
       n.appendChild(ph);
     }
-    var d=document.createElement('div'); d.className='d'; d.textContent=role.note;
-    b.appendChild(k); b.appendChild(n); b.appendChild(d);
+    b.appendChild(k); b.appendChild(n);
+    if(role.note){ var d=document.createElement('div'); d.className='d'; d.textContent=role.note; b.appendChild(d); }
     host.appendChild(b);
   });
   var hint=$('team-hint');
   if(hint && any) hint.style.display='none';
+}
+function renderDebate(){
+  var host=$('debate-grid');
+  if(!host) return;
+  host.innerHTML='';
+  var names=parseNames(TEAM_MEMBERS.debate);
+  names.forEach(function(txt,i){
+    var c=document.createElement('div');
+    c.className='debate-card anim';
+    c.style.setProperty('--d',(420+i*90)+'ms');
+    var num=document.createElement('div'); num.className='num'; num.textContent=pad(i+1);
+    var name=document.createElement('div'); name.className='name'; name.textContent=txt;
+    c.appendChild(num); c.appendChild(name);
+    host.appendChild(c);
+  });
 }
 
 /* ============================================================
@@ -2105,6 +2142,7 @@ if(MQ){
    ============================================================ */
 buildThumbs();
 renderTeam();
+renderDebate();
 document.body.classList.add('mode-preview','thumbs-open');
 state.thumbs=true;
 fit();

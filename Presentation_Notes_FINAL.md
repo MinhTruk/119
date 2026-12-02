@@ -1,6 +1,6 @@
 # Presentation_Notes_FINAL: Mạng xã hội là con dao hai lưỡi?
 
-Ghi chú thuyết trình cho 17 slide. Tổng thời lượng dự kiến 18 đến 20 phút, chưa tính phần hỏi đáp.
+Ghi chú thuyết trình cho 16 slide. Tổng thời lượng dự kiến 18 đến 20 phút, chưa tính phần hỏi đáp.
 
 ## Nguyên tắc chung khi nói
 
@@ -11,8 +11,9 @@ Ghi chú thuyết trình cho 17 slide. Tổng thời lượng dự kiến 18 đ�
 
 ## Điều cần điền trước khi trình bày
 
-1. Slide 01: tên nhóm, lớp, ngày trình bày.
-2. Slide 16: thay toàn bộ `[Tên thành viên]` bằng tên thật, sửa lại số thành viên và vai trò nếu nhóm không đủ năm người.
+1. Slide 01 và 15: lớp 11/9, nhóm 1, ngày trình bày 08/12/2026.
+2. Slide 11: khu vực `ĐẠI DIỆN TRANH BIỆN` giới thiệu 4 thành viên; không có nội dung tranh biện chuẩn bị sẵn.
+3. Slide 15: `TEAM_MEMBERS` đã điền theo 4 nhiệm vụ; không cần thay `[Tên thành viên]` thủ công.
 
 ## Dàn ý theo slide
 
@@ -90,23 +91,13 @@ Trình bày công bằng, không dựng ai làm bia. Ba quan điểm đều có 
 2. Không đồng ý: công cụ, trách nhiệm ở người dùng.
 3. Đồng ý một phần: có hai mặt, nhưng không phải mọi tác động đều từ người dùng.
 
-Có thể hỏi lớp: “Bạn đứng gần quan điểm nào nhất, và vì sao?” Ghi lại tỷ lệ để dùng ở slide 14.
+Có thể hỏi lớp: “Bạn đứng gần quan điểm nào nhất, và vì sao?” Ghi lại tỷ lệ để dùng ở slide 13.
 
-### Slide 11. Phản biện A (1 phút 30)
+### Slide 11. Phản biện (30 giây)
 
-Đi theo cấu trúc ba tầng, nói to tên tầng: “Đây là điều họ nói. Đây là chỗ tôi không đồng ý. Đây là bằng chứng.”
+Slide trống dành cho người phản biện. Khu vực `ĐẠI DIỆN TRANH BIỆN` giới thiệu 4 thành viên theo thứ tự 01–04; không có nội dung chuẩn bị sẵn và không tự chuyển slide.
 
-Quan trọng: thừa nhận giới hạn.
-
-> “Với phạm vi này tôi chưa có con số đủ mạnh. Nên đây là lập luận dựa trên cơ chế, không phải kết quả đo. Tôi nói rõ để các bạn biết mức độ chắc chắn.”
-
-### Slide 12. Phản biện B (1 phút 30)
-
-Cùng cấu trúc. Bằng chứng là hai con số Pew, kèm ngay câu giới hạn về mẫu Mỹ.
-
-Kết: giải pháp không phải tránh xa, mà là năng lực sử dụng.
-
-### Slide 13. Tình huống (2 phút)
+### Slide 12. Tình huống (2 phút)
 
 Kể hai tình huống như hai câu chuyện ngắn, không đọc chữ.
 
@@ -114,23 +105,23 @@ Nhấn mạnh đây là ví dụ minh hoạ, không phải sự kiện có thậ
 
 Dừng ở câu hỏi lớn và cho lớp 20 giây im lặng. Im lặng ở đây là một phần của bài nói.
 
-### Slide 14. Giải pháp (2 phút)
+### Slide 13. Giải pháp (2 phút)
 
 Thông điệp: trách nhiệm chia ba, không đẩy hết cho cá nhân.
 
 > “Nếu chỉ dạy học sinh tự bảo vệ, ta đang bắt người yếu nhất gánh phần khó nhất. Nền tảng cũng phải làm phần của mình.”
 
-### Slide 15. Nguồn (1 phút)
+### Slide 14. Nguồn (1 phút)
 
 Không đọc hết. Nói: “Bốn nguồn, bốn mã QR, mời các bạn quét nếu muốn kiểm tra lại.”
 
 Nếu bị hỏi về độ tin cậy, mời quét mã ngay tại chỗ. Đây là điểm mạnh của bài.
 
-### Slide 16. Nhóm thực hiện (30 giây)
+### Slide 15. Nhóm thực hiện (30 giây)
 
-Giới thiệu ngắn từng người và phần việc. Không đọc tiểu sử.
+Hiển thị chủ đề, lớp 11/9, nhóm 1, ngày 08/12/2026 và 4 nhiệm vụ. Giới thiệu ngắn từng người và phần việc; không đọc tiểu sử.
 
-### Slide 17. Kết (1 phút)
+### Slide 16. Kết (1 phút)
 
 Đọc chậm, rồi im lặng hai giây.
 
@@ -166,6 +157,6 @@ Là tỷ lệ ít nhất đôi khi tìm kiếm thông tin sức khỏe tinh th�
 | Video | 09 | 2 |
 | Tranh luận và phản biện | 10–12 | 5 |
 | Tình huống và giải pháp | 13–14 | 4 |
-| Nguồn, nhóm, kết | 15–17 | 2,5 |
+| Nguồn, nhóm, kết | 15–16 | 2,5 |
 
 Nếu bị cắt thời gian, bỏ slide 05 hoặc 07 xuống còn hai ý, không bỏ slide 10 đến 12 vì đó là phần tranh biện.
