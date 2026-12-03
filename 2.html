@@ -484,11 +484,12 @@ body.cssfull #viewport{position:fixed;inset:0;z-index:70}
   .rule, .rowline { background: rgba(255,255,255,.12) !important; }
 }
 /* ---------- cinematic 3D phone hero ---------- */
-.phone3d{position:absolute;right:40px;top:50%;width:130px;height:270px;transform:translateY(-50%);transform-style:preserve-3d;perspective:900px;transition:transform .9s cubic-bezier(.23,1,.32,1),opacity .4s;opacity:.88;z-index:5;pointer-events:auto}
+.phone3d{position:absolute;right:40px;top:50%;width:130px;height:270px;transform:translateY(-50%);transform-style:preserve-3d;perspective:900px;transition:transform .9s cubic-bezier(.23,1,.32,1),opacity .4s;opacity:.88;z-index:5;pointer-events:auto;filter:drop-shadow(0 28px 40px rgba(0,0,0,.55))}
 body.phone-hidden .phone3d{display:none!important}
 .phone3d .device{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .25s ease-out}
 .phone3d .face{position:absolute;inset:0;border-radius:30px;backface-visibility:hidden;overflow:hidden;transform-style:preserve-3d}
-.phone3d .face.front{background:#0b0f19;transform:translateZ(6px)}
+.phone3d .face.front{background:#0b0f19;transform:translateZ(6px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.phone3d .glare{position:absolute;inset:8px;border-radius:24px;pointer-events:none;z-index:4;background:linear-gradient(115deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 46%);mix-blend-mode:screen;opacity:.65}
 .phone3d .face.back{background:linear-gradient(145deg,#2a2f3a,#0e1218);transform:rotateY(180deg) translateZ(6px)}
 .phone3d .face.left{background:#1a1f2b;width:12px;left:-6px;transform:rotateY(-90deg)}
 .phone3d .face.right{background:#1a1f2b;width:12px;right:-6px;transform:rotateY(90deg)}
@@ -505,10 +506,20 @@ body.phone-hidden .phone3d{display:none!important}
 .phone3d .screen .app .bar{display:flex;gap:8px;margin-top:4px;color:#65676b;font-size:10px}
 .phone3d .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:54px;height:14px;background:#000;border-radius:8px;z-index:3}
 .phone3d .cam{position:absolute;top:18px;right:18px;width:10px;height:10px;border-radius:50%;background:#111;box-shadow:inset 0 0 0 2px #333;z-index:3}
+.phone3d .sidebtn{position:absolute;width:3px;height:26px;background:#2a2f3a;border-radius:2px;z-index:2;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.phone3d .sidebtn.power{right:-3px;top:78px;height:34px}
+.phone3d .sidebtn.vol1{left:-3px;top:92px}
+.phone3d .sidebtn.vol2{left:-3px;top:124px}
 .phoneDock{position:absolute;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:6px;z-index:6;pointer-events:auto}
 .phoneDock button{width:34px;height:34px;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:rgba(17,24,39,.7);color:#fff;font-size:13px;cursor:pointer;display:grid;place-items:center}
 .phoneDock button.active{background:#2563eb;border-color:#2563eb}
 .phoneDock .mode{font-size:9px;padding:2px}
+.phoneDock button[data-app="facebook"]{background:#1877F2}
+.phoneDock button[data-app="instagram"]{background:linear-gradient(45deg,#f09433,#dc2743)}
+.phoneDock button[data-app="tiktok"]{background:#000}
+.phoneDock button[data-app="youtube"]{background:#ff0000}
+.phoneDock button[data-app="zalo"]{background:#0068ff}
+.phoneDock button[data-app="x"]{background:#000}
 @media (max-width:600px){.phone3d,.phoneDock{display:none}}
 @media (max-width:600px){.phone3d{display:none}}
 </style>
@@ -1114,6 +1125,9 @@ body.phone-hidden .phone3d{display:none!important}
 <div id="carrier" aria-hidden="true"></div>
 <div class="phone3d" id="phone3d" aria-hidden="true">
   <div class="device" id="phoneDevice">
+    <div class="sidebtn power"></div>
+    <div class="sidebtn vol1"></div>
+    <div class="sidebtn vol2"></div>
     <div class="face back"></div>
     <div class="face left"></div>
     <div class="face right"></div>
@@ -1122,6 +1136,7 @@ body.phone-hidden .phone3d{display:none!important}
     <div class="face front">
       <div class="cam"></div>
       <div class="notch"></div>
+      <div class="glare"></div>
       <div class="screen">
         <div class="app active" data-app="facebook">
           <div class="top" style="background:#1877F2"><span style="font-size:14px;font-weight:800">f</span> Facebook</div>
@@ -1336,19 +1351,19 @@ var phoneDockEl = $('phoneDock');
 var PHONE_POSES = [
   {x:0,y:-20,rx:6,ry:-18,rz:0,s:1},
   {hide:true},
-  {x:-900,y:40,rx:4,ry:-12,rz:0,s:.85},
-  {x:-360,y:0,rx:6,ry:0,rz:0,s:.95},
-  {x:-900,y:40,rx:4,ry:-12,rz:0,s:.85},
-  {x:-420,y:0,rx:2,ry:0,rz:0,s:.9},
   {hide:true},
   {hide:true},
   {hide:true},
-  {x:-420,y:0,rx:6,ry:-6,rz:0,s:.9},
-  {x:-420,y:0,rx:4,ry:0,rz:0,s:1},
-  {x:-420,y:0,rx:6,ry:8,rz:0,s:.85},
-  {x:-420,y:0,rx:8,ry:0,rz:0,s:.9},
   {hide:true},
-  {x:-900,y:200,rx:6,ry:-18,rz:0,s:.75},
+  {hide:true},
+  {hide:true},
+  {hide:true},
+  {hide:true},
+  {hide:true},
+  {hide:true},
+  {hide:true},
+  {hide:true},
+  {x:0,y:220,rx:6,ry:-18,rz:0,s:.72},
   {x:0,y:0,rx:6,ry:-18,rz:0,s:.95}
 ];
 var PHONE_PLATFORMS = ['facebook','instagram','tiktok','youtube','zalo','x','facebook','facebook','facebook','youtube','facebook','facebook','facebook','facebook','facebook','facebook'];
@@ -1380,6 +1395,15 @@ function updatePhone3d(n){
   phone3dEl.addEventListener('pointermove',function(e){ if(!dragging) return; var dx=e.clientX-sx, dy=e.clientY-sy; rx = Math.max(-30, Math.min(30, dy*0.4)); ry = Math.max(-40, Math.min(40, dx*0.4)); phoneDeviceEl.style.transform = 'rotateX('+rx+'deg) rotateY('+ry+'deg)'; });
   phone3dEl.addEventListener('pointerup',function(e){ dragging=false; setTimeout(function(){ if(phoneDeviceEl) phoneDeviceEl.style.transform=''; }, 600); });
   phone3dEl.addEventListener('dblclick',function(e){ if(phoneDeviceEl) phoneDeviceEl.style.transform=''; });
+  /* hover tilt parallax */
+  phone3dEl.addEventListener('pointermove',function(e){
+    if(dragging) return;
+    var r=phone3dEl.getBoundingClientRect();
+    var cx=r.left+r.width/2, cy=r.top+r.height/2;
+    var dx=(e.clientX-cx)/r.width, dy=(e.clientY-cy)/r.height;
+    if(phoneDeviceEl) phoneDeviceEl.style.transform='rotateX('+(-dy*12)+'deg) rotateY('+(dx*16)+'deg)';
+  });
+  phone3dEl.addEventListener('pointerleave',function(){ if(phoneDeviceEl) phoneDeviceEl.style.transform=''; });
 })();
 function startPhoneAuto(){
   clearPhoneTimers();
@@ -2170,6 +2194,7 @@ on('tb-notes','click',function(){ setNotes(!state.notes); });
 on('tb-phone','click',function(){ setPhone(!state.phone); });
 if(phoneDockEl){
   phoneDockEl.addEventListener('click',function(e){
+    e.stopPropagation();
     var b=e.target.closest('button'); if(!b) return;
     if(b.getAttribute('data-mode')==='auto'){ setPhoneMode('auto'); if(typeof goTo==='function') updatePhone3d(state.index); }
     else if(b.getAttribute('data-app')){ setPhoneMode('manual'); setPhonePlatform(b.getAttribute('data-app')); }
@@ -2266,6 +2291,7 @@ document.addEventListener('keydown',function(e){
   else if(k==='?'||k==='h'||k==='H'){ if(state.viewMode==='preview'){ e.preventDefault(); setHelp(!document.body.classList.contains('help-open')); } }
   else if(k==='f'||k==='F'){ e.preventDefault(); togglePresent(); }
   else if(k==='p'||k==='P'){ e.preventDefault(); setPhone(!state.phone); }
+  else if(k==='r'||k==='R'){ if(phoneDeviceEl){ phoneDeviceEl.style.transform=''; } }
 });
 
 /* vuốt ngang */
