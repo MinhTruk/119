@@ -1,0 +1,46 @@
+Create a single self-contained HTML file (1600x900 stage, 16 slides) for an interactive presentation titled "MANG XA HOI LA CON DAO HAI LUOI?" (Social media: a double-edged sword), for a Vietnamese high-school civics class (THPT, class 11/9). Dark/light theme, smooth 3D slide transitions, and a 3D smartphone motif. No backdrop particles. Vietnamese copy. Keep all 16 slides, content, images, sources, group members, A/B/C flow, dark theme and slide engine.
+
+DESIGN SYSTEM
+- Stage: 1600x900px, centered, perspective 1800px, preserve-3d.
+- Colors: --white #fff; --blue #2563EB; --red #EF4444; --navy #14213D; --lblue #EFF6FF; --lred #FEF2F2; --hair #E3E6EC; --muted #475569. Dark mode via prefers-color-scheme.
+- Font: "Roboto Slab" (embedded). Type scale: h-xl 104px, h1 68px, h2 48px.
+- Easing: --ease-out cubic-bezier(.23,1,.32,1); --ease-slide cubic-bezier(.4,0,.2,1).
+- Slides use CSS vars --tx,--ty,--tz,--rx,--ry,--sc and transition opacity+transform. KIND transitions: push/rise/focus/depth/shrink with 3D tz depth.
+- Cards: white, 1px hair border, rounded 3px, transform-style preserve-3d, hover tilt rotateX/Y + translateZ.
+- Reduced-motion: disable transitions/animations, hide blade/carrier.
+- Performance: contain:layout paint style; will-change on active/out slides.
+
+INTERACTIONS
+- Keyboard: ArrowLeft/Right, Space, PageUp/Down, Home/End, F (fullscreen), N (notes), Esc.
+- Touch swipe left/right; mouse wheel throttled.
+- 3D phone on cover: clickable, expands platform dock (Facebook, Instagram, TikTok, YouTube, Zalo, Messenger/X) with staggered 3D icons; auto-cycle platforms in auto mode; manual mode on click. Hide phone on dense slides.
+- Answer flow (slide 2): 3 clickable cards leading to sub-slides with balanced view.
+- Blade motif: animated gradient line between slides where SCORE defines it.
+
+16 SLIDES (in order)
+1. Bìa (Cover): title "MẠNG XÃ HỘI LÀ CON DAO HAI LƯỠI?", subtitle, group info, 3D phone with platform icons, connectors "Kết nối/Tri thức/Sáng tạo" (blue) vs "Áp lực/Tin giả/Bắt nạt" (red).
+2. Câu hỏi mở đầu: "Bạn mở mạng xã hội vì muốn giải trí, hay vì đã thành thói quen?" with 3 answer cards (A/B/C) opening answer-flow sub-slides.
+3. Bối cảnh: 95.7% (16-18) and 97.7% (19-24) use social media (NSO Vietnam 2024); 89/93/97% children 12-17 use Internet (UNICEF 2022).
+4. Sơ đồ hai kết quả: 2-column positive vs negative outcomes.
+5. Mặt tích cực: connection, knowledge, creativity.
+6. Dữ liệu tích cực: Pew Research 2024: 74% feel connected, 63% creative.
+7. Mặt tiêu cực: pressure, fake news, cyberbullying.
+8. Dữ liệu tiêu cực: Pew 34% overwhelmed, 45% drama, 19% worse mental health, 22% worse grades; WHO Europe 7%->11% problematic use 2018-2022, ~280,000 teens in 44 countries.
+9. Thư viện video: 4 YouTube embeds with verified durations: VTV7 52:20 (23/08/2026), TEDx 10:25 (20/05/2025), VTV2 9:48 (28/07/2023), UNICEF VN 1:50 (30/05/2018). Each card has title, channel, duration, date.
+10. Ba góc nhìn: 3 stakeholder perspectives.
+11. Phản biện (dark slide): counter-arguments.
+12. Tình huống: scenario-based discussion.
+13. Giải pháp: solutions and recommendations.
+14. Nguồn: 5 source cards with QR codes (NSO, UNICEF Innocenti, Pew, WHO Europe, UNICEF VN), plus note "no images except YouTube thumbnails".
+15. Nhóm thực hiện (dark slide): team members and roles.
+16. Kết (dark slide): closing message and call to action.
+
+SOURCES (cite on slide 14)
+- NSO Vietnam, Niên giám Thống kê 2024 (95.7%, 97.7%).
+- UNICEF Innocenti/UNICEF VN, report 2022 (89/93/97%).
+- Pew Research Center, "Teens, Social Media and Mental Health", surveyed 2024, published 22/04/2025 (74,63,34,45,19,22%).
+- WHO Europe, 25/09/2024 (7%->11%, ~280,000, 44 countries).
+- UNICEF VN YouTube video "Tính riêng tư trên mạng", 1:50, 30/05/2018.
+
+OUTPUT
+Produce one HTML file named 1.html, self-contained (inline CSS/JS, embedded font), 16 slides, keyboard+touch navigation, 3D transitions, reduced-motion safe, dark theme, Vietnamese copy. No external dependencies except YouTube embeds and icon CDN.
