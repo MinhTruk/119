@@ -10,7 +10,7 @@ def b64(path, mime):
         return "data:%s;base64,%s" % (mime, base64.b64encode(f.read()).decode())
 
 TOKENS = {
-    "__FONT_SLAB__": b64("assets/fonts/RobotoSlab[wght].ttf", "font/ttf"),
+    "__FONT_SLAB__": b64("assets/fonts/RobotoSlab[wght].woff2", "font/woff2"),
     "__QR_NSO__": b64("assets/qr/nso.png", "image/png"),
     "__QR_UNICEF__": b64("assets/qr/unicef.png", "image/png"),
     "__QR_PEW__": b64("assets/qr/pew.png", "image/png"),
