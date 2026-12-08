@@ -1,9 +1,12 @@
 # Image credits
 
-All photographs are from Wikimedia Commons and are reused under the licence stated. Files were
-downloaded on 8 December 2026, resized to a maximum width of 1600 px and converted to WebP.
-Indonesia and Malaysia silhouettes are drawn from Natural Earth (public domain) 1:50m boundaries.
-Singapore outline comes from geoBoundaries gbOpen (CC BY 4.0), derived from data.gov.sg.
+All photographs are from Wikimedia Commons and are reused under the licence stated for each file.
+Files were downloaded on 8 December 2026, resized to a maximum width of 1600 px and converted to WebP.
+No AI-generated images are used, and no image is used to represent a country other than its own.
+
+Map silhouettes: Indonesia, Malaysia, Brunei, Cambodia, Laos, Myanmar, the Philippines and Timor-Leste
+are drawn from Natural Earth (public domain) 1:50m and 1:10m boundaries. The Singapore outline comes from
+geoBoundaries gbOpen (CC BY 4.0), derived from data.gov.sg.
 
 
 ## Indonesia
@@ -52,6 +55,102 @@ Singapore outline comes from geoBoundaries gbOpen (CC BY 4.0), derived from data
 | `assets/countries/malaysia/dest-2.webp` | Langkawi 004.jpg | Emran Kassim | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Langkawi_004.jpg) |
 | `assets/countries/malaysia/dest-3.webp` | Natural opening in the ceiling of Temple Cave at Batu Caves near Kuala Lumpur, 20250819 1045 1838.jpg | Jakub Hałun | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Natural_opening_in_the_ceiling_of_Temple_Cave_at_Batu_Caves_near_Kuala_Lumpur,_20250819_1045_1838.jpg) |
 
+
+## Brunei Darussalam
+
+| File | Subject on Commons | Author | Licence | Source |
+|---|---|---|---|---|
+| `assets/countries/brunei/hero.webp` | Sultan Omar Ali Saifuddin Mosque 02.jpg | sam garza from Los Angeles, USA | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sultan_Omar_Ali_Saifuddin_Mosque_02.jpg) |
+| `assets/countries/brunei/nature-1.webp` | Ulu Temburong Canopy Walk 2013 25.jpg | Pangalau | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ulu_Temburong_Canopy_Walk_2013_25.jpg) |
+| `assets/countries/brunei/culture.webp` | Kampong Ayer 17 December 2023 03.jpg | Yu Chu Chin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kampong_Ayer_17_December_2023_03.jpg) |
+| `assets/countries/brunei/food-1.webp` | Ambuyat in Bandar Seri Begawan Brunei.jpg | e_chaya | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ambuyat_in_Bandar_Seri_Begawan_Brunei.jpg) |
+| `assets/countries/brunei/food-2.webp` | Nasi Katok.jpg | The Bangsawan | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Nasi_Katok.jpg) |
+| `assets/countries/brunei/food-3.webp` | Kuih cincin.JPG | Ranking Update | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuih_cincin.JPG) |
+| `assets/countries/brunei/dest-1.webp` | Jame' Asr Hassanil Bolkiah Mosque, Brunei, April 2025 05.jpg | Calistemon | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Jame%27_Asr_Hassanil_Bolkiah_Mosque,_Brunei,_April_2025_05.jpg) |
+| `assets/countries/brunei/dest-2.webp` | Kampong Ayer Brunei Darussalam.jpg | the Tourism Development Department of Brunei | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kampong_Ayer_Brunei_Darussalam.jpg) |
+| `assets/countries/brunei/dest-3.webp` | Aerial photograph of Tasek Merimbun Heritage Park on 2 December 2025.jpg | Yu Chu Chin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Tasek_Merimbun_Heritage_Park_on_2_December_2025.jpg) |
+
+
+## Cambodia
+
+| File | Subject on Commons | Author | Licence | Source |
+|---|---|---|---|---|
+| `assets/countries/cambodia/hero.webp` | Siem Reap Reflections (CAMBODIA-REFLECTION-ANGKOR WAT) VII (1070424645).jpg | Chi King | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Siem_Reap_Reflections_(CAMBODIA-REFLECTION-ANGKOR_WAT)_VII_(1070424645).jpg) |
+| `assets/countries/cambodia/nature-1.webp` | The floating village-Tonle Sap lake.jpg | David Sim | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_floating_village-Tonle_Sap_lake.jpg) |
+| `assets/countries/cambodia/culture.webp` | Apsara Dance, Siem Reap, Cambodia, Oct. 2008.jpg | shankar s., https://www.flickr.com/photos/shankaronline/ | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Apsara_Dance,_Siem_Reap,_Cambodia,_Oct._2008.jpg) |
+| `assets/countries/cambodia/food-1.webp` | Amok Cambodian curry.jpg | Mat Connolley (Matnkat) | CC BY 2.5 | [Commons](https://commons.wikimedia.org/wiki/File:Amok_Cambodian_curry.jpg) |
+| `assets/countries/cambodia/food-2.webp` | Num Banh Chok Somlar Kari.jpg | Turaids | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Num_Banh_Chok_Somlar_Kari.jpg) |
+| `assets/countries/cambodia/food-3.webp` | Kuyteav.jpg | Goomba King (w:en:User:Trilinguist) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuyteav.jpg) |
+| `assets/countries/cambodia/dest-1.webp` | 20171127 Bayon Temple Angkor Thom 4772 DxO.jpg | Jakub Hałun | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:20171127_Bayon_Temple_Angkor_Thom_4772_DxO.jpg) |
+| `assets/countries/cambodia/dest-2.webp` | 2016 Phnom Penh, Pałac Królewski, Srebrna Pagoda (02).jpg | Marcin Konsek | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:2016_Phnom_Penh,_Pa%C5%82ac_Kr%C3%B3lewski,_Srebrna_Pagoda_(02).jpg) |
+| `assets/countries/cambodia/dest-3.webp` | Cambodia island paradise koh rong sanloem.jpg | Wikirictor | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Cambodia_island_paradise_koh_rong_sanloem.jpg) |
+
+
+## Laos
+
+| File | Subject on Commons | Author | Licence | Source |
+|---|---|---|---|---|
+| `assets/countries/laos/hero.webp` | Front view of Wat Mai Suwannaphumaham Buddhist temple at blue hour in Luang Prabang Laos.jpg | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Front_view_of_Wat_Mai_Suwannaphumaham_Buddhist_temple_at_blue_hour_in_Luang_Prabang_Laos.jpg) |
+| `assets/countries/laos/nature-1.webp` | Kuang Si Falls and a turquoise water pool in Luang Prabang province Laos.jpg | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Kuang_Si_Falls_and_a_turquoise_water_pool_in_Luang_Prabang_province_Laos.jpg) |
+| `assets/countries/laos/culture.webp` | Luang Prabang Monks Alm Dawn 02.jpg | Benh LIEU SONG | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Luang_Prabang_Monks_Alm_Dawn_02.jpg) |
+| `assets/countries/laos/food-1.webp` | LaoFood LarbNeua.JPG | Jpatokal | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:LaoFood_LarbNeua.JPG) |
+| `assets/countries/laos/food-2.webp` | Lao sticky rice.jpg | Thomas Wanhoff | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Lao_sticky_rice.jpg) |
+| `assets/countries/laos/food-3.webp` | Lao soup.jpg | Not stated on Commons | CC BY 2.5 | [Commons](https://commons.wikimedia.org/wiki/File:Lao_soup.jpg) |
+| `assets/countries/laos/dest-1.webp` | Pha That Luang Sunrise Panorama BLS.jpg | Benh LIEU SONG (Flickr) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Pha_That_Luang_Sunrise_Panorama_BLS.jpg) |
+| `assets/countries/laos/dest-2.webp` | 20171115 Plain of Jars Laos 2540 DxO.jpg | Jakub Hałun | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:20171115_Plain_of_Jars_Laos_2540_DxO.jpg) |
+| `assets/countries/laos/dest-3.webp` | Water reflection of karst mountains at golden hour in Vang Vieng Laos (panoramic).jpg | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Water_reflection_of_karst_mountains_at_golden_hour_in_Vang_Vieng_Laos_(panoramic).jpg) |
+
+
+## Myanmar
+
+| File | Subject on Commons | Author | Licence | Source |
+|---|---|---|---|---|
+| `assets/countries/myanmar/hero.webp` | Bagan Sunrise 5.jpg | NayiMuu | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bagan_Sunrise_5.jpg) |
+| `assets/countries/myanmar/nature-1.webp` | Sunrise View of Inle Lake.jpg | Sopyaylynn | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sunrise_View_of_Inle_Lake.jpg) |
+| `assets/countries/myanmar/culture.webp` | Shwedagon Zedi Daw Yangon 4.jpg | kallerna | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Shwedagon_Zedi_Daw_Yangon_4.jpg) |
+| `assets/countries/myanmar/food-1.webp` | Mohinga (83848).jpg | SarKaLay စာကလေး | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mohinga_(83848).jpg) |
+| `assets/countries/myanmar/food-2.webp` | Laphet thoke.JPG | Wagaung | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Laphet_thoke.JPG) |
+| `assets/countries/myanmar/food-3.webp` | Shan Noodles Soup Version.jpg | Stephen | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Shan_Noodles_Soup_Version.jpg) |
+| `assets/countries/myanmar/dest-1.webp` | Mahazedi Pagoda (Bagan).jpg | Christophe95 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mahazedi_Pagoda_(Bagan).jpg) |
+| `assets/countries/myanmar/dest-2.webp` | U Bein Bridge Mandalay 4.jpg | kallerna | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:U_Bein_Bridge_Mandalay_4.jpg) |
+| `assets/countries/myanmar/dest-3.webp` | Leg Rowing Fisherman Inle Lake Myanmar.jpg | Benh LIEU SONG (Flickr) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Leg_Rowing_Fisherman_Inle_Lake_Myanmar.jpg) |
+
+
+## Philippines
+
+| File | Subject on Commons | Author | Licence | Source |
+|---|---|---|---|---|
+| `assets/countries/philippines/hero.webp` | Banaue Philippines Batad-Rice-Terraces-02.jpg | CEphoto, Uwe Aranas | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Banaue_Philippines_Batad-Rice-Terraces-02.jpg) |
+| `assets/countries/philippines/nature-1.webp` | Mayon Volcano as of March 2020.jpg | Marisa Mercado | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mayon_Volcano_as_of_March_2020.jpg) |
+| `assets/countries/philippines/culture.webp` | Sinulog Festival in Cebu City.jpg | Ranieljosecastaneda | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sinulog_Festival_in_Cebu_City.jpg) |
+| `assets/countries/philippines/food-1.webp` | Chicken adobo.jpg | dbgg1979 on flickr | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Chicken_adobo.jpg) |
+| `assets/countries/philippines/food-2.webp` | Fish sinigang.jpg | Copperhead02 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Fish_sinigang.jpg) |
+| `assets/countries/philippines/food-3.webp` | Lechon Cebu 1.jpg | Bim24 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Lechon_Cebu_1.jpg) |
+| `assets/countries/philippines/dest-1.webp` | Chocolate Hills overview.JPG | P199 | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Chocolate_Hills_overview.JPG) |
+| `assets/countries/philippines/dest-2.webp` | El Nido Bay, Desert tropical island, Coastline, Palawan Island, Philippines.jpg | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:El_Nido_Bay,_Desert_tropical_island,_Coastline,_Palawan_Island,_Philippines.jpg) |
+| `assets/countries/philippines/dest-3.webp` | Boracay White Beach.png | Jhun Sacapano | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Boracay_White_Beach.png) |
+
+
+## Timor-Leste
+
+| File | Subject on Commons | Author | Licence | Source |
+|---|---|---|---|---|
+| `assets/countries/timor-leste/hero.webp` | Cristo Rei Dili Timor Leste.jpg | Philip Nalangan | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Cristo_Rei_Dili_Timor_Leste.jpg) |
+| `assets/countries/timor-leste/nature-1.webp` | Atauro.jpg | Yu Hui | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Atauro.jpg) |
+| `assets/countries/timor-leste/culture.webp` | Tais weaving Loom - Com.jpg | Australia Timor-Leste Friendship Network | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Tais_weaving_Loom_-_Com.jpg) |
+| `assets/countries/timor-leste/food-1.webp` | Timor-cafe-Batar daan.jpg | Northern Territory News | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Timor-cafe-Batar_daan.jpg) |
+| `assets/countries/timor-leste/food-2.webp` | Timorese red chilli peppers.jpg | Khairil Yusof | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Timorese_red_chilli_peppers.jpg) |
+| `assets/countries/timor-leste/dest-1.webp` | View to Mt Tatamailau, Ainaro on a clear day.jpg | Colin Trainor | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:View_to_Mt_Tatamailau,_Ainaro_on_a_clear_day.jpg) |
+| `assets/countries/timor-leste/dest-2.webp` | Jaco island Shore Rocks.jpg | JosepMGracia | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Jaco_island_Shore_Rocks.jpg) |
+| `assets/countries/timor-leste/dest-3.webp` | Highland in the area of Maubisse.jpg | Hinrich Kaiser | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Highland_in_the_area_of_Maubisse.jpg) |
+
+
+## Maps
+
+| File | Source | Licence |
+|---|---|---|
+| Country silhouettes in `1.html` | Natural Earth, 1:50m and 1:10m admin-0 countries | Public domain |
+| Singapore silhouette | geoBoundaries gbOpen, from data.gov.sg | CC BY 4.0 |
 
 ## Fonts
 
