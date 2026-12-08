@@ -28,7 +28,6 @@ Singapore outline comes from geoBoundaries gbOpen (CC BY 4.0), derived from data
 |---|---|---|---|---|
 | `assets/countries/singapore/hero.webp` | Singapore Marina Bay Dusk 2018-02-27.jpg | Benh LIEU SONG (Flickr) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Singapore_Marina_Bay_Dusk_2018-02-27.jpg) |
 | `assets/countries/singapore/nature-1.webp` | Singapore (SG), Gardens by the Bay, Supertree Grove -- 2019 -- 4752.jpg | Dietmar Rabich | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Singapore_(SG),_Gardens_by_the_Bay,_Supertree_Grove_--_2019_--_4752.jpg) |
-| `assets/countries/singapore/nature-2.webp` | Bandstand and green trees a sunny afternoon with blue sky at Singapore Botanic Gardens.jpg | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Bandstand_and_green_trees_a_sunny_afternoon_with_blue_sky_at_Singapore_Botanic_Gardens.jpg) |
 | `assets/countries/singapore/culture.webp` | Buddha Tooth Relic Temple in Singapore.jpg | Cbogsin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Buddha_Tooth_Relic_Temple_in_Singapore.jpg) |
 | `assets/countries/singapore/food-1.webp` | Hainanese Chicken Rice, with asparagus.jpg | T.Tseng | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Hainanese_Chicken_Rice,_with_asparagus.jpg) |
 | `assets/countries/singapore/food-2.webp` | Katong laksa.jpg | ProjectManhattan. | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Katong_laksa.jpg) |
