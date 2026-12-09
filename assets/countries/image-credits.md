@@ -145,6 +145,36 @@ geoBoundaries gbOpen (CC BY 4.0), derived from data.gov.sg.
 | `assets/countries/timor-leste/dest-3.webp` | Highland in the area of Maubisse.jpg | Hinrich Kaiser | CC BY 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Highland_in_the_area_of_Maubisse.jpg) |
 
 
+## Vietnam
+
+| File | Subject on Commons | Author | Licence | Source |
+|---|---|---|---|---|
+| `assets/countries/vietnam/hero.webp` | Lanterns in Hoi An 3.jpg | Christophe95 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Lanterns_in_Hoi_An_3.jpg) |
+| `assets/countries/vietnam/nature-1.webp` | View of sea from Titov Island, Ha Long Bay, Vietnam, 20240128 1337 3732.jpg | Jakub Hałun | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:View_of_sea_from_Titov_Island,_Ha_Long_Bay,_Vietnam,_20240128_1337_3732.jpg) |
+| `assets/countries/vietnam/culture.webp` | Water Puppet Theatre Vietnam(1).jpg | Thomas Schoch | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Water_Puppet_Theatre_Vietnam(1).jpg) |
+| `assets/countries/vietnam/food-1.webp` | Beef noodle soup (Phở bò) - Pho Hanoi Authentic 2024-12-01.jpg | Andy Li | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Beef_noodle_soup_(Ph%E1%BB%9F_b%C3%B2)_-_Pho_Hanoi_Authentic_2024-12-01.jpg) |
+| `assets/countries/vietnam/food-2.webp` | Traditional Viet Pork Sausage Bánh Mì, Bánh Mì Bánh Mì Westfield Carousel, 2026 (01).jpg | Bahnfrend | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Traditional_Viet_Pork_Sausage_B%C3%A1nh_M%C3%AC,_B%C3%A1nh_M%C3%AC_B%C3%A1nh_M%C3%AC_Westfield_Carousel,_2026_(01).jpg) |
+| `assets/countries/vietnam/food-3.webp` | Cao lầu Hội An (2024).jpg | Chainwit. | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Cao_l%E1%BA%A7u_H%E1%BB%99i_An_(2024).jpg) |
+| `assets/countries/vietnam/dest-1.webp` | Hội An, Ancient Town, 2020-01 CN-10.jpg | Steffen Schmitz (more photos) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_An,_Ancient_Town,_2020-01_CN-10.jpg) |
+| `assets/countries/vietnam/dest-2.webp` | Ha Long Bay from Titov Island.jpg | Taewangkorea | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_from_Titov_Island.jpg) |
+| `assets/countries/vietnam/dest-3.webp` | Ray over terrace rice field in Sapa - Trung Chải..jpg | Phi Phi Hoang | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ray_over_terrace_rice_field_in_Sapa_-_Trung_Ch%E1%BA%A3i..jpg) |
+
+
+## Thailand
+
+| File | Subject on Commons | Author | Licence | Source |
+|---|---|---|---|---|
+| `assets/countries/thailand/hero.webp` | Sunset at Wat Arun, Bangkok (2026) - IMG 04.jpg | Chainwit. | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Sunset_at_Wat_Arun,_Bangkok_(2026)_-_IMG_04.jpg) |
+| `assets/countries/thailand/nature-1.webp` | Isla Phi Phi Lay, Tailandia, 2013-08-19, DD 04.JPG | Diego Delso | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Isla_Phi_Phi_Lay,_Tailandia,_2013-08-19,_DD_04.JPG) |
+| `assets/countries/thailand/culture.webp` | Songkran Festival 2023 Thai Girls from Wat Si Koet Temple, Chiang Mai, Thailand.jpg | Shirley Roots | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Songkran_Festival_2023_Thai_Girls_from_Wat_Si_Koet_Temple,_Chiang_Mai,_Thailand.jpg) |
+| `assets/countries/thailand/food-1.webp` | Pad Thai Noodles - Little Thai, Brighton 2024-03-21.jpg | Andy Li | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Pad_Thai_Noodles_-_Little_Thai,_Brighton_2024-03-21.jpg) |
+| `assets/countries/thailand/food-2.webp` | Tom yum goong at Thai Orchid Villa Kamppi.jpg | JIP | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Tom_yum_goong_at_Thai_Orchid_Villa_Kamppi.jpg) |
+| `assets/countries/thailand/food-3.webp` | Som Tam or Thai Green Papaya Salad.jpg | Sumit Surai | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Som_Tam_or_Thai_Green_Papaya_Salad.jpg) |
+| `assets/countries/thailand/dest-1.webp` | วัดพระศรีรัตนศาสดาราม วัดพระแก้ว กรุงเทพมหานคร - Wat Phra Kaew, Temple of Emerald Buddha, Bangkok, Thailand.jpg | Basile Morin | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_-_Wat_Phra_Kaew,_Temple_of_Emerald_Buddha,_Bangkok,_Thailand.jpg) |
+| `assets/countries/thailand/dest-2.webp` | Ayutthaya Ruins, Thailand.jpg | Steve | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Ayutthaya_Ruins,_Thailand.jpg) |
+| `assets/countries/thailand/dest-3.webp` | West Rai Leh (11).jpg | Krzysztof Golik | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:West_Rai_Leh_(11).jpg) |
+
+
 ## Maps
 
 | File | Source | Licence |
