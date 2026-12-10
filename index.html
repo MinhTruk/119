@@ -115,10 +115,11 @@ a{color:inherit}
 /* ---------- home word ---------- */
 .home{padding:clamp(28px,6vw,72px) var(--pad-x)}
 .home__word{font-family:"Be Vietnam Pro",var(--sans);font-size:clamp(2.8rem,11vw,8.5rem);font-weight:700;letter-spacing:-.03em;line-height:1.04;margin:0;animation:rise .5s var(--ease-out) both}
-.home__links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px}
-.home__links a{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);text-decoration:none}
+.home__links{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px;margin-top:26px}
+.home__links a{font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);text-decoration:none;border:1px solid var(--line);background:var(--paper-2);padding:14px 10px;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;transition:transform 160ms var(--ease-out),border-color 160ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.home__links a:hover{border-color:var(--accent)}}
+@media (prefers-reduced-motion:reduce){.home__links a{transition:none}}
 .home__links a:active{transform:scale(.97)}
-@media (hover:hover) and (pointer:fine){.home__links a:hover{text-decoration:underline}}
 .foot{margin-top:clamp(40px,8vw,96px);padding-top:22px;border-top:1px solid var(--line);max-width:760px}
 .foot h2{font-family:var(--display);font-size:1.4rem;font-weight:600;letter-spacing:-.018em;margin:0 0 14px}
 .foot p{line-height:1.65;margin:0 0 12px}
