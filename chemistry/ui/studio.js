@@ -5,9 +5,22 @@
 var E=window.ChemEngine;
 var CHEM=window.CHEM;
 function lang(){ try{ return localStorage.getItem("sea-atlas-lang")||"vi"; }catch(e){ return "vi"; } }
+var _counts=null;
+function chemCounts(){
+  if(_counts) return _counts;
+  var noRx=0;
+  (CHEM.reactions||[]).forEach(function(r){ if(r.noReaction) noRx++; });
+  _counts={E:CHEM.elements.length,C:CHEM.compounds.length,R:CHEM.reactions.length,N:noRx,B:CHEM.reactions.length-noRx};
+  return _counts;
+}
+function fillCounts(s){
+  if(s.indexOf("{")<0) return s;
+  var c=chemCounts();
+  return s.replace(/\{E\}/g,c.E).replace(/\{C\}/g,c.C).replace(/\{R\}/g,c.R).replace(/\{N\}/g,c.N).replace(/\{B\}/g,c.B);
+}
 function tr(key){
   var d=DICT[lang()]||DICT.en;
-  return d[key]||DICT.en[key]||DICT.vi[key]||key;
+  return fillCounts(d[key]||DICT.en[key]||DICT.vi[key]||key);
 }
 var DICT={
 vi:{
@@ -31,10 +44,11 @@ vi:{
   "viewer note":"Mô hình hạt minh họa: số hạt hiển thị được rút gọn, không phải tỉ lệ vi mô thật.",
   "badge precipitate in solution":"(ở dạng kết tủa trong dung dịch)","phase note":"Trạng thái suy ra từ dữ liệu chất và ngữ cảnh dung dịch; khi bạn ghi rõ (s)/(l)/(g)/(aq), hệ thống dùng đúng trạng thái bạn ghi.",
   "net ionic":"Phương trình ion rút gọn","no net ionic":"Không áp dụng: phản ứng không có ion rút gọn rõ ràng trong dữ liệu.",
-  "conditions":"Điều kiện phản ứng","phenomenon":"Hiện tượng","source note":"Dữ liệu nguyên tử từ bộ dữ liệu mendeleev (theo IUPAC/RSC); hợp chất và phản ứng đối chiếu Wikipedia và PubChem khi có thể. Phạm vi: 118 nguyên tố, 98 hợp chất, 45 phản ứng THPT chọn lọc.",
+  "conditions":"Điều kiện phản ứng","phenomenon":"Hiện tượng","source note":"Dữ liệu nguyên tử từ bộ dữ liệu mendeleev (theo IUPAC/RSC); hợp chất và phản ứng đối chiếu Wikipedia và PubChem khi có thể. Phạm vi: {E} nguyên tố, {C} hợp chất, {R} phản ứng THPT chọn lọc (gồm {N} trường hợp không xảy ra).",
   "open pubchem":"Tra trên PubChem","open wikipedia vi":"Wikipedia tiếng Việt","open wikipedia en":"Wikipedia tiếng Anh",
-  "scope compounds":"Phạm vi hợp chất: 98 chất vô cơ và hữu cơ cơ bản đã kiểm chứng (oxit, axit, bazơ, muối, chất hữu cơ THPT). Chưa bao phủ toàn bộ hợp chất đã biết.",
-  "scope reactions":"Phạm vi phản ứng: 45 phản ứng cân bằng được, kiểm chứng bảo toàn nguyên tử. Dùng Reaction Studio để cân bằng các phương trình khác.",
+  "scope compounds":"Phạm vi hợp chất: {C} chất vô cơ và hữu cơ cơ bản đã kiểm chứng (oxit, axit, bazơ, muối, chất hữu cơ THPT). Chưa bao phủ toàn bộ hợp chất đã biết.",
+  "scope reactions":"Phạm vi phản ứng: {R} mục đã kiểm chứng, gồm {B} phản ứng cân bằng được và {N} trường hợp không xảy ra. Dùng Reaction Studio để cân bằng các phương trình khác.",
+  "no reaction":"Phản ứng không xảy ra.","no reaction short":"không xảy ra",
   "stepwise":"Giải thích từng bước","only result":"Chỉ kết quả","ion spectator tip":"Ion khán giả bị loại khỏi phương trình rút gọn.",
   "valence note ei":"Electron hoá trị từ cấu hình lớp ngoài cùng của nguyên tử trung hoà.",
   "results found":"kết quả","caution gas vs evaporation":"Khí thoát ra do phản ứng hoá học này, không phải sự bay hơi của dung môi. Trang không đánh dấu bay hơi khi không có dữ liệu hay điều kiện vật lý tương ứng."
@@ -60,10 +74,11 @@ en:{
   "viewer note":"Illustrative particle model: displayed particle counts are reduced and are not a literal microscopic ratio.",
   "badge precipitate in solution":"(as a precipitate in solution)","phase note":"States are inferred from substance data and solution context; states you write yourself, such as (s), (l), (g) or (aq), are used as written.",
   "net ionic":"Net ionic equation","no net ionic":"Not applicable: no clear net ionic equation in the data for this reaction.",
-  "conditions":"Conditions","phenomenon":"Observation","source note":"Atomic data from the mendeleev dataset (IUPAC/RSC-derived); compounds and reactions cross-checked against Wikipedia and PubChem where available. Scope: 118 elements, 98 compounds, 45 selected school reactions.",
+  "conditions":"Conditions","phenomenon":"Observation","source note":"Atomic data from the mendeleev dataset (IUPAC/RSC-derived); compounds and reactions cross-checked against Wikipedia and PubChem where available. Scope: {E} elements, {C} compounds, {R} selected school reactions ({N} of them do not occur).",
   "open pubchem":"Look up on PubChem","open wikipedia vi":"Wikipedia (Vietnamese)","open wikipedia en":"Wikipedia (English)",
-  "scope compounds":"Compound scope: 98 verified basic inorganic and organic substances (oxides, acids, bases, salts, school-level organics). All known compounds are not covered.",
-  "scope reactions":"Reaction scope: 45 reactions that balance and pass atom conservation. Use Reaction Studio to balance other equations.",
+  "scope compounds":"Compound scope: {C} verified basic inorganic and organic substances (oxides, acids, bases, salts, school-level organics). All known compounds are not covered.",
+  "scope reactions":"Reaction scope: {R} verified entries: {B} balanced reactions that pass atom conservation, plus {N} reactions that do not occur. Use Reaction Studio to balance other equations.",
+  "no reaction":"This reaction does not occur.","no reaction short":"no reaction",
   "stepwise":"Step-by-step","only result":"Result only","ion spectator tip":"Spectator ions are removed from the net equation.",
   "valence note ei":"Valence electrons from the outermost shell of the neutral atom.",
   "results found":"results","caution gas vs evaporation":"Gas evolved by this chemical reaction, not solvent evaporation. The page does not mark evaporation without matching data or physical conditions."
@@ -89,10 +104,11 @@ fr:{
   "viewer note":"Modèle particulaire illustratif : les nombres affichés sont réduits, ce ne sont pas les proportions microscopiques réelles.",
   "badge precipitate in solution":"(sous forme de précipité en solution)","phase note":"Les états sont déduits des données et du contexte de solution ; les états que vous écrivez, comme (s), (l), (g) ou (aq), sont utilisés tels quels.",
   "net ionic":"Équation ionique nette","no net ionic":"Non applicable : pas d'équation ionique nette claire dans les données pour cette réaction.",
-  "conditions":"Conditions","phenomenon":"Observation","source note":"Données atomiques du jeu mendeleev (dérivé IUPAC/RSC) ; composés et réactions vérifiés avec Wikipédia et PubChem quand c'est possible. Portée : 118 éléments, 98 composés, 45 réactions scolaires sélectionnées.",
+  "conditions":"Conditions","phenomenon":"Observation","source note":"Données atomiques du jeu mendeleev (dérivé IUPAC/RSC) ; composés et réactions vérifiés avec Wikipédia et PubChem quand c'est possible. Portée : {E} éléments, {C} composés, {R} réactions scolaires sélectionnées (dont {N} sans réaction).",
   "open pubchem":"Chercher sur PubChem","open wikipedia vi":"Wikipédia (vietnamien)","open wikipedia en":"Wikipédia (anglais)",
-  "scope compounds":"Portée des composés : 98 substances inorganiques et organiques de base vérifiées (oxydes, acides, bases, sels, organiques scolaires). Pas tous les composés connus.",
-  "scope reactions":"Portée des réactions : 45 réactions équilibrées et vérifiées. Utilisez Reaction Studio pour d'autres équations.",
+  "scope compounds":"Portée des composés : {C} substances inorganiques et organiques de base vérifiées (oxydes, acides, bases, sels, organiques scolaires). Pas tous les composés connus.",
+  "scope reactions":"Portée des réactions : {R} entrées vérifiées, dont {B} réactions équilibrées et {N} réactions qui n'ont pas lieu. Utilisez Reaction Studio pour d'autres équations.",
+  "no reaction":"Cette réaction n'a pas lieu.","no reaction short":"pas de réaction",
   "stepwise":"Étape par étape","only result":"Résultat seul","ion spectator tip":"Les ions spectateurs sont retirés de l'équation nette.",
   "valence note ei":"Électrons de valence de la couche externe de l'atome neutre.",
   "results found":"résultats","caution gas vs evaporation":"Gaz dégagé par cette réaction chimique, pas une évaporation du solvant. La page ne signale pas d'évaporation sans données ni conditions physiques correspondantes."
@@ -118,10 +134,11 @@ ru:{
   "viewer note":"Иллюстративная частичная модель: отображаемые количества сокращены и не являются буквальным микроскопическим соотношением.",
   "badge precipitate in solution":"(в виде осадка в растворе)","phase note":"Состояния выводятся из данных о веществах и контекста раствора; состояния, записанные вами, например (s), (l), (g) или (aq), используются как записано.",
   "net ionic":"Сокращённое ионное уравнение","no net ionic":"Неприменимо: в данных нет ясного сокращённого ионного уравнения для этой реакции.",
-  "conditions":"Условия реакции","phenomenon":"Наблюдение","source note":"Атомные данные из набора mendeleev (по данным IUPAC/RSC); соединения и реакции сверены с Википедией и PubChem, где это возможно. Охват: 118 элементов, 98 соединений, 45 отобранных школьных реакций.",
+  "conditions":"Условия реакции","phenomenon":"Наблюдение","source note":"Атомные данные из набора mendeleev (по данным IUPAC/RSC); соединения и реакции сверены с Википедией и PubChem, где это возможно. Охват: {E} элементов, {C} соединений, {R} отобранных школьных реакций (из них {N} без реакции).",
   "open pubchem":"Найти в PubChem","open wikipedia vi":"Википедия (вьетнамский)","open wikipedia en":"Википедия (английский)",
-  "scope compounds":"Охват соединений: 98 проверенных базовых неорганических и органических веществ (оксиды, кислоты, основания, соли, школьная органика). Не все известные соединения.",
-  "scope reactions":"Охват реакций: 45 сбалансированных реакций с проверкой сохранения атомов. Используйте Reaction Studio для других уравнений.",
+  "scope compounds":"Охват соединений: {C} проверенных базовых неорганических и органических веществ (оксиды, кислоты, основания, соли, школьная органика). Не все известные соединения.",
+  "scope reactions":"Охват реакций: {R} проверенных записей, включая {B} сбалансированных реакций и {N} случаев, когда реакция не идёт. Используйте Reaction Studio для других уравнений.",
+  "no reaction":"Реакция не идёт.","no reaction short":"реакция не идёт",
   "stepwise":"Пошагово","only result":"Только результат","ion spectator tip":"Ионы-зрители удалены из сокращённого уравнения.",
   "valence note ei":"Валентные электроны внешней оболочки нейтрального атома.",
   "results found":"результатов","caution gas vs evaporation":"Газ выделяется в результате этой химической реакции, а не испарения растворителя. Страница не отмечает испарение без соответствующих данных или физических условий."
@@ -137,7 +154,8 @@ var TYPE_TR={
 "Phản ứng trung hoà":{en:"Neutralisation reaction",fr:"Réaction de neutralisation",ru:"Реакция нейтрализации"},
 "Phản ứng tạo kết tủa":{en:"Precipitation reaction",fr:"Réaction de précipitation",ru:"Реакция осаждения"},
 "Phản ứng tạo khí":{en:"Gas-forming reaction",fr:"Réaction dégageant un gaz",ru:"Реакция с выделением газа"},
-"Phản ứng cháy":{en:"Combustion reaction",fr:"Réaction de combustion",ru:"Реакция горения"}
+"Phản ứng cháy":{en:"Combustion reaction",fr:"Réaction de combustion",ru:"Реакция горения"},
+"không xảy ra":{en:"No reaction",fr:"Pas de réaction",ru:"Реакция не идёт"}
 };
 function trType(ty){ var m=TYPE_TR[ty]; if(!m) return ty; var l=lang(); return l==="vi"?ty:(m[l]||ty); }
 function el(html){ var d=document.createElement("div"); d.innerHTML=html; return d.firstElementChild; }
@@ -170,15 +188,29 @@ var current=null; // {lhs,rhs,coeffs,states,redox,type,inputs}
 var viz=null;
 
 /* ---------- Reaction Studio ---------- */
+function baseFormula(s){ if(s && typeof s==="object" && s.display!=null) s=s.display; return String(s).replace(/\((s|l|g|aq)\)$/,""); }
+function lhsKey(arr){ return arr.map(baseFormula).sort().join("+"); }
+function findNoReaction(lhsArr){
+  var key=lhsKey(lhsArr);
+  var hasReal=CHEM.reactions.some(function(r){ return !r.noReaction && lhsKey(r.lhs)===key; });
+  if(hasReal) return null;
+  return CHEM.reactions.find(function(r){ return r.noReaction && !r.conditional && lhsKey(r.lhs)===key; }) || null;
+}
+function noReactionMessage(r){
+  var reason=(lang()==="vi"?r.reason_vi:r.reason_en)||r.reason_vi||r.phenomenon||"";
+  return tr("no reaction")+(reason?" "+reason:"");
+}
 function runReaction(text){
   var errBox=document.getElementById("eqError"); var res=document.getElementById("eqResult");
   errBox.hidden=true; res.hidden=true;
   var parsed;
   try{ parsed=E.parseEquation(text); }
   catch(e){ showError(e.message); return null; }
+  var noRx=findNoReaction(parsed.lhs);
+  if(noRx){ showError(noReactionMessage(noRx)); return null; }
   if(!parsed.rhs || !parsed.rhs.length){
     // suggest products from library if reactants match a known reaction
-    var suggestion=findReaction(parsed.lhs.map(function(s){return s.display.replace(/\((s|l|g|aq)\)$/,"");}));
+    var suggestion=CHEM.reactions.find(function(r){ return !r.noReaction && lhsKey(r.lhs)===lhsKey(parsed.lhs.map(function(s){ return s.display; })); });
     if(suggestion){
       var eq=suggestion.equation.replace(/->/g," -> ");
       document.getElementById("eqInput").value=eq;
@@ -612,21 +644,25 @@ document.getElementById("coFilter").addEventListener("change", filterCompounds);
 function buildLibrary(){
   document.getElementById("libScope").textContent=tr("scope reactions");
   var sel=document.getElementById("libFilter");
+  while(sel.options.length>1) sel.remove(1);
   var types=[...new Set(CHEM.reactions.map(function(r){return r.type;}))];
   types.forEach(function(t){ var o=document.createElement("option"); o.value=t; o.textContent=trType(t); sel.appendChild(o); });
   var list=document.getElementById("libList"); list.innerHTML="";
   CHEM.reactions.forEach(function(r){
-    var item=document.createElement("div"); item.className="lib-item"; item.dataset.search=(r.lhs.join(" ")+" "+r.rhs.join(" ")+" "+r.type+" "+r.equation).toLowerCase();
+    var isNo=!!r.noReaction;
+    var item=document.createElement("div"); item.className="lib-item"; item.dataset.type=r.type;
+    item.dataset.search=(r.lhs.join(" ")+" "+r.rhs.join(" ")+" "+r.type+" "+r.equation+" "+(r.reason_vi||"")+" "+(r.reason_en||"")).toLowerCase();
     var lhsHtml=r.lhs.map(function(f,i){ var c=r.coeff[i]; return (c>1?c:"")+fmtF(f); }).join(" + ");
-    var rhsHtml=r.rhs.map(function(f,j){ var i=r.lhs.length+j; var c=r.coeff[i]; return (c>1?c:"")+fmtF(f); }).join(" + ");
+    var rhsHtml=isNo? esc(tr("no reaction short")) : r.rhs.map(function(f,j){ var i=r.lhs.length+j; var c=r.coeff[i]; return (c>1?c:"")+fmtF(f); }).join(" + ");
+    var useEq=isNo? r.lhs.join(" + ")+" -> " : r.equation;
     item.innerHTML='<div class="eq">'+lhsHtml+" → "+rhsHtml+'</div><div class="meta">'+esc(trType(r.type))+(r.cond?" · "+esc(r.cond):"")+(r.phenomenon?" · "+esc(r.phenomenon):"")+"</div>";
     // make formulas clickable
     item.querySelectorAll(".eq").forEach(function(){});
     var btn=document.createElement("button"); btn.type="button"; btn.className="btn"; btn.textContent=tr("use in studio");
     btn.addEventListener("click", function(){
       activateTab("reaction");
-      document.getElementById("eqInput").value=r.equation.replace(/->/g," -> ");
-      runReaction(r.equation);
+      document.getElementById("eqInput").value=useEq.replace(/->/g," -> ").replace(/\s+/g," ").trim();
+      runReaction(useEq);
       window.scrollTo({top:0,behavior:"smooth"});
     });
     item.appendChild(btn);
@@ -650,8 +686,7 @@ function filterLibrary(){
   var q=(document.getElementById("libSearch").value||"").trim().toLowerCase();
   var f=document.getElementById("libFilter").value;
   document.querySelectorAll(".lib-item").forEach(function(item){
-    var r=CHEM.reactions.find(function(x){ return item.dataset.search.indexOf(x.lhs[0].toLowerCase())>=0; });
-    var matchT=(f==="all")||item.querySelector(".meta").textContent.indexOf(f)>=0;
+    var matchT=(f==="all")||item.dataset.type===f;
     var matchQ=!q||item.dataset.search.indexOf(q)>=0;
     item.style.display=(matchT&&matchQ)?"":"none";
   });
@@ -708,8 +743,10 @@ function openCompound(c){
   try{ var p=E.parseFormula(c.formula); var ox=E.oxidationInSpecies(c.formula,p.comp,p.charge); if(ox) oxTxt=Object.keys(ox).map(function(k){return k+": "+E.fmtOx(ox[k]);}).join(", "); }catch(err){}
   var reacts=CHEM.reactions.filter(function(r){ return r.lhs.concat(r.rhs).some(function(f){ return f.replace(/\((s|l|g|aq)\)$/,"")===c.formula; }); });
   var reactHtml=reacts.length? reacts.map(function(r){ 
-      var btnLabel=r.equation;
-      return '<div><button type="button" class="spec-btn" data-use-eq="'+esc(r.equation)+'">'+esc(btnLabel)+"</button></div>"; }).join("") : "—";
+      var isNo=!!r.noReaction;
+      var useEq=isNo? r.lhs.join(" + ")+" -> " : r.equation;
+      var btnLabel=isNo? (r.lhs.join(" + ")+" → "+tr("no reaction short")) : r.equation;
+      return '<div><button type="button" class="spec-btn" data-use-eq="'+esc(useEq)+'">'+esc(btnLabel)+"</button></div>"; }).join("") : "—";
   var html="<h2 id=\"spTitle\">"+esc(nmVi)+" / "+esc(nmEn||"")+"</h2>"+
     '<div class="formula">'+fmtF(c.formula)+"</div><dl>"+
     rowHtml(tr("name (VI)"), esc(nmVi||"—"))+rowHtml(tr("name (EN)"), esc(nmEn||"—"))+
@@ -776,10 +813,11 @@ function doSearch(qRaw){
       if(q.indexOf("precipitation")>=0 && /kết tủa|precip/.test(hay)) hit=true;
       if(q.indexOf("redox")>=0 && hay.indexOf("oxi")>=0) hit=true;
     }
-    if(hit) out.push({kind:tr("reaction"), label:r.equation+" ("+trType(r.type)+")", act:function(){
+    if(hit) out.push({kind:tr("reaction"), label:(r.noReaction? r.lhs.join(" + ")+" → "+tr("no reaction short") : r.equation)+" ("+trType(r.type)+")", act:function(){
       activateTab("reaction");
-      document.getElementById("eqInput").value=r.equation.replace(/->/g," -> ");
-      runReaction(r.equation);
+      var useEq=r.noReaction? r.lhs.join(" + ")+" -> " : r.equation;
+      document.getElementById("eqInput").value=useEq.trim();
+      runReaction(useEq);
     }});
   });
   box.innerHTML=""; box.hidden=false;

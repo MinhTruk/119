@@ -1408,5 +1408,708 @@
   "solubility": "tan tốt",
   "color": "trắng",
   "phase": "s"
+ },
+ {
+  "formula": "KClO3",
+  "name_vi": "kali clorat",
+  "name_en": "potassium chlorate",
+  "type": "salt",
+  "molar": 122.55,
+  "comp": {
+   "K": 1,
+   "Cl": 1,
+   "O": 3
+  },
+  "solubility": "tan ít trong nước lạnh, tan tốt khi nóng",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "K2MnO4",
+  "name_vi": "kali manganat",
+  "name_en": "potassium manganate",
+  "type": "salt",
+  "molar": 197.13,
+  "comp": {
+   "K": 2,
+   "Mn": 1,
+   "O": 4
+  },
+  "solubility": "tan",
+  "color": "lục đậm",
+  "phase": "s"
+ },
+ {
+  "formula": "Ba(NO3)2",
+  "name_vi": "bari nitrat",
+  "name_en": "barium nitrate",
+  "type": "salt",
+  "molar": 261.33,
+  "comp": {
+   "Ba": 1,
+   "N": 2,
+   "O": 6
+  },
+  "solubility": "tan tốt",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "CaSO4",
+  "name_vi": "canxi sunfat",
+  "name_en": "calcium sulfate",
+  "type": "salt",
+  "molar": 136.13,
+  "comp": {
+   "Ca": 1,
+   "S": 1,
+   "O": 4
+  },
+  "solubility": "ít tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "Fe(NO3)3",
+  "name_vi": "sắt(III) nitrat",
+  "name_en": "iron(III) nitrate",
+  "type": "salt",
+  "molar": 241.86,
+  "comp": {
+   "Fe": 1,
+   "N": 3,
+   "O": 9
+  },
+  "solubility": "tan tốt, hút ẩm",
+  "color": "vàng nhạt",
+  "phase": "s"
+ },
+ {
+  "formula": "Fe(NO3)2",
+  "name_vi": "sắt(II) nitrat",
+  "name_en": "iron(II) nitrate",
+  "type": "salt",
+  "molar": 179.85,
+  "comp": {
+   "Fe": 1,
+   "N": 2,
+   "O": 6
+  },
+  "solubility": "tan",
+  "color": "lục nhạt",
+  "phase": "s"
+ },
+ {
+  "formula": "Na2SO3",
+  "name_vi": "natri sunfit",
+  "name_en": "sodium sulfite",
+  "type": "salt",
+  "molar": 126.04,
+  "comp": {
+   "Na": 2,
+   "S": 1,
+   "O": 3
+  },
+  "solubility": "tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "NaHSO4",
+  "name_vi": "natri hiđrosunfat",
+  "name_en": "sodium bisulfate",
+  "type": "salt",
+  "molar": 120.05,
+  "comp": {
+   "Na": 1,
+   "H": 1,
+   "S": 1,
+   "O": 4
+  },
+  "solubility": "tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "NaHSO3",
+  "name_vi": "natri hiđrosunfit",
+  "name_en": "sodium bisulfite",
+  "type": "salt",
+  "molar": 104.05,
+  "comp": {
+   "Na": 1,
+   "H": 1,
+   "S": 1,
+   "O": 3
+  },
+  "solubility": "tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "K2CO3",
+  "name_vi": "kali cacbonat",
+  "name_en": "potassium carbonate",
+  "type": "salt",
+  "molar": 138.2,
+  "comp": {
+   "K": 2,
+   "C": 1,
+   "O": 3
+  },
+  "solubility": "tan tốt",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "KHCO3",
+  "name_vi": "kali hiđrocacbonat",
+  "name_en": "potassium bicarbonate",
+  "type": "salt",
+  "molar": 100.11,
+  "comp": {
+   "K": 1,
+   "H": 1,
+   "C": 1,
+   "O": 3
+  },
+  "solubility": "tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "MgCO3",
+  "name_vi": "magie cacbonat",
+  "name_en": "magnesium carbonate",
+  "type": "salt",
+  "molar": 84.31,
+  "comp": {
+   "Mg": 1,
+   "C": 1,
+   "O": 3
+  },
+  "solubility": "ít tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "BaCO3",
+  "name_vi": "bari cacbonat",
+  "name_en": "barium carbonate",
+  "type": "salt",
+  "molar": 197.34,
+  "comp": {
+   "Ba": 1,
+   "C": 1,
+   "O": 3
+  },
+  "solubility": "không tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "Na2SiO3",
+  "name_vi": "natri silicat",
+  "name_en": "sodium silicate",
+  "type": "salt",
+  "molar": 122.06,
+  "comp": {
+   "Na": 2,
+   "Si": 1,
+   "O": 3
+  },
+  "solubility": "tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "NH4NO3",
+  "name_vi": "amoni nitrat",
+  "name_en": "ammonium nitrate",
+  "type": "salt",
+  "molar": 80.04,
+  "comp": {
+   "N": 2,
+   "H": 4,
+   "O": 3
+  },
+  "solubility": "tan tốt",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "(NH4)2SO4",
+  "name_vi": "amoni sunfat",
+  "name_en": "ammonium sulfate",
+  "type": "salt",
+  "molar": 132.13,
+  "comp": {
+   "N": 2,
+   "H": 8,
+   "S": 1,
+   "O": 4
+  },
+  "solubility": "tan tốt",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "NH4HCO3",
+  "name_vi": "amoni hiđrocacbonat",
+  "name_en": "ammonium bicarbonate",
+  "type": "salt",
+  "molar": 79.05,
+  "comp": {
+   "N": 1,
+   "H": 5,
+   "C": 1,
+   "O": 3
+  },
+  "solubility": "tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "MgO",
+  "name_vi": "magie oxit",
+  "name_en": "magnesium oxide",
+  "type": "oxide",
+  "molar": 40.3,
+  "comp": {
+   "Mg": 1,
+   "O": 1
+  },
+  "solubility": "không tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "K2O",
+  "name_vi": "kali oxit",
+  "name_en": "potassium oxide",
+  "type": "oxide",
+  "molar": 94.2,
+  "comp": {
+   "K": 2,
+   "O": 1
+  },
+  "solubility": "phản ứng mạnh với nước",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "P2O5",
+  "name_vi": "điphotpho pentaoxit",
+  "name_en": "phosphorus pentoxide",
+  "type": "oxide",
+  "molar": 141.94,
+  "comp": {
+   "P": 2,
+   "O": 5
+  },
+  "solubility": "tan, phản ứng với nước",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "NO",
+  "name_vi": "nitơ monoxit",
+  "name_en": "nitric oxide",
+  "type": "oxide",
+  "molar": 30.01,
+  "comp": {
+   "N": 1,
+   "O": 1
+  },
+  "solubility": "ít tan",
+  "color": "không màu",
+  "phase": "g"
+ },
+ {
+  "formula": "N2O",
+  "name_vi": "đinitơ monoxit",
+  "name_en": "nitrous oxide",
+  "type": "oxide",
+  "molar": 44.01,
+  "comp": {
+   "N": 2,
+   "O": 1
+  },
+  "solubility": "ít tan",
+  "color": "không màu",
+  "phase": "g"
+ },
+ {
+  "formula": "HBr",
+  "name_vi": "axit bromhiđric",
+  "name_en": "hydrobromic acid",
+  "type": "acid",
+  "molar": 80.91,
+  "comp": {
+   "H": 1,
+   "Br": 1
+  },
+  "solubility": "tan tốt",
+  "color": "không màu",
+  "phase": "aq"
+ },
+ {
+  "formula": "HI",
+  "name_vi": "axit iothiđric",
+  "name_en": "hydroiodic acid",
+  "type": "acid",
+  "molar": 127.91,
+  "comp": {
+   "H": 1,
+   "I": 1
+  },
+  "solubility": "tan tốt",
+  "color": "không màu",
+  "phase": "aq"
+ },
+ {
+  "formula": "H3PO4",
+  "name_vi": "axit photphoric",
+  "name_en": "phosphoric acid",
+  "type": "acid",
+  "molar": 97.99,
+  "comp": {
+   "H": 3,
+   "P": 1,
+   "O": 4
+  },
+  "solubility": "tan tốt",
+  "color": "không màu",
+  "phase": "l"
+ },
+ {
+  "formula": "H2S",
+  "name_vi": "hiđro sunfua",
+  "name_en": "hydrogen sulfide",
+  "type": "acid",
+  "molar": 34.08,
+  "comp": {
+   "H": 2,
+   "S": 1
+  },
+  "solubility": "ít tan",
+  "color": "không màu",
+  "phase": "g"
+ },
+ {
+  "formula": "HF",
+  "name_vi": "axit flohiđric",
+  "name_en": "hydrofluoric acid",
+  "type": "acid",
+  "molar": 20.01,
+  "comp": {
+   "H": 1,
+   "F": 1
+  },
+  "solubility": "tan tốt",
+  "color": "không màu",
+  "phase": "aq"
+ },
+ {
+  "formula": "CH3OH",
+  "name_vi": "metanol",
+  "name_en": "methanol",
+  "type": "organic",
+  "molar": 32.04,
+  "comp": {
+   "C": 1,
+   "H": 4,
+   "O": 1
+  },
+  "solubility": "tan vô hạn",
+  "color": "không màu",
+  "phase": "l"
+ },
+ {
+  "formula": "C2H2",
+  "name_vi": "axetilen",
+  "name_en": "acetylene",
+  "type": "organic",
+  "molar": 26.04,
+  "comp": {
+   "C": 2,
+   "H": 2
+  },
+  "solubility": "ít tan",
+  "color": "không màu",
+  "phase": "g"
+ },
+ {
+  "formula": "C2H4",
+  "name_vi": "etilen",
+  "name_en": "ethylene",
+  "type": "organic",
+  "molar": 28.05,
+  "comp": {
+   "C": 2,
+   "H": 4
+  },
+  "solubility": "ít tan",
+  "color": "không màu",
+  "phase": "g"
+ },
+ {
+  "formula": "C2H6",
+  "name_vi": "etan",
+  "name_en": "ethane",
+  "type": "organic",
+  "molar": 30.07,
+  "comp": {
+   "C": 2,
+   "H": 6
+  },
+  "solubility": "ít tan",
+  "color": "không màu",
+  "phase": "g"
+ },
+ {
+  "formula": "C6H6",
+  "name_vi": "benzen",
+  "name_en": "benzene",
+  "type": "organic",
+  "molar": 78.11,
+  "comp": {
+   "C": 6,
+   "H": 6
+  },
+  "solubility": "không tan",
+  "color": "không màu",
+  "phase": "l"
+ },
+ {
+  "formula": "CH3CHO",
+  "name_vi": "axetanđehit",
+  "name_en": "acetaldehyde",
+  "type": "organic",
+  "molar": 44.05,
+  "comp": {
+   "C": 2,
+   "H": 4,
+   "O": 1
+  },
+  "solubility": "tan",
+  "color": "không màu",
+  "phase": "l"
+ },
+ {
+  "formula": "HCOOH",
+  "name_vi": "axit fomic",
+  "name_en": "formic acid",
+  "type": "organic",
+  "molar": 46.02,
+  "comp": {
+   "C": 1,
+   "H": 2,
+   "O": 2
+  },
+  "solubility": "tan",
+  "color": "không màu",
+  "phase": "l"
+ },
+ {
+  "formula": "C12H22O11",
+  "name_vi": "saccarozơ",
+  "name_en": "sucrose",
+  "type": "organic",
+  "molar": 342.3,
+  "comp": {
+   "C": 12,
+   "H": 22,
+   "O": 11
+  },
+  "solubility": "tan tốt",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "CH3COONa",
+  "name_vi": "natri axetat",
+  "name_en": "sodium acetate",
+  "type": "salt",
+  "molar": 82.03,
+  "comp": {
+   "C": 2,
+   "H": 3,
+   "O": 2,
+   "Na": 1
+  },
+  "solubility": "tan tốt",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "CH3COOC2H5",
+  "name_vi": "etyl axetat",
+  "name_en": "ethyl acetate",
+  "type": "organic",
+  "molar": 88.11,
+  "comp": {
+   "C": 4,
+   "H": 8,
+   "O": 2
+  },
+  "solubility": "ít tan",
+  "color": "không màu",
+  "phase": "l"
+ },
+ {
+  "formula": "CaC2",
+  "name_vi": "canxi cacbua",
+  "name_en": "calcium carbide",
+  "type": "salt",
+  "molar": 64.1,
+  "comp": {
+   "Ca": 1,
+   "C": 2
+  },
+  "solubility": "phản ứng với nước",
+  "color": "xám",
+  "phase": "s"
+ },
+ {
+  "formula": "Na2O2",
+  "name_vi": "natri peroxit",
+  "name_en": "sodium peroxide",
+  "type": "oxide",
+  "molar": 77.98,
+  "comp": {
+   "Na": 2,
+   "O": 2
+  },
+  "solubility": "phản ứng với nước",
+  "color": "vàng nhạt",
+  "phase": "s"
+ },
+ {
+  "formula": "BaO",
+  "name_vi": "bari oxit",
+  "name_en": "barium oxide",
+  "type": "oxide",
+  "molar": 153.33,
+  "comp": {
+   "Ba": 1,
+   "O": 1
+  },
+  "solubility": "phản ứng với nước",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "Cu2O",
+  "name_vi": "đồng(I) oxit",
+  "name_en": "copper(I) oxide",
+  "type": "oxide",
+  "molar": 143.09,
+  "comp": {
+   "Cu": 2,
+   "O": 1
+  },
+  "solubility": "không tan",
+  "color": "đỏ gạch",
+  "phase": "s"
+ },
+ {
+  "formula": "PbO",
+  "name_vi": "chì(II) oxit",
+  "name_en": "lead(II) oxide",
+  "type": "oxide",
+  "molar": 223.2,
+  "comp": {
+   "Pb": 1,
+   "O": 1
+  },
+  "solubility": "không tan",
+  "color": "vàng",
+  "phase": "s"
+ },
+ {
+  "formula": "O3",
+  "name_vi": "ozon",
+  "name_en": "ozone",
+  "type": "element",
+  "molar": 48.0,
+  "comp": {
+   "O": 3
+  },
+  "solubility": "ít tan",
+  "color": "xanh nhạt",
+  "phase": "g"
+ },
+ {
+  "formula": "NaAlO2",
+  "name_vi": "natri aluminat",
+  "name_en": "sodium aluminate",
+  "type": "salt",
+  "molar": 81.97,
+  "comp": {
+   "Na": 1,
+   "Al": 1,
+   "O": 2
+  },
+  "solubility": "tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "Ag2SO4",
+  "name_vi": "bạc sunfat",
+  "name_en": "silver sulfate",
+  "type": "salt",
+  "molar": 311.79,
+  "comp": {
+   "Ag": 2,
+   "S": 1,
+   "O": 4
+  },
+  "solubility": "ít tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "K2S",
+  "name_vi": "kali sunfua",
+  "name_en": "potassium sulfide",
+  "type": "salt",
+  "molar": 110.26,
+  "comp": {
+   "K": 2,
+   "S": 1
+  },
+  "solubility": "tan",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "NaBr",
+  "name_vi": "natri bromua",
+  "name_en": "sodium bromide",
+  "type": "salt",
+  "molar": 102.89,
+  "comp": {
+   "Na": 1,
+   "Br": 1
+  },
+  "solubility": "tan tốt",
+  "color": "trắng",
+  "phase": "s"
+ },
+ {
+  "formula": "NaI",
+  "name_vi": "natri iođua",
+  "name_en": "sodium iodide",
+  "type": "salt",
+  "molar": 149.89,
+  "comp": {
+   "Na": 1,
+   "I": 1
+  },
+  "solubility": "tan tốt",
+  "color": "trắng",
+  "phase": "s"
  }
 ]

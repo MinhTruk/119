@@ -941,5 +941,1365 @@
   "phenomenon": "Hô hấp tạo cacbon đioxit và nước.",
   "net": "",
   "equation": "C6H12O6 + O2 -> CO2 + H2O"
+ },
+ {
+  "lhs": [
+   "Fe",
+   "S"
+  ],
+  "rhs": [
+   "FeS"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Sắt tác dụng với lưu huỳnh tạo sắt(II) sunfua màu đen.",
+  "net": "",
+  "equation": "Fe + S -> FeS"
+ },
+ {
+  "lhs": [
+   "Cu",
+   "S"
+  ],
+  "rhs": [
+   "CuS"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Đồng tác dụng với lưu huỳnh tạo đồng(II) sunfua đen.",
+  "net": "",
+  "equation": "Cu + S -> CuS"
+ },
+ {
+  "lhs": [
+   "Zn",
+   "S"
+  ],
+  "rhs": [
+   "ZnS"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Kẽm cháy trong lưu huỳnh tạo kẽm sunfua trắng.",
+  "net": "",
+  "equation": "Zn + S -> ZnS"
+ },
+ {
+  "lhs": [
+   "Na",
+   "S"
+  ],
+  "rhs": [
+   "Na2S"
+  ],
+  "coeff": [
+   2,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Natri tác dụng mãnh liệt với lưu huỳnh.",
+  "net": "",
+  "equation": "Na + S -> Na2S"
+ },
+ {
+  "lhs": [
+   "C",
+   "O2"
+  ],
+  "rhs": [
+   "CO"
+  ],
+  "coeff": [
+   2,
+   1,
+   2
+  ],
+  "cond": "thiếu oxi, đun nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Cacbon cháy không hoàn toàn tạo khí CO độc, không màu.",
+  "net": "",
+  "equation": "C + O2 -> CO"
+ },
+ {
+  "lhs": [
+   "S",
+   "O2"
+  ],
+  "rhs": [
+   "SO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đốt",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Lưu huỳnh cháy với ngọn lửa xanh, tạo khí mùi hắc.",
+  "net": "",
+  "equation": "S + O2 -> SO2"
+ },
+ {
+  "lhs": [
+   "P",
+   "O2"
+  ],
+  "rhs": [
+   "P2O5"
+  ],
+  "coeff": [
+   4,
+   5,
+   2
+  ],
+  "cond": "đốt",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Photpho cháy sáng, tạo khói trắng điphotpho pentaoxit.",
+  "net": "",
+  "equation": "P + O2 -> P2O5"
+ },
+ {
+  "lhs": [
+   "N2",
+   "H2"
+  ],
+  "rhs": [
+   "NH3"
+  ],
+  "coeff": [
+   1,
+   3,
+   2
+  ],
+  "cond": "nhiệt độ cao, áp suất cao, xúc tác Fe",
+  "type": "hoá hợp",
+  "phenomenon": "Tổng hợp amoniac (quá trình Haber).",
+  "net": "",
+  "equation": "N2 + H2 -> NH3"
+ },
+ {
+  "lhs": [
+   "SO2",
+   "O2"
+  ],
+  "rhs": [
+   "SO3"
+  ],
+  "coeff": [
+   2,
+   1,
+   2
+  ],
+  "cond": "đun nóng, xúc tác V2O5",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Oxi hoá lưu huỳnh đioxit thành lưu huỳnh trioxit.",
+  "net": "",
+  "equation": "SO2 + O2 -> SO3"
+ },
+ {
+  "lhs": [
+   "SO3",
+   "H2O"
+  ],
+  "rhs": [
+   "H2SO4"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Lưu huỳnh trioxit tan trong nước tạo axit sunfuric.",
+  "net": "",
+  "equation": "SO3 + H2O -> H2SO4"
+ },
+ {
+  "lhs": [
+   "P2O5",
+   "H2O"
+  ],
+  "rhs": [
+   "H3PO4"
+  ],
+  "coeff": [
+   1,
+   3,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Điphotpho pentaoxit tan trong nước tạo axit photphoric.",
+  "net": "",
+  "equation": "P2O5 + H2O -> H3PO4"
+ },
+ {
+  "lhs": [
+   "Na2O",
+   "H2O"
+  ],
+  "rhs": [
+   "NaOH"
+  ],
+  "coeff": [
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Natri oxit tan trong nước tạo dung dịch kiềm mạnh.",
+  "net": "",
+  "equation": "Na2O + H2O -> NaOH"
+ },
+ {
+  "lhs": [
+   "K2O",
+   "H2O"
+  ],
+  "rhs": [
+   "KOH"
+  ],
+  "coeff": [
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Kali oxit tan trong nước tạo dung dịch kiềm mạnh.",
+  "net": "",
+  "equation": "K2O + H2O -> KOH"
+ },
+ {
+  "lhs": [
+   "BaO",
+   "H2O"
+  ],
+  "rhs": [
+   "Ba(OH)2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Bari oxit tan trong nước tạo bari hiđroxit.",
+  "net": "",
+  "equation": "BaO + H2O -> Ba(OH)2"
+ },
+ {
+  "lhs": [
+   "Mg",
+   "HCl"
+  ],
+  "rhs": [
+   "MgCl2",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Magie tan nhanh; bọt khí hiđro thoát ra.",
+  "net": "",
+  "equation": "Mg + HCl -> MgCl2 + H2"
+ },
+ {
+  "lhs": [
+   "Fe",
+   "H2SO4"
+  ],
+  "rhs": [
+   "FeSO4",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "axit loãng, phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Sắt tan trong axit loãng; khí hiđro thoát ra.",
+  "net": "",
+  "equation": "Fe + H2SO4 -> FeSO4 + H2"
+ },
+ {
+  "lhs": [
+   "Na2SO3",
+   "HCl"
+  ],
+  "rhs": [
+   "NaCl",
+   "SO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Khí lưu huỳnh đioxit mùi hắc thoát ra.",
+  "net": "",
+  "equation": "Na2SO3 + HCl -> NaCl + SO2 + H2O"
+ },
+ {
+  "lhs": [
+   "NaHCO3",
+   "HCl"
+  ],
+  "rhs": [
+   "NaCl",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit.",
+  "net": "",
+  "equation": "NaHCO3 + HCl -> NaCl + CO2 + H2O"
+ },
+ {
+  "lhs": [
+   "NaHSO4",
+   "NaOH"
+  ],
+  "rhs": [
+   "Na2SO4",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà",
+  "phenomenon": "Natri hiđrosunfat bị trung hoà bởi kiềm.",
+  "net": "",
+  "equation": "NaHSO4 + NaOH -> Na2SO4 + H2O"
+ },
+ {
+  "lhs": [
+   "Fe",
+   "FeCl3"
+  ],
+  "rhs": [
+   "FeCl2"
+  ],
+  "coeff": [
+   1,
+   2,
+   3
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Sắt tan trong dung dịch sắt(III) clorua.",
+  "net": "",
+  "equation": "Fe + FeCl3 -> FeCl2"
+ },
+ {
+  "lhs": [
+   "Cu",
+   "FeCl3"
+  ],
+  "rhs": [
+   "CuCl2",
+   "FeCl2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Đồng tan trong dung dịch sắt(III) clorua; dung dịch hoá xanh.",
+  "net": "",
+  "equation": "Cu + FeCl3 -> CuCl2 + FeCl2"
+ },
+ {
+  "lhs": [
+   "Cl2",
+   "NaBr"
+  ],
+  "rhs": [
+   "NaCl",
+   "Br2"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Clo đẩy brom khỏi dung dịch muối; brom màu nâu đỏ tạo thành.",
+  "net": "",
+  "equation": "Cl2 + NaBr -> NaCl + Br2"
+ },
+ {
+  "lhs": [
+   "Cl2",
+   "NaI"
+  ],
+  "rhs": [
+   "NaCl",
+   "I2"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Clo đẩy iot khỏi dung dịch muối; iot tím đen tạo thành.",
+  "net": "",
+  "equation": "Cl2 + NaI -> NaCl + I2"
+ },
+ {
+  "lhs": [
+   "Br2",
+   "NaI"
+  ],
+  "rhs": [
+   "NaBr",
+   "I2"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Brom đẩy iot khỏi dung dịch muối.",
+  "net": "",
+  "equation": "Br2 + NaI -> NaBr + I2"
+ },
+ {
+  "lhs": [
+   "FeCl2",
+   "Cl2"
+  ],
+  "rhs": [
+   "FeCl3"
+  ],
+  "coeff": [
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Clo oxi hoá sắt(II) thành sắt(III).",
+  "net": "",
+  "equation": "FeCl2 + Cl2 -> FeCl3"
+ },
+ {
+  "lhs": [
+   "NaOH",
+   "NaHCO3"
+  ],
+  "rhs": [
+   "Na2CO3",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + bazơ",
+  "phenomenon": "Không có hiện tượng rõ nếu không có chất chỉ thị.",
+  "net": "",
+  "equation": "NaOH + NaHCO3 -> Na2CO3 + H2O"
+ },
+ {
+  "lhs": [
+   "KClO3"
+  ],
+  "rhs": [
+   "KCl",
+   "O2"
+  ],
+  "coeff": [
+   2,
+   2,
+   3
+  ],
+  "cond": "nung, xúc tác MnO2",
+  "type": "phân huỷ",
+  "phenomenon": "Kali clorat phân huỷ giải phóng khí oxi.",
+  "net": "",
+  "equation": "KClO3 -> KCl + O2"
+ },
+ {
+  "lhs": [
+   "KMnO4"
+  ],
+  "rhs": [
+   "K2MnO4",
+   "MnO2",
+   "O2"
+  ],
+  "coeff": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "phân huỷ",
+  "phenomenon": "Kali pemanganat phân huỷ, giải phóng khí oxi.",
+  "net": "",
+  "equation": "KMnO4 -> K2MnO4 + MnO2 + O2"
+ },
+ {
+  "lhs": [
+   "H2O2"
+  ],
+  "rhs": [
+   "H2O",
+   "O2"
+  ],
+  "coeff": [
+   2,
+   2,
+   1
+  ],
+  "cond": "xúc tác MnO2",
+  "type": "phân huỷ",
+  "phenomenon": "Oxi già sủi bọt khí oxi.",
+  "net": "",
+  "equation": "H2O2 -> H2O + O2"
+ },
+ {
+  "lhs": [
+   "CaC2",
+   "H2O"
+  ],
+  "rhs": [
+   "Ca(OH)2",
+   "C2H2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "phân huỷ / tạo khí",
+  "phenomenon": "Đất đèn sủi bọt khí axetilen.",
+  "net": "",
+  "equation": "CaC2 + H2O -> Ca(OH)2 + C2H2"
+ },
+ {
+  "lhs": [
+   "C2H4",
+   "H2O"
+  ],
+  "rhs": [
+   "C2H5OH"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "xúc tác axit, đun nóng",
+  "type": "hoá hợp",
+  "phenomenon": "Etilen cộng nước tạo etanol.",
+  "net": "",
+  "equation": "C2H4 + H2O -> C2H5OH"
+ },
+ {
+  "lhs": [
+   "C2H2",
+   "H2"
+  ],
+  "rhs": [
+   "C2H6"
+  ],
+  "coeff": [
+   1,
+   2,
+   1
+  ],
+  "cond": "xúc tác Ni, đun nóng",
+  "type": "hoá hợp",
+  "phenomenon": "Axetilen cộng hiđro tạo etan.",
+  "net": "",
+  "equation": "C2H2 + H2 -> C2H6"
+ },
+ {
+  "lhs": [
+   "CH3COOH",
+   "NaOH"
+  ],
+  "rhs": [
+   "CH3COONa",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà",
+  "phenomenon": "Axit axetic bị trung hoà bởi kiềm.",
+  "net": "",
+  "equation": "CH3COOH + NaOH -> CH3COONa + H2O"
+ },
+ {
+  "lhs": [
+   "CH3COOH",
+   "C2H5OH"
+  ],
+  "rhs": [
+   "CH3COOC2H5",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "xúc tác H2SO4 đặc, đun nóng",
+  "type": "este hoá",
+  "phenomenon": "Tạo etyl axetat có mùi thơm.",
+  "net": "",
+  "equation": "CH3COOH + C2H5OH -> CH3COOC2H5 + H2O"
+ },
+ {
+  "lhs": [
+   "CH3COOH",
+   "Na2CO3"
+  ],
+  "rhs": [
+   "CH3COONa",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   2,
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit.",
+  "net": "",
+  "equation": "CH3COOH + Na2CO3 -> CH3COONa + CO2 + H2O"
+ },
+ {
+  "lhs": [
+   "Fe3O4",
+   "H2"
+  ],
+  "rhs": [
+   "Fe",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   4,
+   3,
+   4
+  ],
+  "cond": "nung nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Sắt từ oxit bị khử thành sắt.",
+  "net": "",
+  "equation": "Fe3O4 + H2 -> Fe + H2O"
+ },
+ {
+  "lhs": [
+   "Fe2O3",
+   "CO"
+  ],
+  "rhs": [
+   "Fe",
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   3,
+   2,
+   3
+  ],
+  "cond": "nhiệt độ cao (lò cao)",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Sắt(III) oxit bị khử bởi CO trong lò cao.",
+  "net": "",
+  "equation": "Fe2O3 + CO -> Fe + CO2"
+ },
+ {
+  "lhs": [
+   "CuO",
+   "CO"
+  ],
+  "rhs": [
+   "Cu",
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Bột đen chuyển thành đồng đỏ.",
+  "net": "",
+  "equation": "CuO + CO -> Cu + CO2"
+ },
+ {
+  "lhs": [
+   "Al",
+   "Cl2"
+  ],
+  "rhs": [
+   "AlCl3"
+  ],
+  "coeff": [
+   2,
+   3,
+   2
+  ],
+  "cond": "đốt nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Nhôm cháy trong clo tạo khói trắng.",
+  "net": "",
+  "equation": "Al + Cl2 -> AlCl3"
+ },
+ {
+  "lhs": [
+   "AgNO3",
+   "HCl"
+  ],
+  "rhs": [
+   "AgCl",
+   "HNO3"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng AgCl xuất hiện.",
+  "net": "",
+  "equation": "AgNO3 + HCl -> AgCl + HNO3"
+ },
+ {
+  "lhs": [
+   "BaCl2",
+   "H2SO4"
+  ],
+  "rhs": [
+   "BaSO4",
+   "HCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng BaSO4 không tan trong axit.",
+  "net": "",
+  "equation": "BaCl2 + H2SO4 -> BaSO4 + HCl"
+ },
+ {
+  "lhs": [
+   "Ba(OH)2",
+   "H2SO4"
+  ],
+  "rhs": [
+   "BaSO4",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà / tạo tủa",
+  "phenomenon": "Kết tủa trắng BaSO4 xuất hiện; phản ứng toả nhiệt.",
+  "net": "",
+  "equation": "Ba(OH)2 + H2SO4 -> BaSO4 + H2O"
+ },
+ {
+  "lhs": [
+   "Ca(OH)2",
+   "Na2CO3"
+  ],
+  "rhs": [
+   "CaCO3",
+   "NaOH"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng CaCO3 xuất hiện.",
+  "net": "",
+  "equation": "Ca(OH)2 + Na2CO3 -> CaCO3 + NaOH"
+ },
+ {
+  "lhs": [
+   "FeSO4",
+   "NaOH"
+  ],
+  "rhs": [
+   "Fe(OH)2",
+   "Na2SO4"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng lục Fe(OH)2, hoá nâu đỏ trong không khí.",
+  "net": "",
+  "equation": "FeSO4 + NaOH -> Fe(OH)2 + Na2SO4"
+ },
+ {
+  "lhs": [
+   "CuO",
+   "H2SO4"
+  ],
+  "rhs": [
+   "CuSO4",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + oxit bazơ",
+  "phenomenon": "Bột đen tan; dung dịch xanh lam.",
+  "net": "",
+  "equation": "CuO + H2SO4 -> CuSO4 + H2O"
+ },
+ {
+  "lhs": [
+   "Al2O3",
+   "HCl"
+  ],
+  "rhs": [
+   "AlCl3",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   6,
+   2,
+   3
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + oxit bazơ",
+  "phenomenon": "Nhôm oxit tan trong axit.",
+  "net": "",
+  "equation": "Al2O3 + HCl -> AlCl3 + H2O"
+ },
+ {
+  "lhs": [
+   "Al(OH)3",
+   "NaOH"
+  ],
+  "rhs": [
+   "NaAlO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + bazơ",
+  "phenomenon": "Kết tủa keo trắng tan trong kiềm dư tạo natri aluminat.",
+  "net": "",
+  "equation": "Al(OH)3 + NaOH -> NaAlO2 + H2O"
+ },
+ {
+  "lhs": [
+   "NH3",
+   "HCl"
+  ],
+  "rhs": [
+   "NH4Cl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Khói trắng amoni clorua tạo thành.",
+  "net": "",
+  "equation": "NH3 + HCl -> NH4Cl"
+ },
+ {
+  "lhs": [
+   "NaHSO3",
+   "NaOH"
+  ],
+  "rhs": [
+   "Na2SO3",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà",
+  "phenomenon": "Natri hiđrosunfit bị trung hoà bởi kiềm.",
+  "net": "",
+  "equation": "NaHSO3 + NaOH -> Na2SO3 + H2O"
+ },
+ {
+  "lhs": [
+   "K2CO3",
+   "HCl"
+  ],
+  "rhs": [
+   "KCl",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit.",
+  "net": "",
+  "equation": "K2CO3 + HCl -> KCl + CO2 + H2O"
+ },
+ {
+  "lhs": [
+   "BaCO3",
+   "HCl"
+  ],
+  "rhs": [
+   "BaCl2",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit; bari cacbonat tan.",
+  "net": "",
+  "equation": "BaCO3 + HCl -> BaCl2 + CO2 + H2O"
+ },
+ {
+  "lhs": [
+   "MgCO3"
+  ],
+  "rhs": [
+   "MgO",
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "phân huỷ",
+  "phenomenon": "Magie cacbonat phân huỷ; khí cacbon đioxit thoát ra.",
+  "net": "",
+  "equation": "MgCO3 -> MgO + CO2"
+ },
+ {
+  "lhs": [
+   "BaCO3"
+  ],
+  "rhs": [
+   "BaO",
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng mạnh",
+  "type": "phân huỷ",
+  "phenomenon": "Bari cacbonat phân huỷ; khí cacbon đioxit thoát ra.",
+  "net": "",
+  "equation": "BaCO3 -> BaO + CO2"
+ },
+ {
+  "lhs": [
+   "NH4HCO3"
+  ],
+  "rhs": [
+   "NH3",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "phân huỷ",
+  "phenomenon": "Amoni hiđrocacbonat phân huỷ hoàn toàn thành khí.",
+  "net": "",
+  "equation": "NH4HCO3 -> NH3 + CO2 + H2O"
+ },
+ {
+  "lhs": [
+   "PbO",
+   "H2"
+  ],
+  "rhs": [
+   "Pb",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Chì(II) oxit bị khử thành chì kim loại.",
+  "net": "",
+  "equation": "PbO + H2 -> Pb + H2O"
+ },
+ {
+  "lhs": [
+   "Cu2O",
+   "H2"
+  ],
+  "rhs": [
+   "Cu",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Đồng(I) oxit bị khử thành đồng kim loại.",
+  "net": "",
+  "equation": "Cu2O + H2 -> Cu + H2O"
+ },
+ {
+  "lhs": [
+   "Na2O2",
+   "H2O"
+  ],
+  "rhs": [
+   "NaOH",
+   "O2"
+  ],
+  "coeff": [
+   2,
+   2,
+   4,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Natri peroxit tan, giải phóng khí oxi.",
+  "net": "",
+  "equation": "Na2O2 + H2O -> NaOH + O2"
+ },
+ {
+  "lhs": [
+   "NaAlO2",
+   "H2O",
+   "HCl"
+  ],
+  "rhs": [
+   "Al(OH)3",
+   "NaCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "cho HCl từ từ",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa keo trắng Al(OH)3 xuất hiện.",
+  "net": "",
+  "equation": "NaAlO2 + H2O + HCl -> Al(OH)3 + NaCl"
+ },
+ {
+  "lhs": [
+   "Cu",
+   "HCl"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Đồng đứng sau hiđro trong dãy hoạt động hoá học, nên không đẩy được hiđro khỏi axit loãng.",
+  "net": "",
+  "equation": "Cu + HCl -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Đồng đứng sau hiđro trong dãy hoạt động hoá học, nên không đẩy được hiđro khỏi axit loãng.",
+  "reason_en": "Copper is below hydrogen in the reactivity series, so it cannot displace hydrogen from a dilute acid."
+ },
+ {
+  "lhs": [
+   "Ag",
+   "HCl"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Bạc đứng sau hiđro và rất kém hoạt động; không phản ứng với axit clohiđric.",
+  "net": "",
+  "equation": "Ag + HCl -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Bạc đứng sau hiđro và rất kém hoạt động; không phản ứng với axit clohiđric.",
+  "reason_en": "Silver is below hydrogen and is very unreactive; it does not react with hydrochloric acid."
+ },
+ {
+  "lhs": [
+   "Au",
+   "HCl"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Vàng là kim loại kém hoạt động nhất; không phản ứng với axit clohiđric.",
+  "net": "",
+  "equation": "Au + HCl -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Vàng là kim loại kém hoạt động nhất; không phản ứng với axit clohiđric.",
+  "reason_en": "Gold is the least reactive metal here; it does not react with hydrochloric acid."
+ },
+ {
+  "lhs": [
+   "Cu",
+   "ZnSO4"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Đồng đứng sau kẽm trong dãy hoạt động, nên không đẩy được kẽm khỏi muối.",
+  "net": "",
+  "equation": "Cu + ZnSO4 -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Đồng đứng sau kẽm trong dãy hoạt động, nên không đẩy được kẽm khỏi muối.",
+  "reason_en": "Copper is less reactive than zinc, so it cannot displace zinc from its salt."
+ },
+ {
+  "lhs": [
+   "Cu",
+   "FeSO4"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Đồng đứng sau sắt trong dãy hoạt động, nên không đẩy được sắt khỏi muối.",
+  "net": "",
+  "equation": "Cu + FeSO4 -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Đồng đứng sau sắt trong dãy hoạt động, nên không đẩy được sắt khỏi muối.",
+  "reason_en": "Copper is less reactive than iron, so it cannot displace iron from its salt."
+ },
+ {
+  "lhs": [
+   "Zn",
+   "MgSO4"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Kẽm đứng sau magie trong dãy hoạt động, nên không đẩy được magie khỏi muối.",
+  "net": "",
+  "equation": "Zn + MgSO4 -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Kẽm đứng sau magie trong dãy hoạt động, nên không đẩy được magie khỏi muối.",
+  "reason_en": "Zinc is less reactive than magnesium, so it cannot displace magnesium from its salt."
+ },
+ {
+  "lhs": [
+   "Na2SO4",
+   "HCl"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Không tạo kết tủa, khí hay nước, nên không có phản ứng xảy ra.",
+  "net": "",
+  "equation": "Na2SO4 + HCl -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Không tạo kết tủa, khí hay nước, nên không có phản ứng xảy ra.",
+  "reason_en": "No precipitate, gas or water forms, so no reaction occurs."
+ },
+ {
+  "lhs": [
+   "NaCl",
+   "KNO3"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Cả bốn ion đều tan và không kết hợp tạo chất mới, nên không có phản ứng.",
+  "net": "",
+  "equation": "NaCl + KNO3 -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Cả bốn ion đều tan và không kết hợp tạo chất mới, nên không có phản ứng.",
+  "reason_en": "All four ions stay in solution and form no new substance, so no reaction occurs."
+ },
+ {
+  "lhs": [
+   "Fe2O3",
+   "NaOH"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Sắt(III) oxit là oxit bazơ không tan, không phản ứng với dung dịch kiềm.",
+  "net": "",
+  "equation": "Fe2O3 + NaOH -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Sắt(III) oxit là oxit bazơ không tan, không phản ứng với dung dịch kiềm.",
+  "reason_en": "Iron(III) oxide is an insoluble basic oxide; it does not react with an alkaline solution."
+ },
+ {
+  "lhs": [
+   "Fe",
+   "H2SO4"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "axit đặc, nguội",
+  "type": "không xảy ra",
+  "phenomenon": "Sắt bị thụ động hoá trong axit sunfuric đặc nguội: lớp oxit bảo vệ ngăn phản ứng.",
+  "net": "",
+  "equation": "Fe + H2SO4 -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Sắt bị thụ động hoá trong axit sunfuric đặc nguội: lớp oxit bảo vệ ngăn phản ứng.",
+  "reason_en": "Iron is passivated by cold concentrated sulfuric acid: a protective oxide layer stops the reaction.",
+  "conditional": true
+ },
+ {
+  "lhs": [
+   "Al",
+   "HNO3"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "axit đặc, nguội",
+  "type": "không xảy ra",
+  "phenomenon": "Nhôm bị thụ động hoá trong axit nitric đặc nguội: lớp oxit bảo vệ ngăn phản ứng.",
+  "net": "",
+  "equation": "Al + HNO3 -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Nhôm bị thụ động hoá trong axit nitric đặc nguội: lớp oxit bảo vệ ngăn phản ứng.",
+  "reason_en": "Aluminium is passivated by cold concentrated nitric acid: a protective oxide layer stops the reaction.",
+  "conditional": true
  }
 ]
