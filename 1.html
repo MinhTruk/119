@@ -98,7 +98,7 @@ button{font:inherit;color:inherit}
 }
 .topbar .rail__brand{margin-left:2px}
 .burger{
-  position:relative;flex:none;width:38px;height:38px;display:grid;place-items:center;
+  position:relative;flex:none;width:44px;height:44px;display:grid;place-items:center;
   border:1px solid var(--line);border-radius:50%;background:none;cursor:pointer;
   transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out)
 }
@@ -415,7 +415,7 @@ main{min-width:0}
   display:inline-flex;align-items:center;gap:4px;margin-left:8px;
   font-family:var(--mono);font-size:.52rem;letter-spacing:.09em;text-transform:uppercase;
   color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line);
-  padding:1px 2px;vertical-align:middle;transition:color .18s var(--ease-out),border-color .18s var(--ease-out);
+  padding:12px 8px;min-height:36px;vertical-align:middle;transition:color .18s var(--ease-out),border-color .18s var(--ease-out);
 }
 .cite::before{content:"§";font-size:.62rem;line-height:1;opacity:.7}
 .stat .cite{position:absolute;top:11px;right:12px;margin:0}
@@ -444,7 +444,7 @@ main{min-width:0}
 
 /* ---------- language switch ---------- */
 .rail__lang{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
-.rail__lang button{font-family:var(--mono);font-size:.52rem;letter-spacing:.07em;text-transform:uppercase;border:1px solid var(--line);background:none;border-radius:999px;padding:5px 9px;cursor:pointer;color:var(--muted);transition:color .18s var(--ease-out),border-color .18s var(--ease-out),background-color .18s var(--ease-out)}
+.rail__lang button{display:inline-flex;align-items:center;justify-content:center;min-height:40px;font-family:var(--mono);font-size:.52rem;letter-spacing:.07em;text-transform:uppercase;border:1px solid var(--line);background:none;border-radius:999px;padding:9px 12px;cursor:pointer;color:var(--muted);transition:color .18s var(--ease-out),border-color .18s var(--ease-out),background-color .18s var(--ease-out)}
 .rail__lang button:hover{color:var(--ink);border-color:var(--ink)}
 .rail__lang button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
 
@@ -3451,6 +3451,7 @@ main{min-width:0}
     renderSources();
     translateText();
     translateAttrs();
+    Array.prototype.forEach.call(document.querySelectorAll(".cite"), function (a) { a.textContent = tr("source"); });
     if (backEl) { backEl.textContent = tr("Back to") + " " + tr(NAMES[lastCountry]); }
     if (menuBtn) {
       menuBtn.setAttribute("aria-label", tr(drawerOpen() ? "Close the country menu" : "Open the country menu"));
