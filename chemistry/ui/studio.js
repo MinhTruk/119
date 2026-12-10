@@ -11,6 +11,7 @@ function tr(key){
 }
 var DICT={
 vi:{
+  "Metals":"Kim loại","Non-metals":"Phi kim","Metalloids":"Á kim","Noble gases":"Khí hiếm","f-block":"Khối f",
   "mol":"mol","reactants":"Chất tham gia","products":"Sản phẩm","coefficient row":"Dòng hệ số","given row":"Số mol đề bài",
   "clear":"Xoá","reset":"Đặt lại","limiting reagent":"Chất giới hạn","excess":"Chất dư","theoretical product":"Sản phẩm lý thuyết",
   "oxidised":"bị oxi hoá","reduced":"bị khử","unchanged":"không đổi","oxidising agent":"chất oxi hoá","reducing agent":"chất khử",
@@ -39,6 +40,7 @@ vi:{
   "results found":"kết quả","caution gas vs evaporation":"Khí thoát ra do phản ứng hoá học này, không phải sự bay hơi của dung môi. Trang không đánh dấu bay hơi khi không có dữ liệu hay điều kiện vật lý tương ứng."
 },
 en:{
+  "Metals":"Metals","Non-metals":"Non-metals","Metalloids":"Metalloids","Noble gases":"Noble gases","f-block":"f-block",
   "mol":"mol","reactants":"Reactants","products":"Products","coefficient row":"Coefficient row","given row":"Given amounts",
   "clear":"Clear","reset":"Reset","limiting reagent":"Limiting reagent","excess":"Excess","theoretical product":"Theoretical product",
   "oxidised":"oxidised","reduced":"reduced","unchanged":"unchanged","oxidising agent":"oxidising agent","reducing agent":"reducing agent",
@@ -67,6 +69,7 @@ en:{
   "results found":"results","caution gas vs evaporation":"Gas evolved by this chemical reaction, not solvent evaporation. The page does not mark evaporation without matching data or physical conditions."
 },
 fr:{
+  "Metals":"Métaux","Non-metals":"Non-métaux","Metalloids":"Métalloïdes","Noble gases":"Gaz nobles","f-block":"Bloc f",
   "mol":"mol","reactants":"Réactifs","products":"Produits","coefficient row":"Ligne des coefficients","given row":"Quantités données",
   "clear":"Effacer","reset":"Réinitialiser","limiting reagent":"Réactif limitant","excess":"En excès","theoretical product":"Produit théorique",
   "oxidised":"oxydé","reduced":"réduit","unchanged":"inchangé","oxidising agent":"oxydant","reducing agent":"réducteur",
@@ -95,6 +98,7 @@ fr:{
   "results found":"résultats","caution gas vs evaporation":"Gaz dégagé par cette réaction chimique, pas une évaporation du solvant. La page ne signale pas d'évaporation sans données ni conditions physiques correspondantes."
 },
 ru:{
+  "Metals":"Металлы","Non-metals":"Неметаллы","Metalloids":"Металлоиды","Noble gases":"Благородные газы","f-block":"f-блок",
   "mol":"моль","reactants":"Реагенты","products":"Продукты","coefficient row":"Ряд коэффициентов","given row":"Заданные количества",
   "clear":"Сбросить","reset":"Сброс","limiting reagent":"Лимитирующий реагент","excess":"Избыток","theoretical product":"Теоретический продукт",
   "oxidised":"окислен","reduced":"восстановлен","unchanged":"без изменений","oxidising agent":"окислитель","reducing agent":"восстановитель",
@@ -414,7 +418,7 @@ function updateMoleResults(){
       lines.push(tr("limiting reagent")+": "+limSpecies.formula.replace(/\((s|l|g|aq)\)$/,"")+" — ξ = "+E.fmtNum(res.xi)+".");
       Object.keys(res.excess).forEach(function(i){
         var sp=(current.lhs[i]).formula.replace(/\((s|l|g|aq)\)$/,"");
-        lines.push(sp+": "+tr("excess")+" = "+E.fmtNum(res.inputs?0:0)+" "+E.fmtNum(res.excess[i])+" "+tr("mol")+".");
+        lines.push(sp+": "+tr("excess")+" = "+E.fmtNum(res.excess[i])+" "+tr("mol")+".");
       });
       current.rhs.forEach(function(s,j){
         var i=current.lhs.length+j;
@@ -528,7 +532,7 @@ function buildPeriodic(){
   var grid=document.getElementById("ptGrid"); grid.innerHTML="";
   var legend=document.getElementById("ptLegend");
   var cats=[["metal","Metals"],["nonmetal","Non-metals"],["metalloid","Metalloids"],["noble","Noble gases"],["fblock","f-block"]];
-  legend.innerHTML=cats.map(function(c){ return '<span><i class="'+("pt-cell--"+c[0])+'"></i>'+esc(tr(c[1]==="Metals"?"metal":(c[1])))+"</span>"; }).join("");
+  legend.innerHTML=cats.map(function(c){ return '<span><i class="'+("pt-cell--"+c[0])+'"></i>'+esc(tr(c[1]))+"</span>"; }).join("");
   // cells by position
   var maxRow=10, maxCol=18;
   for(var row=1;row<=maxRow;row++){

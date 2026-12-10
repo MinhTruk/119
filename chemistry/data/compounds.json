@@ -1394,5 +1394,19 @@
   "solubility": "không tan",
   "color": "vàng đồng",
   "phase": "s"
+ },
+ {
+  "formula": "CaCl2",
+  "name_vi": "canxi clorua",
+  "name_en": "calcium chloride",
+  "type": "salt",
+  "molar": 110.98,
+  "comp": {
+   "Ca": 1,
+   "Cl": 2
+  },
+  "solubility": "tan tốt",
+  "color": "trắng",
+  "phase": "s"
  }
 ]
