@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page 9 — SEA/ATLAS</title>
+<meta name="description" content="Page 9 of SEA/ATLAS. Coming soon.">
+<link rel="icon" href="data:,">
+<link rel="preload" href="assets/fonts/atlas/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atlas/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+
+@font-face{font-family:Fraunces;src:url("assets/fonts/atlas/fraunces.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:Archivo;src:url("assets/fonts/atlas/archivo.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+/* Cyrillic and Vietnamese fallbacks, fetched only when the text needs them */
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-ext-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-vietnamese-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-ext-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-vietnamese-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-ext-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-vietnamese-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"PT Sans";src:url("assets/fonts/atlas/ptsans-cyrillic-ext-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:"PT Sans";src:url("assets/fonts/atlas/ptsans-cyrillic-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:"PT Sans";src:url("assets/fonts/atlas/ptsans-cyrillic-ext-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:"PT Sans";src:url("assets/fonts/atlas/ptsans-cyrillic-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-vietnamese-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-vietnamese-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-vietnamese-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-vietnamese-700-full.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-latin-ext-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-latin-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+:root{
+  --display:Fraunces,Lora,"Iowan Old Style",Georgia,"PT Serif",serif;
+  --sans:Archivo,"Be Vietnam Pro","PT Sans","Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --pad-x:clamp(18px,4.4vw,64px);
+  --rail:268px;
+  --paper:#f4ede2;--paper-2:#ece3d4;--tint:#ece2d2;
+  --ink:#191714;--muted:#6b6358;--line:rgba(25,23,20,.15);
+  --accent:#9e2a2b;--accent-2:#2f6b4f;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+body.drawer-open{overflow:hidden}
+a{color:inherit}
+.micro{font-family:var(--mono);font-size:.6rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- top bar (same as 1.html) ---------- */
+.topbar{position:sticky;top:0;z-index:25;display:flex;align-items:center;gap:12px;padding:11px var(--pad-x);background:var(--tint);border-bottom:1px solid var(--line);transition:background-color .3s var(--ease-out)}
+.burger{position:relative;flex:none;width:38px;height:38px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:none;color:var(--ink);cursor:pointer;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out)}
+.burger span{display:block;grid-area:1/1;width:16px;height:1.5px;background:currentColor;border-radius:2px;transition:transform .3s var(--ease-out),opacity .2s var(--ease-out)}
+.burger span:nth-child(1){transform:translateY(-5px)}
+.burger span:nth-child(3){transform:translateY(5px)}
+.burger[aria-expanded="true"] span:nth-child(1){transform:rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:rotate(-45deg)}
+.burger:active{transform:scale(.96)}
+.rail__brand{margin-left:2px}
+.rail__logo{font-family:var(--display);font-size:1.34rem;font-weight:600;letter-spacing:-.02em;display:block;line-height:1}
+.rail__logo em{color:var(--accent);font-style:normal;padding:0 1px}
+.rail__brand p{margin:6px 0 0;line-height:1.4}
+@media (hover:hover) and (pointer:fine){
+  .burger:hover{background:rgba(0,0,0,.05);border-color:var(--ink)}
+}
+
+/* ---------- rail (same drawer as 1.html) ---------- */
+.rail{position:fixed;inset:0 auto 0 0;z-index:40;width:var(--rail);max-width:84vw;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:clamp(14px,2.2vh,26px);padding:22px 20px 20px;background:var(--tint);border-right:1px solid var(--line);box-shadow:18px 0 48px rgba(20,18,16,.16);transform:translateX(-100%);visibility:hidden;transition:transform .34s var(--ease-out),visibility 0s linear .34s,background-color .3s var(--ease-out)}
+.rail.is-open{transform:none;visibility:visible;transition:transform .34s var(--ease-out),visibility 0s,background-color .3s var(--ease-out)}
+.rail__scrim{position:fixed;inset:0;z-index:23;background:rgba(18,16,14,.34);opacity:0;pointer-events:none;transition:opacity .34s var(--ease-out)}
+.rail__scrim.is-open{opacity:1;pointer-events:auto}
+.rail__nav{display:flex;flex-direction:column;margin-top:4px}
+.rail__item{position:relative;display:grid;grid-template-columns:24px 26px minmax(0,1fr) auto;align-items:center;gap:10px;padding:12px 10px;border:0;border-top:1px solid var(--line);background:none;text-align:left;color:var(--muted);font-size:.9rem;letter-spacing:-.005em;text-decoration:none;transition:color .18s var(--ease-out),background-color .18s var(--ease-out),transform .18s var(--ease-out)}
+.rail__item:last-child{border-bottom:1px solid var(--line)}
+.rail__item:active{transform:scale(.985)}
+.rail__item.is-active{color:var(--accent);background:var(--paper);transform:translateX(3px)}
+.rail__item.is-active .rail__name{font-weight:600}
+.rail__item.is-active::before{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:3px;background:var(--accent)}
+@media (hover:hover) and (pointer:fine){
+  a.rail__item:hover{color:var(--ink);background:rgba(0,0,0,.035)}
+  a.rail__item.is-active:hover{color:var(--accent);background:var(--paper)}
+}
+.rail__idx{font-family:var(--mono);font-size:.56rem;letter-spacing:.12em}
+.rail__flag svg{width:26px;height:auto;display:block;border:1px solid rgba(0,0,0,.14);border-radius:2px;padding:2px;color:var(--muted)}
+.rail__flag--lib{font-family:var(--mono);font-size:.5rem;letter-spacing:.08em;color:var(--accent);display:flex;align-items:center;justify-content:center;height:18px;border:1px solid var(--line);border-radius:2px;background:var(--paper)}
+.rail__flag--lock{display:flex;align-items:center;justify-content:center;height:20px}
+.rail__flag--lock svg{width:15px;height:15px;border:0;padding:0;color:var(--accent);opacity:.75}
+.rail__name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rail__code{font-family:var(--mono);font-size:.54rem;letter-spacing:.12em;opacity:.65}
+.rail__code--lock{opacity:.85;color:var(--accent);letter-spacing:.04em}
+.rail__code--go{display:flex;align-items:center}
+.rail__code--go svg{width:13px;height:13px;color:var(--accent)}
+.rail__item--locked{cursor:not-allowed}
+@media (max-width:860px){.rail__name{overflow:visible;text-overflow:clip}}
+.rail__divider{display:flex;align-items:center;gap:8px;margin:14px 0 6px;padding:0 10px}
+.rail__divider span{font-family:var(--mono);font-size:.52rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.rail__divider::after{content:"";flex:1;height:1px;background:var(--line)}
+.rail__foot{margin-top:auto;display:flex;flex-direction:column;gap:7px;padding-top:14px;border-top:1px solid var(--line)}
+.rail__count{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;color:var(--accent)}
+.rail__foot p{margin:0;line-height:1.45}
+.rail__langlabel{margin:8px 0 0}
+.rail__lang{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
+.rail__lang button{font-family:var(--mono);font-size:.52rem;letter-spacing:.07em;text-transform:uppercase;border:1px solid var(--line);background:none;border-radius:999px;padding:5px 9px;cursor:pointer;color:var(--muted);transition:color .18s var(--ease-out),border-color .18s var(--ease-out),background-color .18s var(--ease-out)}
+.rail__lang button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+@media (hover:hover) and (pointer:fine){
+  .rail__lang button:hover{color:var(--ink);border-color:var(--ink)}
+  .rail__lang button[aria-pressed="true"]:hover{color:var(--paper)}
+}
+
+/* ---------- coming soon ---------- */
+.coming{padding:clamp(28px,6vw,72px) var(--pad-x)}
+.coming__lock{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border:1px solid var(--line);border-radius:50%;color:var(--accent);margin:0 0 26px;animation:rise .5s var(--ease-out) both}
+.coming__lock svg{width:30px;height:30px}
+.coming__word{font-family:var(--display);font-size:clamp(2.4rem,9vw,6.5rem);font-weight:600;letter-spacing:-.03em;line-height:1;margin:0 0 18px;animation:rise .5s var(--ease-out) both}
+.coming__note{font-size:clamp(1rem,1.6vw,1.2rem);line-height:1.65;max-width:58ch;margin:0 0 30px;color:var(--ink)}
+.coming__back{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);text-decoration:none}
+.coming__back:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.coming__back:hover{text-decoration:underline}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+:lang(ru) .coming__word{letter-spacing:-.02em;hyphens:auto}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){
+  .rail{transition:visibility 0s}
+  .coming__word,.coming__lock{animation:fade .2s ease both}
+  .rail__item,.rail__lang button,.burger,.burger span,.coming__back{transition:none}
+}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+</style>
+</head>
+<body data-title-key="Page 9 — SEA/ATLAS">
+<header class="topbar">
+  <button class="burger" id="menu-toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Open menu" data-i18n-aria="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="rail__brand">
+    <span class="rail__logo">SEA<em>/</em>ATLAS</span>
+    <p class="micro" data-i18n="A field guide to fourteen countries">A field guide to fourteen countries</p>
+  </div>
+</header>
+<div class="rail__scrim" id="rail-scrim" aria-hidden="true"></div>
+
+<aside class="rail" id="rail" aria-label="Site menu" data-i18n-aria="Site menu">
+  <div class="rail__divider"><span data-i18n="Pages">Pages</span></div>
+  <nav class="rail__nav" aria-label="Site menu" data-i18n-aria="Site menu">
+      <a class="rail__item" href="index.html">
+        <span class="rail__idx">00</span>
+        <span class="rail__flag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 9.5V20h11V9.5"/><path d="M10 20v-5h4v5"/></svg></span>
+        <span class="rail__name" data-i18n="Home">Home</span>
+        <span class="rail__code"></span>
+      </a>
+      <a class="rail__item" href="1.html">
+        <span class="rail__idx">01</span>
+        <span class="rail__flag rail__flag--lib" aria-hidden="true">SEA</span>
+        <span class="rail__name">SEA/Atlas</span>
+        <span class="rail__code rail__code--go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+      </a>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">02</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 2">Page 2</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">03</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 3">Page 3</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">04</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 4">Page 4</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">05</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 5">Page 5</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">06</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 6">Page 6</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">07</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 7">Page 7</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">08</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 8">Page 8</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked is-active" aria-disabled="true" aria-current="page">
+        <span class="rail__idx">09</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 9">Page 9</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">10</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 10">Page 10</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">11</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 11">Page 11</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">12</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 12">Page 12</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">13</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 13">Page 13</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">14</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 14">Page 14</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">15</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 15">Page 15</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">16</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 16">Page 16</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">17</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 17">Page 17</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">18</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 18">Page 18</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">19</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 19">Page 19</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">20</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 20">Page 20</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+  </nav>
+  <div class="rail__foot">
+    <span class="rail__count" data-i18n="20 pages">20 pages</span>
+    <p class="micro rail__langlabel" data-i18n="Supported languages">Supported languages</p>
+    <div class="rail__lang" role="group" aria-label="Language" data-i18n-aria="Language">
+      <button type="button" data-lang="vi" aria-pressed="false" lang="vi">Tiếng Việt</button>
+      <button type="button" data-lang="en" aria-pressed="true" lang="en">English</button>
+      <button type="button" data-lang="fr" aria-pressed="false" lang="fr">Français</button>
+      <button type="button" data-lang="ru" aria-pressed="false" lang="ru">Русский</button>
+    </div>
+  </div>
+</aside>
+
+<main class="coming">
+  <div class="coming__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></div>
+  <h1 class="coming__word"><span data-i18n="Page 9">Page 9</span></h1>
+  <p class="coming__note" data-i18n="This page is not ready yet. Please come back later.">This page is not ready yet. Please come back later.</p>
+  <a class="coming__back" href="index.html" data-i18n="Back to home">Back to home</a>
+</main>
+
+<script>
+window.I18N = {"vi":{"Home":"Trang chủ","Pages":"Các trang","Coming soon":"Sắp ra mắt","This page is not ready yet. Please come back later.":"Trang này chưa sẵn sàng. Vui lòng quay lại sau.","Supported languages":"Ngôn ngữ được hỗ trợ","Open menu":"Mở menu","Site menu":"Menu trang","Language":"Ngôn ngữ","20 pages":"20 trang","A field guide to fourteen countries":"Cẩm nang mười bốn quốc gia","Home — SEA/ATLAS":"Trang chủ — SEA/ATLAS","Back to home":"Về trang chủ","Terms and legal policy":"Điều khoản và chính sách pháp lý","Founder: Minh Trúc":"Người sáng lập: Minh Trúc","Facebook":"Facebook","Tik Tok":"TikTok","This site is a personal project. Pages 2 to 20 are locked and will open later.":"Trang này là dự án cá nhân. Các trang 2 đến 20 đang bị khóa và sẽ mở sau.","Using this site means you accept these terms. Content is for information and learning.":"Khi dùng trang này, bạn đồng ý với các điều khoản sau. Nội dung chỉ dùng để tham khảo và học tập.","Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.":"Lựa chọn ngôn ngữ của bạn được lưu trong trình duyệt (sea-atlas-lang) để các trang đồng bộ. Chúng tôi không thu thập dữ liệu cá nhân và không dùng cookie để theo dõi.","Page 2":"Trang 2","Page 2 — SEA/ATLAS":"Trang 2 — SEA/ATLAS","Page 3":"Trang 3","Page 3 — SEA/ATLAS":"Trang 3 — SEA/ATLAS","Page 4":"Trang 4","Page 4 — SEA/ATLAS":"Trang 4 — SEA/ATLAS","Page 5":"Trang 5","Page 5 — SEA/ATLAS":"Trang 5 — SEA/ATLAS","Page 6":"Trang 6","Page 6 — SEA/ATLAS":"Trang 6 — SEA/ATLAS","Page 7":"Trang 7","Page 7 — SEA/ATLAS":"Trang 7 — SEA/ATLAS","Page 8":"Trang 8","Page 8 — SEA/ATLAS":"Trang 8 — SEA/ATLAS","Page 9":"Trang 9","Page 9 — SEA/ATLAS":"Trang 9 — SEA/ATLAS","Page 10":"Trang 10","Page 10 — SEA/ATLAS":"Trang 10 — SEA/ATLAS","Page 11":"Trang 11","Page 11 — SEA/ATLAS":"Trang 11 — SEA/ATLAS","Page 12":"Trang 12","Page 12 — SEA/ATLAS":"Trang 12 — SEA/ATLAS","Page 13":"Trang 13","Page 13 — SEA/ATLAS":"Trang 13 — SEA/ATLAS","Page 14":"Trang 14","Page 14 — SEA/ATLAS":"Trang 14 — SEA/ATLAS","Page 15":"Trang 15","Page 15 — SEA/ATLAS":"Trang 15 — SEA/ATLAS","Page 16":"Trang 16","Page 16 — SEA/ATLAS":"Trang 16 — SEA/ATLAS","Page 17":"Trang 17","Page 17 — SEA/ATLAS":"Trang 17 — SEA/ATLAS","Page 18":"Trang 18","Page 18 — SEA/ATLAS":"Trang 18 — SEA/ATLAS","Page 19":"Trang 19","Page 19 — SEA/ATLAS":"Trang 19 — SEA/ATLAS","Page 20":"Trang 20","Page 20 — SEA/ATLAS":"Trang 20 — SEA/ATLAS"},"en":{"Home":"Home","Pages":"Pages","Coming soon":"Coming soon","This page is not ready yet. Please come back later.":"This page is not ready yet. Please come back later.","Supported languages":"Supported languages","Open menu":"Open menu","Site menu":"Site menu","Language":"Language","20 pages":"20 pages","A field guide to fourteen countries":"A field guide to fourteen countries","Home — SEA/ATLAS":"Home — SEA/ATLAS","Back to home":"Back to home","Terms and legal policy":"Terms and legal policy","Founder: Minh Trúc":"Founder: Minh Trúc","Facebook":"Facebook","Tik Tok":"TikTok","This site is a personal project. Pages 2 to 20 are locked and will open later.":"This site is a personal project. Pages 2 to 20 are locked and will open later.","Using this site means you accept these terms. Content is for information and learning.":"Using this site means you accept these terms. Content is for information and learning.","Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.":"Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.","Page 2":"Page 2","Page 2 — SEA/ATLAS":"Page 2 — SEA/ATLAS","Page 3":"Page 3","Page 3 — SEA/ATLAS":"Page 3 — SEA/ATLAS","Page 4":"Page 4","Page 4 — SEA/ATLAS":"Page 4 — SEA/ATLAS","Page 5":"Page 5","Page 5 — SEA/ATLAS":"Page 5 — SEA/ATLAS","Page 6":"Page 6","Page 6 — SEA/ATLAS":"Page 6 — SEA/ATLAS","Page 7":"Page 7","Page 7 — SEA/ATLAS":"Page 7 — SEA/ATLAS","Page 8":"Page 8","Page 8 — SEA/ATLAS":"Page 8 — SEA/ATLAS","Page 9":"Page 9","Page 9 — SEA/ATLAS":"Page 9 — SEA/ATLAS","Page 10":"Page 10","Page 10 — SEA/ATLAS":"Page 10 — SEA/ATLAS","Page 11":"Page 11","Page 11 — SEA/ATLAS":"Page 11 — SEA/ATLAS","Page 12":"Page 12","Page 12 — SEA/ATLAS":"Page 12 — SEA/ATLAS","Page 13":"Page 13","Page 13 — SEA/ATLAS":"Page 13 — SEA/ATLAS","Page 14":"Page 14","Page 14 — SEA/ATLAS":"Page 14 — SEA/ATLAS","Page 15":"Page 15","Page 15 — SEA/ATLAS":"Page 15 — SEA/ATLAS","Page 16":"Page 16","Page 16 — SEA/ATLAS":"Page 16 — SEA/ATLAS","Page 17":"Page 17","Page 17 — SEA/ATLAS":"Page 17 — SEA/ATLAS","Page 18":"Page 18","Page 18 — SEA/ATLAS":"Page 18 — SEA/ATLAS","Page 19":"Page 19","Page 19 — SEA/ATLAS":"Page 19 — SEA/ATLAS","Page 20":"Page 20","Page 20 — SEA/ATLAS":"Page 20 — SEA/ATLAS"},"fr":{"Home":"Accueil","Pages":"Pages","Coming soon":"Bientôt","This page is not ready yet. Please come back later.":"Cette page n'est pas encore prête. Revenez plus tard.","Supported languages":"Langues prises en charge","Open menu":"Ouvrir le menu","Site menu":"Menu du site","Language":"Langue","20 pages":"20 pages","A field guide to fourteen countries":"Guide de quatorze pays","Home — SEA/ATLAS":"Accueil — SEA/ATLAS","Back to home":"Retour à l'accueil","Terms and legal policy":"Conditions et mentions légales","Founder: Minh Trúc":"Fondateur : Minh Trúc","Facebook":"Facebook","Tik Tok":"TikTok","This site is a personal project. Pages 2 to 20 are locked and will open later.":"Ce site est un projet personnel. Les pages 2 à 20 sont verrouillées et ouvriront plus tard.","Using this site means you accept these terms. Content is for information and learning.":"En utilisant ce site, vous acceptez ces conditions. Le contenu est fourni à titre informatif et éducatif.","Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.":"Votre choix de langue est enregistré dans votre navigateur (sea-atlas-lang) pour garder les pages synchronisées. Nous ne collectons pas de données personnelles et n'utilisons pas de cookies de suivi.","Page 2":"Page 2","Page 2 — SEA/ATLAS":"Page 2 — SEA/ATLAS","Page 3":"Page 3","Page 3 — SEA/ATLAS":"Page 3 — SEA/ATLAS","Page 4":"Page 4","Page 4 — SEA/ATLAS":"Page 4 — SEA/ATLAS","Page 5":"Page 5","Page 5 — SEA/ATLAS":"Page 5 — SEA/ATLAS","Page 6":"Page 6","Page 6 — SEA/ATLAS":"Page 6 — SEA/ATLAS","Page 7":"Page 7","Page 7 — SEA/ATLAS":"Page 7 — SEA/ATLAS","Page 8":"Page 8","Page 8 — SEA/ATLAS":"Page 8 — SEA/ATLAS","Page 9":"Page 9","Page 9 — SEA/ATLAS":"Page 9 — SEA/ATLAS","Page 10":"Page 10","Page 10 — SEA/ATLAS":"Page 10 — SEA/ATLAS","Page 11":"Page 11","Page 11 — SEA/ATLAS":"Page 11 — SEA/ATLAS","Page 12":"Page 12","Page 12 — SEA/ATLAS":"Page 12 — SEA/ATLAS","Page 13":"Page 13","Page 13 — SEA/ATLAS":"Page 13 — SEA/ATLAS","Page 14":"Page 14","Page 14 — SEA/ATLAS":"Page 14 — SEA/ATLAS","Page 15":"Page 15","Page 15 — SEA/ATLAS":"Page 15 — SEA/ATLAS","Page 16":"Page 16","Page 16 — SEA/ATLAS":"Page 16 — SEA/ATLAS","Page 17":"Page 17","Page 17 — SEA/ATLAS":"Page 17 — SEA/ATLAS","Page 18":"Page 18","Page 18 — SEA/ATLAS":"Page 18 — SEA/ATLAS","Page 19":"Page 19","Page 19 — SEA/ATLAS":"Page 19 — SEA/ATLAS","Page 20":"Page 20","Page 20 — SEA/ATLAS":"Page 20 — SEA/ATLAS"},"ru":{"Home":"Главная","Pages":"Страницы","Coming soon":"Скоро","This page is not ready yet. Please come back later.":"Эта страница ещё не готова. Возвращайтесь позже.","Supported languages":"Поддерживаемые языки","Open menu":"Открыть меню","Site menu":"Меню сайта","Language":"Язык","20 pages":"20 страниц","A field guide to fourteen countries":"Справочник по четырнадцати странам","Home — SEA/ATLAS":"Главная — SEA/ATLAS","Back to home":"На главную","Terms and legal policy":"Условия и правовая политика","Founder: Minh Trúc":"Основатель: Minh Trúc","Facebook":"Facebook","Tik Tok":"TikTok","This site is a personal project. Pages 2 to 20 are locked and will open later.":"Этот сайт — личный проект. Страницы 2–20 заблокированы и откроются позже.","Using this site means you accept these terms. Content is for information and learning.":"Используя этот сайт, вы принимаете эти условия. Материалы предназначены для информации и учёбы.","Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.":"Ваш выбор языка сохраняется в браузере (sea-atlas-lang), чтобы страницы оставались синхронизированными. Мы не собираем персональные данные и не используем файлы cookie для отслеживания.","Page 2":"Страница 2","Page 2 — SEA/ATLAS":"Страница 2 — SEA/ATLAS","Page 3":"Страница 3","Page 3 — SEA/ATLAS":"Страница 3 — SEA/ATLAS","Page 4":"Страница 4","Page 4 — SEA/ATLAS":"Страница 4 — SEA/ATLAS","Page 5":"Страница 5","Page 5 — SEA/ATLAS":"Страница 5 — SEA/ATLAS","Page 6":"Страница 6","Page 6 — SEA/ATLAS":"Страница 6 — SEA/ATLAS","Page 7":"Страница 7","Page 7 — SEA/ATLAS":"Страница 7 — SEA/ATLAS","Page 8":"Страница 8","Page 8 — SEA/ATLAS":"Страница 8 — SEA/ATLAS","Page 9":"Страница 9","Page 9 — SEA/ATLAS":"Страница 9 — SEA/ATLAS","Page 10":"Страница 10","Page 10 — SEA/ATLAS":"Страница 10 — SEA/ATLAS","Page 11":"Страница 11","Page 11 — SEA/ATLAS":"Страница 11 — SEA/ATLAS","Page 12":"Страница 12","Page 12 — SEA/ATLAS":"Страница 12 — SEA/ATLAS","Page 13":"Страница 13","Page 13 — SEA/ATLAS":"Страница 13 — SEA/ATLAS","Page 14":"Страница 14","Page 14 — SEA/ATLAS":"Страница 14 — SEA/ATLAS","Page 15":"Страница 15","Page 15 — SEA/ATLAS":"Страница 15 — SEA/ATLAS","Page 16":"Страница 16","Page 16 — SEA/ATLAS":"Страница 16 — SEA/ATLAS","Page 17":"Страница 17","Page 17 — SEA/ATLAS":"Страница 17 — SEA/ATLAS","Page 18":"Страница 18","Page 18 — SEA/ATLAS":"Страница 18 — SEA/ATLAS","Page 19":"Страница 19","Page 19 — SEA/ATLAS":"Страница 19 — SEA/ATLAS","Page 20":"Страница 20","Page 20 — SEA/ATLAS":"Страница 20 — SEA/ATLAS"}};
+;(function () {
+  var LANGS = ["vi", "en", "fr", "ru"];
+  var lang = "en";
+  try { lang = window.localStorage.getItem("sea-atlas-lang") || "en"; } catch (e) {}
+  if (LANGS.indexOf(lang) < 0) { lang = "en"; }
+  var dict = window.I18N;
+  var TITLE_KEY = document.body.getAttribute("data-title-key") || "Home \u2014 SEA/ATLAS";
+  function setLang(code) {
+    lang = LANGS.indexOf(code) >= 0 ? code : "en";
+    try { window.localStorage.setItem("sea-atlas-lang", lang); } catch (e) {}
+    document.documentElement.lang = lang;
+    var d = dict[lang] || {};
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
+      var k = el.getAttribute("data-i18n");
+      if (d[k]) { el.textContent = d[k]; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-aria]"), function (el) {
+      var k = el.getAttribute("data-i18n-aria");
+      if (d[k]) { el.setAttribute("aria-label", d[k]); }
+    });
+    if (d[TITLE_KEY]) { document.title = d[TITLE_KEY]; }
+    Array.prototype.forEach.call(document.querySelectorAll(".rail__lang button"), function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
+    });
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".rail__lang button"), function (b) {
+    b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+  });
+  var rail = document.getElementById("rail");
+  var scrim = document.getElementById("rail-scrim");
+  var toggle = document.getElementById("menu-toggle");
+  function setOpen(open) {
+    rail.classList.toggle("is-open", open);
+    scrim.classList.toggle("is-open", open);
+    document.body.classList.toggle("drawer-open", open);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  toggle.addEventListener("click", function () { setOpen(!rail.classList.contains("is-open")); });
+  scrim.addEventListener("click", function () { setOpen(false); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && rail.classList.contains("is-open")) { setOpen(false); toggle.focus(); }
+  });
+  setLang(lang);
+})();
+</script>
+</body>
+</html>
