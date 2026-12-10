@@ -11,7 +11,8 @@
   },
   "solubility": "dung môi; chất lỏng",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": "Chất lỏng không màu, sôi ở 100 °C và hoá rắn ở 0 °C ở áp suất thường."
  },
  {
   "formula": "H2",
@@ -24,7 +25,8 @@
   },
   "solubility": "khí, không tan trong nước",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": "Khí rất nhẹ, gần như không màu không mùi; cháy trong oxi cho ngọn lửa xanh nhạt."
  },
  {
   "formula": "O2",
@@ -37,7 +39,8 @@
   },
   "solubility": "khí, tan ít trong nước",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": "Khí không màu, không mùi; hơi nặng hơn không khí một chút, duy trì sự cháy."
  },
  {
   "formula": "Fe",
@@ -50,7 +53,8 @@
   },
   "solubility": "không tan",
   "color": "xám ánh kim",
-  "phase": "s"
+  "phase": "s",
+  "physical": "Kim loại màu xám trắng, có từ tính; nóng chảy ở 1538 °C."
  },
  {
   "formula": "Cu",
@@ -63,7 +67,8 @@
   },
   "solubility": "không tan",
   "color": "đỏ nâu",
-  "phase": "s"
+  "phase": "s",
+  "physical": "Kim loại màu đỏ nâu, dẫn điện và dẫn nhiệt rất tốt."
  },
  {
   "formula": "Zn",
@@ -76,7 +81,8 @@
   },
   "solubility": "không tan",
   "color": "xám xanh",
-  "phase": "s"
+  "phase": "s",
+  "physical": "Kim loại màu xanh xám, nóng chảy ở 420 °C."
  },
  {
   "formula": "Al",
@@ -89,7 +95,8 @@
   },
   "solubility": "không tan",
   "color": "bạc ánh kim",
-  "phase": "s"
+  "phase": "s",
+  "physical": "Kim loại màu trắng bạc, nhẹ, dẫn điện tốt; bề mặt có lớp Al2O3 mỏng bảo vệ."
  },
  {
   "formula": "Ag",
@@ -102,7 +109,8 @@
   },
   "solubility": "không tan",
   "color": "bạc ánh kim",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Au",
@@ -115,7 +123,8 @@
   },
   "solubility": "không tan",
   "color": "vàng ánh kim",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Na",
@@ -128,7 +137,8 @@
   },
   "solubility": "phản ứng mạnh với nước",
   "color": "bạc mềm",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Ca",
@@ -141,7 +151,8 @@
   },
   "solubility": "phản ứng với nước",
   "color": "bạc ánh kim",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CO2",
@@ -155,7 +166,8 @@
   },
   "solubility": "khí, tan ít trong nước",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": "Khí không màu, nặng hơn không khí; tan ít trong nước tạo axit cacbonic yếu."
  },
  {
   "formula": "SO2",
@@ -169,7 +181,8 @@
   },
   "solubility": "khí, tan trong nước",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "HCl",
@@ -183,7 +196,8 @@
   },
   "solubility": "khí, tan tốt tạo axit",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": "Khí không màu, tan rất tốt trong nước tạo axit clohiđric; nóc đặc bốc khói trong không khí ẩm."
  },
  {
   "formula": "H2SO4",
@@ -198,7 +212,8 @@
   },
   "solubility": "tan tốt trong nước, toả nhiệt khi pha loãng",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": "Chất lỏng sánh, không màu, sôi ở khoảng 337 °C; đặc và hút ẩm mạnh, toả nhiệt lớn khi pha loãng. Cần cho axit vào nước, cấm cho nước vào axit."
  },
  {
   "formula": "HNO3",
@@ -213,7 +228,8 @@
   },
   "solubility": "tan tốt trong nước",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": "Chất lỏng không màu, bốc khói trong không khí; axit đặc có tính oxi hoá rất mạnh."
  },
  {
   "formula": "CH3COOH",
@@ -228,7 +244,8 @@
   },
   "solubility": "tan vô hạn trong nước",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": ""
  },
  {
   "formula": "H2CO3",
@@ -243,7 +260,8 @@
   },
   "solubility": "yếu, phân huỷ thành CO2 + H2O",
   "color": "không màu",
-  "phase": "aq"
+  "phase": "aq",
+  "physical": ""
  },
  {
   "formula": "NaOH",
@@ -258,7 +276,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": "Chất rắn trắng, hút ẩm và cũng hấp thụ CO2 trong không khí; tan trong nước toả nhiệt mạnh."
  },
  {
   "formula": "Ca(OH)2",
@@ -273,7 +292,8 @@
   },
   "solubility": "ít tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": "Chất rắn dạng bột trắng; ít tan trong nước lạnh, độ tan giảm khi nóng."
  },
  {
   "formula": "KOH",
@@ -288,7 +308,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": "Chất rắn trắng, hút ẩm mạnh; tan trong nước toả nhiệt."
  },
  {
   "formula": "NH3",
@@ -302,7 +323,8 @@
   },
   "solubility": "khí, tan tốt trong nước",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": "Khí không màu, mùi khai đặc trưng, nhẹ hơn không khí; tan rất tốt trong nước."
  },
  {
   "formula": "NaCl",
@@ -316,7 +338,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": "Chất rắn kết tinh trắng, nóng chảy ở 801 °C; tan tốt trong nước."
  },
  {
   "formula": "AgNO3",
@@ -331,7 +354,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "BaCl2",
@@ -345,7 +369,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Na2CO3",
@@ -360,7 +385,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CaCO3",
@@ -375,7 +401,8 @@
   },
   "solubility": "không tan trong nước",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "NaHCO3",
@@ -391,7 +418,8 @@
   },
   "solubility": "tan vừa",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CuSO4",
@@ -406,7 +434,8 @@
   },
   "solubility": "tan tốt",
   "color": "xanh lam (tinh thể ngậm nước)",
-  "phase": "s"
+  "phase": "s",
+  "physical": "Chất rắn màu trắng xanh; dạng ngậm nước CuSO4.5H2O có màu xanh lam đẹp."
  },
  {
   "formula": "FeSO4",
@@ -421,7 +450,8 @@
   },
   "solubility": "tan tốt",
   "color": "xanh lục nhạt",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Fe2(SO4)3",
@@ -436,7 +466,8 @@
   },
   "solubility": "tan tốt",
   "color": "vàng nâu",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "ZnSO4",
@@ -451,7 +482,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "MgSO4",
@@ -466,7 +498,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Na2SO4",
@@ -481,7 +514,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "K2SO4",
@@ -496,7 +530,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "BaSO4",
@@ -511,7 +546,8 @@
   },
   "solubility": "không tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "AgCl",
@@ -525,7 +561,8 @@
   },
   "solubility": "không tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "PbCl2",
@@ -539,7 +576,8 @@
   },
   "solubility": "ít tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CuCl2",
@@ -553,7 +591,8 @@
   },
   "solubility": "tan tốt",
   "color": "xanh lục",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "FeCl2",
@@ -567,7 +606,8 @@
   },
   "solubility": "tan tốt",
   "color": "xanh lục nhạt",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "FeCl3",
@@ -581,7 +621,8 @@
   },
   "solubility": "tan tốt",
   "color": "nâu vàng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "NaNO3",
@@ -596,7 +637,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "KNO3",
@@ -611,7 +653,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Ca(NO3)2",
@@ -626,7 +669,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "NH4Cl",
@@ -641,7 +685,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "MgCl2",
@@ -655,7 +700,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "AlCl3",
@@ -669,7 +715,8 @@
   },
   "solubility": "tan tốt, thuỷ phân mạnh",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Na2S",
@@ -683,7 +730,8 @@
   },
   "solubility": "tan tốt",
   "color": "vàng nhạt",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "FeS",
@@ -697,7 +745,8 @@
   },
   "solubility": "không tan",
   "color": "đen",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CuS",
@@ -711,7 +760,8 @@
   },
   "solubility": "không tan",
   "color": "đen",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "ZnS",
@@ -725,7 +775,8 @@
   },
   "solubility": "không tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "PbS",
@@ -739,7 +790,8 @@
   },
   "solubility": "không tan",
   "color": "đen xám",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Ag2S",
@@ -753,7 +805,8 @@
   },
   "solubility": "không tan",
   "color": "đen",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Cu(OH)2",
@@ -768,7 +821,8 @@
   },
   "solubility": "không tan",
   "color": "xanh lam",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Fe(OH)2",
@@ -783,7 +837,8 @@
   },
   "solubility": "không tan",
   "color": "trắng lục",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Fe(OH)3",
@@ -798,7 +853,8 @@
   },
   "solubility": "không tan",
   "color": "nâu đỏ",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Al(OH)3",
@@ -813,7 +869,8 @@
   },
   "solubility": "không tan, lưỡng tính",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Zn(OH)2",
@@ -828,7 +885,8 @@
   },
   "solubility": "không tan, lưỡng tính",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Mg(OH)2",
@@ -843,7 +901,8 @@
   },
   "solubility": "ít tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CaO",
@@ -857,7 +916,8 @@
   },
   "solubility": "phản ứng với nước",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Fe2O3",
@@ -871,7 +931,8 @@
   },
   "solubility": "không tan",
   "color": "nâu đỏ",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "FeO",
@@ -885,7 +946,8 @@
   },
   "solubility": "không tan",
   "color": "đen",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Fe3O4",
@@ -899,7 +961,8 @@
   },
   "solubility": "không tan",
   "color": "đen",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CuO",
@@ -913,7 +976,8 @@
   },
   "solubility": "không tan",
   "color": "đen",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "ZnO",
@@ -927,7 +991,8 @@
   },
   "solubility": "không tan, lưỡng tính",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Al2O3",
@@ -941,7 +1006,8 @@
   },
   "solubility": "không tan, lưỡng tính",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "SO3",
@@ -955,7 +1021,8 @@
   },
   "solubility": "phản ứng với nước thành H2SO4",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "N2",
@@ -968,7 +1035,8 @@
   },
   "solubility": "khí",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": "Khí không màu, chiếm khoảng 78% thể tích không khí, rất trơ ở nhiệt độ thường."
  },
  {
   "formula": "CO",
@@ -982,7 +1050,8 @@
   },
   "solubility": "khí, rất độc",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "NO2",
@@ -996,7 +1065,8 @@
   },
   "solubility": "khí, tan trong nước",
   "color": "nâu đỏ",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "CH4",
@@ -1010,7 +1080,8 @@
   },
   "solubility": "khí, không tan trong nước",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "C2H5OH",
@@ -1025,7 +1096,8 @@
   },
   "solubility": "tan vô hạn trong nước",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": ""
  },
  {
   "formula": "C6H12O6",
@@ -1040,7 +1112,8 @@
   },
   "solubility": "tan tốt trong nước",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "KMnO4",
@@ -1055,7 +1128,8 @@
   },
   "solubility": "tan tốt",
   "color": "tím đậm",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "K2Cr2O7",
@@ -1070,7 +1144,8 @@
   },
   "solubility": "tan tốt",
   "color": "cam",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "H2O2",
@@ -1084,7 +1159,8 @@
   },
   "solubility": "tan trong nước",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": ""
  },
  {
   "formula": "Na2O",
@@ -1098,7 +1174,8 @@
   },
   "solubility": "phản ứng với nước thành NaOH",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Ba(OH)2",
@@ -1113,7 +1190,8 @@
   },
   "solubility": "tan vừa",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Pb(NO3)2",
@@ -1128,7 +1206,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Na3PO4",
@@ -1143,7 +1222,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Ca3(PO4)2",
@@ -1158,7 +1238,8 @@
   },
   "solubility": "không tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Ag2O",
@@ -1172,7 +1253,8 @@
   },
   "solubility": "ít tan",
   "color": "nâu đen",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "MnO2",
@@ -1186,7 +1268,8 @@
   },
   "solubility": "không tan",
   "color": "đen nâu",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "SiO2",
@@ -1200,7 +1283,8 @@
   },
   "solubility": "không tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Cl2",
@@ -1213,7 +1297,8 @@
   },
   "solubility": "khí độc, tan vừa trong nước",
   "color": "vàng lục",
-  "phase": "g"
+  "phase": "g",
+  "physical": "Khí màu vàng lục, mùi hắc, độc; nặng hơn không khí."
  },
  {
   "formula": "Br2",
@@ -1226,7 +1311,8 @@
   },
   "solubility": "lỏng, tan ít trong nước",
   "color": "nâu đỏ",
-  "phase": "l"
+  "phase": "l",
+  "physical": ""
  },
  {
   "formula": "I2",
@@ -1239,7 +1325,8 @@
   },
   "solubility": "rắn, thăng hoa nhẹ",
   "color": "tím đen",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "S",
@@ -1252,7 +1339,8 @@
   },
   "solubility": "không tan trong nước",
   "color": "vàng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "P",
@@ -1265,7 +1353,8 @@
   },
   "solubility": "không tan trong nước",
   "color": "vàng/trắng tuỳ dạng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "C",
@@ -1278,7 +1367,8 @@
   },
   "solubility": "không tan trong nước",
   "color": "đen",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "ZnCl2",
@@ -1292,7 +1382,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "KCl",
@@ -1306,7 +1397,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "MnCl2",
@@ -1320,7 +1412,8 @@
   },
   "solubility": "tan tốt",
   "color": "hồng nhạt",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CrCl3",
@@ -1334,7 +1427,8 @@
   },
   "solubility": "tan tốt",
   "color": "xanh lục",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Cu(NO3)2",
@@ -1349,7 +1443,8 @@
   },
   "solubility": "tan tốt",
   "color": "xanh lam",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CH3Cl",
@@ -1364,7 +1459,8 @@
   },
   "solubility": "khí, ít tan",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "H2SO3",
@@ -1379,7 +1475,8 @@
   },
   "solubility": "chỉ tồn tại trong dung dịch nước",
   "color": "không màu",
-  "phase": "aq"
+  "phase": "aq",
+  "physical": ""
  },
  {
   "formula": "FeS2",
@@ -1393,7 +1490,8 @@
   },
   "solubility": "không tan",
   "color": "vàng đồng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CaCl2",
@@ -1407,7 +1505,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "KClO3",
@@ -1422,7 +1521,8 @@
   },
   "solubility": "tan ít trong nước lạnh, tan tốt khi nóng",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "K2MnO4",
@@ -1437,7 +1537,8 @@
   },
   "solubility": "tan",
   "color": "lục đậm",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Ba(NO3)2",
@@ -1452,7 +1553,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CaSO4",
@@ -1467,7 +1569,8 @@
   },
   "solubility": "ít tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Fe(NO3)3",
@@ -1482,7 +1585,8 @@
   },
   "solubility": "tan tốt, hút ẩm",
   "color": "vàng nhạt",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Fe(NO3)2",
@@ -1497,7 +1601,8 @@
   },
   "solubility": "tan",
   "color": "lục nhạt",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Na2SO3",
@@ -1512,7 +1617,8 @@
   },
   "solubility": "tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "NaHSO4",
@@ -1528,7 +1634,8 @@
   },
   "solubility": "tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "NaHSO3",
@@ -1544,7 +1651,8 @@
   },
   "solubility": "tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "K2CO3",
@@ -1559,7 +1667,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "KHCO3",
@@ -1575,7 +1684,8 @@
   },
   "solubility": "tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "MgCO3",
@@ -1590,7 +1700,8 @@
   },
   "solubility": "ít tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "BaCO3",
@@ -1605,7 +1716,8 @@
   },
   "solubility": "không tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Na2SiO3",
@@ -1620,7 +1732,8 @@
   },
   "solubility": "tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "NH4NO3",
@@ -1635,7 +1748,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "(NH4)2SO4",
@@ -1651,7 +1765,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "NH4HCO3",
@@ -1667,7 +1782,8 @@
   },
   "solubility": "tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "MgO",
@@ -1681,7 +1797,8 @@
   },
   "solubility": "không tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "K2O",
@@ -1695,7 +1812,8 @@
   },
   "solubility": "phản ứng mạnh với nước",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "P2O5",
@@ -1709,7 +1827,8 @@
   },
   "solubility": "tan, phản ứng với nước",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "NO",
@@ -1723,7 +1842,8 @@
   },
   "solubility": "ít tan",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "N2O",
@@ -1737,7 +1857,8 @@
   },
   "solubility": "ít tan",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "HBr",
@@ -1751,7 +1872,8 @@
   },
   "solubility": "tan tốt",
   "color": "không màu",
-  "phase": "aq"
+  "phase": "aq",
+  "physical": ""
  },
  {
   "formula": "HI",
@@ -1765,7 +1887,8 @@
   },
   "solubility": "tan tốt",
   "color": "không màu",
-  "phase": "aq"
+  "phase": "aq",
+  "physical": ""
  },
  {
   "formula": "H3PO4",
@@ -1780,7 +1903,8 @@
   },
   "solubility": "tan tốt",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": ""
  },
  {
   "formula": "H2S",
@@ -1794,7 +1918,8 @@
   },
   "solubility": "ít tan",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "HF",
@@ -1808,7 +1933,8 @@
   },
   "solubility": "tan tốt",
   "color": "không màu",
-  "phase": "aq"
+  "phase": "aq",
+  "physical": ""
  },
  {
   "formula": "CH3OH",
@@ -1823,7 +1949,8 @@
   },
   "solubility": "tan vô hạn",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": ""
  },
  {
   "formula": "C2H2",
@@ -1837,7 +1964,8 @@
   },
   "solubility": "ít tan",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "C2H4",
@@ -1851,7 +1979,8 @@
   },
   "solubility": "ít tan",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "C2H6",
@@ -1865,7 +1994,8 @@
   },
   "solubility": "ít tan",
   "color": "không màu",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "C6H6",
@@ -1879,7 +2009,8 @@
   },
   "solubility": "không tan",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": ""
  },
  {
   "formula": "CH3CHO",
@@ -1894,7 +2025,8 @@
   },
   "solubility": "tan",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": ""
  },
  {
   "formula": "HCOOH",
@@ -1909,7 +2041,8 @@
   },
   "solubility": "tan",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": ""
  },
  {
   "formula": "C12H22O11",
@@ -1924,7 +2057,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CH3COONa",
@@ -1940,7 +2074,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "CH3COOC2H5",
@@ -1955,7 +2090,8 @@
   },
   "solubility": "ít tan",
   "color": "không màu",
-  "phase": "l"
+  "phase": "l",
+  "physical": ""
  },
  {
   "formula": "CaC2",
@@ -1969,7 +2105,8 @@
   },
   "solubility": "phản ứng với nước",
   "color": "xám",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Na2O2",
@@ -1983,7 +2120,8 @@
   },
   "solubility": "phản ứng với nước",
   "color": "vàng nhạt",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "BaO",
@@ -1997,7 +2135,8 @@
   },
   "solubility": "phản ứng với nước",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Cu2O",
@@ -2011,7 +2150,8 @@
   },
   "solubility": "không tan",
   "color": "đỏ gạch",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "PbO",
@@ -2025,7 +2165,8 @@
   },
   "solubility": "không tan",
   "color": "vàng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "O3",
@@ -2038,7 +2179,8 @@
   },
   "solubility": "ít tan",
   "color": "xanh nhạt",
-  "phase": "g"
+  "phase": "g",
+  "physical": ""
  },
  {
   "formula": "NaAlO2",
@@ -2053,7 +2195,8 @@
   },
   "solubility": "tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "Ag2SO4",
@@ -2068,7 +2211,8 @@
   },
   "solubility": "ít tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "K2S",
@@ -2082,7 +2226,8 @@
   },
   "solubility": "tan",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "NaBr",
@@ -2096,7 +2241,8 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
  },
  {
   "formula": "NaI",
@@ -2110,6 +2256,265 @@
   },
   "solubility": "tan tốt",
   "color": "trắng",
-  "phase": "s"
+  "phase": "s",
+  "physical": ""
+ },
+ {
+  "formula": "Ca(HCO3)2",
+  "name_vi": "canxi hiđrocacbonat",
+  "name_en": "calcium hydrogen carbonate",
+  "type": "salt",
+  "molar": 162.11,
+  "comp": {
+   "Ca": 1,
+   "H": 2,
+   "C": 2,
+   "O": 6
+  },
+  "solubility": "tan trong nước (chỉ tồn tại trong dung dịch)",
+  "color": "không màu, trong dung dịch",
+  "phase": "aq",
+  "physical": "Ca(HCO3)2 chỉ tồn tại trong dung dịch nước; cô cạn hoặc đun nóng sẽ phân huỷ thành CaCO3 rắn, CO2 và H2O.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "Al2(SO4)3",
+  "name_vi": "nhôm sunfat",
+  "name_en": "aluminium sulfate",
+  "type": "salt",
+  "molar": 342.13,
+  "comp": {
+   "Al": 2,
+   "S": 3,
+   "O": 12
+  },
+  "solubility": "tan tốt trong nước",
+  "color": "trắng",
+  "phase": "s",
+  "physical": "Chất rắn kết tinh màu trắng; dung dịch có tính axit yếu do thuỷ phân.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "HNO2",
+  "name_vi": "axit nitrơ",
+  "name_en": "nitrous acid",
+  "type": "acid",
+  "molar": 47.01,
+  "comp": {
+   "H": 1,
+   "N": 1,
+   "O": 2
+  },
+  "solubility": "chỉ tồn tại trong dung dịch nước lạnh",
+  "color": "xanh nhạt",
+  "phase": "aq",
+  "physical": "Axit yếu và kém bền, chỉ tồn tại trong dung dịch lạnh; dễ phân huỷ thành HNO3, NO và H2O.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "N2O5",
+  "name_vi": "đinitơ pentaoxit",
+  "name_en": "dinitrogen pentoxide",
+  "type": "oxide",
+  "molar": 108.01,
+  "comp": {
+   "N": 2,
+   "O": 5
+  },
+  "solubility": "tan trong nước, phản ứng tạo HNO3",
+  "color": "trắng",
+  "phase": "s",
+  "physical": "Anhydrit của axit nitric; chất rắn trắng, rất dễ phân huỷ khi nóng.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "Cr2O3",
+  "name_vi": "crom(III) oxit",
+  "name_en": "chromium(III) oxide",
+  "type": "oxide",
+  "molar": 151.99,
+  "comp": {
+   "Cr": 2,
+   "O": 3
+  },
+  "solubility": "không tan trong nước",
+  "color": "lục",
+  "phase": "s",
+  "physical": "Chất rắn màu lục, rất trơ về mặt hoá học; chỉ tan trong axit đặc nóng.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "V2O5",
+  "name_vi": "vanadi(V) oxit",
+  "name_en": "vanadium(V) oxide",
+  "type": "oxide",
+  "molar": 181.88,
+  "comp": {
+   "V": 2,
+   "O": 5
+  },
+  "solubility": "ít tan trong nước",
+  "color": "vàng cam",
+  "phase": "s",
+  "physical": "Chất rắn màu vàng cam; vừa có tính axit vừa có tính bazơ, là xúc tác cho quá trình SO2 thành SO3.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "Pt",
+  "name_vi": "platin",
+  "name_en": "platinum",
+  "type": "element",
+  "molar": 195.08,
+  "comp": {
+   "Pt": 1
+  },
+  "solubility": "không tan trong nước và hầu hết axit",
+  "color": "trắng xám ánh kim",
+  "phase": "s",
+  "physical": "Kim loại trắng xám, rất trơ; chỉ tan trong nước cường toan.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "Ni",
+  "name_vi": "niken",
+  "name_en": "nickel",
+  "type": "element",
+  "molar": 58.69,
+  "comp": {
+   "Ni": 1
+  },
+  "solubility": "không tan trong nước; tan chậm trong axit loãng",
+  "color": "trắng bạc ánh kim",
+  "phase": "s",
+  "physical": "Kim loại màu trắng bạc, có từ tính; bề mặt nhanh có lớp oxit mỏng bảo vệ.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "Sn",
+  "name_vi": "thiếc",
+  "name_en": "tin",
+  "type": "element",
+  "molar": 118.71,
+  "comp": {
+   "Sn": 1
+  },
+  "solubility": "không tan trong nước; tan chậm trong axit loãng nóng",
+  "color": "trắng bạc",
+  "phase": "s",
+  "physical": "Kim loại mềm màu trắng bạc; ở dưới 13 °C chuyển thành thiếc xám dạng bột.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "Hg",
+  "name_vi": "thuỷ ngân",
+  "name_en": "mercury",
+  "type": "element",
+  "molar": 200.59,
+  "comp": {
+   "Hg": 1
+  },
+  "solubility": "không tan trong nước",
+  "color": "bạc lỏng",
+  "phase": "l",
+  "physical": "Kim loại duy nhất ở thể lỏng ở nhiệt độ thường; hơi thuỷ ngân rất độc.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "Pb",
+  "name_vi": "chì",
+  "name_en": "lead",
+  "type": "element",
+  "molar": 207.2,
+  "comp": {
+   "Pb": 1
+  },
+  "solubility": "không tan trong nước",
+  "color": "xám",
+  "phase": "s",
+  "physical": "Kim loại mềm màu xám, nặng và độc; bề mặt nhanh xỉn màu do lớp oxit.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "KI",
+  "name_vi": "kali iođua",
+  "name_en": "potassium iodide",
+  "type": "salt",
+  "molar": 166.0,
+  "comp": {
+   "K": 1,
+   "I": 1
+  },
+  "solubility": "tan tốt trong nước",
+  "color": "trắng, kết tinh",
+  "phase": "s",
+  "physical": "Chất rắn kết tinh trắng; dung dịch không màu, dễ bị clo oxi hoá thành iot.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "PbI2",
+  "name_vi": "chì(II) iođua",
+  "name_en": "lead(II) iodide",
+  "type": "salt",
+  "molar": 461.01,
+  "comp": {
+   "Pb": 1,
+   "I": 2
+  },
+  "solubility": "ít tan trong nước lạnh, tan khi nóng",
+  "color": "vàng tươi",
+  "phase": "s",
+  "physical": "Kết tủa vàng tươi, tan một ít trong nước nóng và kết tinh lại thành vảy vàng khi nguội.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "MnSO4",
+  "name_vi": "mangan(II) sunfat",
+  "name_en": "manganese(II) sulfate",
+  "type": "salt",
+  "molar": 150.99,
+  "comp": {
+   "Mn": 1,
+   "S": 1,
+   "O": 4
+  },
+  "solubility": "tan tốt trong nước",
+  "color": "hồng nhạt",
+  "phase": "s",
+  "physical": "Muối hồng nhạt; xuất hiện khi KMnO4 bị khử trong môi trường axit.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "C2H4Br2",
+  "name_vi": "1,2-đibrometan",
+  "name_en": "1,2-dibromoethane",
+  "type": "organic",
+  "molar": 187.86,
+  "comp": {
+   "C": 2,
+   "H": 4,
+   "Br": 2
+  },
+  "solubility": "không tan trong nước",
+  "color": "lỏng không màu",
+  "phase": "l",
+  "physical": "Chất lỏng nặng không màu, là sản phẩm cộng của etilen với brom.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
+ },
+ {
+  "formula": "C2H2Br4",
+  "name_vi": "tetrabrometan",
+  "name_en": "tetrabromoethane",
+  "type": "organic",
+  "molar": 345.65,
+  "comp": {
+   "C": 2,
+   "H": 2,
+   "Br": 4
+  },
+  "solubility": "không tan trong nước",
+  "color": "lỏng không màu",
+  "phase": "l",
+  "physical": "Chất lỏng không màu tạo thành khi axetilen cộng brom đến bão hoà.",
+  "chemical": "Xem các phản ứng điển hình với chất này trong thư viện phản ứng."
  }
 ]

@@ -51,7 +51,9 @@ vi:{
   "no reaction":"Phản ứng không xảy ra.","no reaction short":"không xảy ra",
   "stepwise":"Giải thích từng bước","only result":"Chỉ kết quả","ion spectator tip":"Ion khán giả bị loại khỏi phương trình rút gọn.",
   "valence note ei":"Electron hoá trị từ cấu hình lớp ngoài cùng của nguyên tử trung hoà.",
-  "results found":"kết quả","caution gas vs evaporation":"Khí thoát ra do phản ứng hoá học này, không phải sự bay hơi của dung môi. Trang không đánh dấu bay hơi khi không có dữ liệu hay điều kiện vật lý tương ứng."
+  "results found":"kết quả",
+  "all conditions":"Mọi điều kiện","heated / burned":"Đun nóng / đốt","room temperature":"Nhiệt độ thường","dilute acid":"Axit loãng","concentrated acid":"Axit đặc","cold concentrated acid (passivation)":"Axit đặc nguội (thụ động)","no reaction":"Không xảy ra","passivated (conditional)":"Có điều kiện (thụ động)","caution gas vs evaporation":"Khí thoát ra do phản ứng hoá học này, không phải sự bay hơi của dung môi. Trang không đánh dấu bay hơi khi không có dữ liệu hay điều kiện vật lý tương ứng.",
+  "physical properties":"Tính chất vật lí","chemical properties":"Tính chất hoá học","element type":"Đơn chất","compound type":"Hợp chất","density note":"Khối lượng riêng và điểm nóng chảy/ sôi: xem Wikipedia/PubChem ở liên kết dưới đây (trang này không ghi số chưa kiểm chứng).","use in lab":"Ứng dụng thường gặp","state label":"Trạng thái ở điều kiện thường","click a cell":"Bấm vào một ô nguyên tố để xem chi tiết."
 },
 en:{
   "Metals":"Metals","Non-metals":"Non-metals","Metalloids":"Metalloids","Noble gases":"Noble gases","f-block":"f-block",
@@ -81,7 +83,9 @@ en:{
   "no reaction":"This reaction does not occur.","no reaction short":"no reaction",
   "stepwise":"Step-by-step","only result":"Result only","ion spectator tip":"Spectator ions are removed from the net equation.",
   "valence note ei":"Valence electrons from the outermost shell of the neutral atom.",
-  "results found":"results","caution gas vs evaporation":"Gas evolved by this chemical reaction, not solvent evaporation. The page does not mark evaporation without matching data or physical conditions."
+  "results found":"results",
+  "all conditions":"All conditions","heated / burned":"Heated / burned","room temperature":"Room temperature","dilute acid":"Dilute acid","concentrated acid":"Concentrated acid","cold concentrated acid (passivation)":"Cold concentrated acid (passivation)","no reaction":"No reaction","passivated (conditional)":"Conditional (passivated)","caution gas vs evaporation":"Gas evolved by this chemical reaction, not solvent evaporation. The page does not mark evaporation without matching data or physical conditions.",
+  "physical properties":"Physical properties","chemical properties":"Chemical properties","element type":"Element (single substance)","compound type":"Compound","density note":"Density and melting/boiling points: see the Wikipedia/PubChem links below (this page does not print unverified numbers).","use in lab":"Common uses","state label":"State at room conditions","click a cell":"Click an element cell to see its details."
 },
 fr:{
   "Metals":"Métaux","Non-metals":"Non-métaux","Metalloids":"Métalloïdes","Noble gases":"Gaz nobles","f-block":"Bloc f",
@@ -111,7 +115,9 @@ fr:{
   "no reaction":"Cette réaction n'a pas lieu.","no reaction short":"pas de réaction",
   "stepwise":"Étape par étape","only result":"Résultat seul","ion spectator tip":"Les ions spectateurs sont retirés de l'équation nette.",
   "valence note ei":"Électrons de valence de la couche externe de l'atome neutre.",
-  "results found":"résultats","caution gas vs evaporation":"Gaz dégagé par cette réaction chimique, pas une évaporation du solvant. La page ne signale pas d'évaporation sans données ni conditions physiques correspondantes."
+  "results found":"résultats",
+  "all conditions":"Toutes les conditions","heated / burned":"Chauffé / brûlé","room temperature":"Température ambiante","dilute acid":"Acide dilué","concentrated acid":"Acide concentré","cold concentrated acid (passivation)":"Acide concentré froid (passivation)","no reaction":"Pas de réaction","passivated (conditional)":"Conditionnel (passivation)","caution gas vs evaporation":"Gaz dégagé par cette réaction chimique, pas une évaporation du solvant. La page ne signale pas d'évaporation sans données ni conditions physiques correspondantes.",
+  "physical properties":"Propriétés physiques","chemical properties":"Propriétés chimiques","element type":"Corps simple","compound type":"Composé","density note":"Densité et points de fusion/ébullition : voir les liens Wikipédia/PubChem ci-dessous (cette page n'affiche pas de chiffres non vérifiés).","use in lab":"Usages courants","state label":"État aux conditions ambiantes","click a cell":"Cliquez sur une case pour voir le détail."
 },
 ru:{
   "Metals":"Металлы","Non-metals":"Неметаллы","Metalloids":"Металлоиды","Noble gases":"Благородные газы","f-block":"f-блок",
@@ -141,7 +147,9 @@ ru:{
   "no reaction":"Реакция не идёт.","no reaction short":"реакция не идёт",
   "stepwise":"Пошагово","only result":"Только результат","ion spectator tip":"Ионы-зрители удалены из сокращённого уравнения.",
   "valence note ei":"Валентные электроны внешней оболочки нейтрального атома.",
-  "results found":"результатов","caution gas vs evaporation":"Газ выделяется в результате этой химической реакции, а не испарения растворителя. Страница не отмечает испарение без соответствующих данных или физических условий."
+  "results found":"результатов",
+  "all conditions":"Все условия","heated / burned":"Нагревание / горение","room temperature":"Комнатная температура","dilute acid":"Разбавленная кислота","concentrated acid":"Концентрированная кислота","cold concentrated acid (passivation)":"Холодная концентрированная кислота (пассивация)","no reaction":"Без реакции","passivated (conditional)":"Условно (пассивация)","caution gas vs evaporation":"Газ выделяется в результате этой химической реакции, а не испарения растворителя. Страница не отмечает испарение без соответствующих данных или физических условий.",
+  "physical properties":"Физические свойства","chemical properties":"Химические свойства","element type":"Простое вещество","compound type":"Соединение","density note":"Плотность и температуры плавления/кипения: см. ссылки на Википедию/PubChem ниже (эта страница не печатает непроверенные числа).","use in lab":"Обычное применение","state label":"Состояние при обычных условиях","click a cell":"Нажмите на ячейку элемента, чтобы увидеть подробности."
 }};
 
 var TYPE_TR={
@@ -258,7 +266,10 @@ function renderEquation(){
     if(st.gas) btn.style.color="var(--accent-2)";
     return btn;
   }
-  document.getElementById("eqMeta").textContent=tr("balanced")+" "+tr("reaction type")+": "+trType(current.type)+". "+tr("phase note");
+  var meta=tr("balanced")+" "+tr("reaction type")+": "+trType(current.type)+". "+tr("phase note");
+  var libHit=CHEM.reactions.find(function(r){ return !r.noReaction && r.lhs.length===current.lhs.length && r.rhs.length===current.rhs.length && r.lhs.every(function(f,i){ return f.replace(/\((s|l|g|aq)\)$/,"")===current.lhs[i].formula.replace(/\((s|l|g|aq)\)$/,""); }) && r.rhs.every(function(f,j){ return f.replace(/\((s|l|g|aq)\)$/,"")===current.rhs[j].formula.replace(/\((s|l|g|aq)\)$/,""); }); });
+  if(libHit){ var ct=condTextOf(libHit); if(ct) meta+=" "+tr("conditions")+": "+ct+"."; var ph=phenTextOf(libHit); if(ph) meta+=" "+tr("phenomenon")+": "+ph; }
+  document.getElementById("eqMeta").textContent=meta;
 }
 function renderPhenomena(){
   var box=document.getElementById("phenomena"); box.innerHTML="";
@@ -575,11 +586,13 @@ function buildPeriodic(){
         cell.classList.add(catClass(found.cat)); cell.dataset.sym=found.sym; cell.setAttribute("role","gridcell");
         cell.setAttribute("aria-label", found.sym+" "+(lang()==="vi"?found.name_vi:found.name_en));
         cell.innerHTML='<span class="z">'+found.z+'</span><span class="s">'+found.sym+"</span>";
-        cell.addEventListener("click", function(){ openElement(found); });
-        cell.addEventListener("mouseenter", function(ev){ showTip(found, cell); });
-        cell.addEventListener("mouseleave", hideTip);
-        cell.addEventListener("focus", function(){ showTip(found, cell); });
-        cell.addEventListener("blur", hideTip);
+        (function(el0, cell0){
+          cell0.addEventListener("click", function(){ openElement(el0); });
+          cell0.addEventListener("mouseenter", function(ev){ showTip(el0, cell0); });
+          cell0.addEventListener("mouseleave", hideTip);
+          cell0.addEventListener("focus", function(){ showTip(el0, cell0); });
+          cell0.addEventListener("blur", hideTip);
+        })(found, cell);
       } else {
         cell.classList.add("is-dim"); cell.disabled=true; cell.setAttribute("aria-hidden","true"); cell.tabIndex=-1;
       }
@@ -650,12 +663,12 @@ function buildLibrary(){
   var list=document.getElementById("libList"); list.innerHTML="";
   CHEM.reactions.forEach(function(r){
     var isNo=!!r.noReaction;
-    var item=document.createElement("div"); item.className="lib-item"; item.dataset.type=r.type;
-    item.dataset.search=(r.lhs.join(" ")+" "+r.rhs.join(" ")+" "+r.type+" "+r.equation+" "+(r.reason_vi||"")+" "+(r.reason_en||"")).toLowerCase();
+    var item=document.createElement("div"); item.className="lib-item"; item.dataset.type=r.type; item.dataset.idx=CHEM.reactions.indexOf(r);
+    item.dataset.search=(r.lhs.join(" ")+" "+r.rhs.join(" ")+" "+r.type+" "+r.equation+" "+(r.reason_vi||"")+" "+(r.reason_en||"")+" "+(r.cond||"")+" "+(r.condText?(r.condText.vi||"")+" "+(r.condText.en||"") : "")+" "+(r.phenomenon||"")+" "+(r.phenomenon_en||"")+" "+(r.noReaction?"no reaction không phản ứng thụ động": "")).toLowerCase();
     var lhsHtml=r.lhs.map(function(f,i){ var c=r.coeff[i]; return (c>1?c:"")+fmtF(f); }).join(" + ");
     var rhsHtml=isNo? esc(tr("no reaction short")) : r.rhs.map(function(f,j){ var i=r.lhs.length+j; var c=r.coeff[i]; return (c>1?c:"")+fmtF(f); }).join(" + ");
     var useEq=isNo? r.lhs.join(" + ")+" -> " : r.equation;
-    item.innerHTML='<div class="eq">'+lhsHtml+" → "+rhsHtml+'</div><div class="meta">'+esc(trType(r.type))+(r.cond?" · "+esc(r.cond):"")+(r.phenomenon?" · "+esc(r.phenomenon):"")+"</div>";
+    item.innerHTML='<div class="eq">'+lhsHtml+" → "+rhsHtml+'</div><div class="meta">'+esc(trType(r.type))+(condTextOf(r)?" · "+esc(tr("conditions"))+": "+esc(condTextOf(r)):"")+(phenTextOf(r)?" · "+esc(tr("phenomenon"))+": "+esc(phenTextOf(r)):"")+"</div>";
     // make formulas clickable
     item.querySelectorAll(".eq").forEach(function(){});
     var btn=document.createElement("button"); btn.type="button"; btn.className="btn"; btn.textContent=tr("use in studio");
@@ -682,17 +695,37 @@ function addFormulaButtons(container, r){
   });
   container.appendChild(row);
 }
+function condGroupOf(r){
+  if(r.noReaction) return r.conditional? "passivated" : "none";
+  var c=r.cond||"";
+  if(/đặc.*nguội|nguội.*đặc/.test(c)) return "conc-cold";
+  if(/đặc/.test(c)) return "conc";
+  if(/loãng/.test(c)) return "dilute";
+  if(/nung|đốt|nhiệt độ cao|đun nóng/.test(c)) return "hot";
+  if(/thường|phòng thí nghiệm/.test(c)) return "room";
+  return "room";
+}
+function fillCondFilter(){
+  var sel=document.getElementById("libCond"); if(!sel) return;
+  var groups=[["all","all conditions"],["hot","heated / burned"],["room","room temperature"],["dilute","dilute acid"],["conc","concentrated acid"],["conc-cold","cold concentrated acid (passivation)"],["none","no reaction"],["passivated","passivated (conditional)"]];
+  sel.innerHTML=groups.map(function(g){ return '<option value="'+g[0]+'">'+esc(tr(g[1])==="all conditions"?"all conditions":g[1])+"</option>"; }).join("");
+}
 function filterLibrary(){
   var q=(document.getElementById("libSearch").value||"").trim().toLowerCase();
   var f=document.getElementById("libFilter").value;
+  var cg=document.getElementById("libCond");
+  var want=cg?cg.value:"all";
   document.querySelectorAll(".lib-item").forEach(function(item){
+    var r=CHEM.reactions[+item.dataset.idx];
     var matchT=(f==="all")||item.dataset.type===f;
+    var matchC=(want==="all")||condGroupOf(r)===want;
     var matchQ=!q||item.dataset.search.indexOf(q)>=0;
-    item.style.display=(matchT&&matchQ)?"":"none";
+    item.style.display=(matchT&&matchC&&matchQ)?"":"none";
   });
 }
 document.getElementById("libSearch").addEventListener("input", filterLibrary);
 document.getElementById("libFilter").addEventListener("change", filterLibrary);
+var _lc=document.getElementById("libCond"); if(_lc) _lc.addEventListener("change", filterLibrary);
 function activateTab(name){
   document.querySelectorAll(".stab").forEach(function(b){ b.classList.toggle("is-active", b.dataset.tab===name); });
   ["reaction","periodic","compounds","library"].forEach(function(t){ document.getElementById("tab-"+t).hidden=t!==name; });
@@ -709,16 +742,28 @@ function closePanel(){ document.getElementById("substancePanel").hidden=true; }
 document.querySelectorAll("#substancePanel [data-close]").forEach(function(n){ n.addEventListener("click", closePanel); });
 document.addEventListener("keydown", function(e){ if(e.key==="Escape"){ closePanel(); hideTip(); } });
 function rowHtml(k,v){ return "<dt>"+esc(k)+"</dt><dd>"+v+"</dd>"; }
+function condTextOf(r){ if(!r) return ""; var ct=r.condText; if(ct){ var v=ct[lang()]||ct.vi||ct.en; if(v) return v; } return r.cond||""; }
+function phenTextOf(r){ if(!r) return ""; if(lang()==="vi") return r.phenomenon||""; return r.phenomenon_en||r.phenomenon||""; }
+function stateLabel(st){ var m={s:["(r)","(s)","(solide)","(тв.)"],l:["(lỏng)","(l)","(liquide)","(ж.)"],g:["(khí)","(g)","(gazeux)","(г.)"],aq:["(dung dịch)","(aq)","(aqueux)","(р-р)"]}; var a=m[st]; if(!a) return ""; var i={vi:0,en:1,fr:2,ru:3}[lang()]||0; return a[i]; }
 function openElement(e){
   var nmVi=e.name_vi, nmEn=e.name_en;
   var shells=(e.shells||[]).join(", ");
   var valence=e.shells&&e.shells.length?e.shells[e.shells.length-1]:"—";
   var stateMap={g:"(g)",l:"(l)",s:"(s)",unknown:"?"};
   var oxList=(e.ox&&e.ox.length)?e.ox.map(E.fmtOx).join(", "):"—";
+  var comp=CHEM.compByFormula[e.sym];
   var reacts=CHEM.reactions.filter(function(r){ return r.lhs.concat(r.rhs).some(function(f){ return f.replace(/\((s|l|g|aq)\)$/,"")===e.sym; }); });
-  var reactHtml=reacts.length? reacts.map(function(r){ return "<div>"+esc(r.equation)+"</div>"; }).join("") : "—";
-  var html="<h2 id=\"spTitle\">"+esc(nmVi)+" / "+esc(nmEn)+"</h2>"+
+  var reactHtml=reacts.length? reacts.map(function(r){
+      var isNo=!!r.noReaction;
+      var useEq=isNo? r.lhs.join(" + ")+" -> " : r.equation;
+      var btnLabel=isNo? (r.lhs.join(" + ")+" → "+tr("no reaction short")) : r.equation;
+      return '<div><button type="button" class="spec-btn" data-use-eq="'+esc(useEq)+'">'+esc(btnLabel)+"</button></div>"; }).join("") : "—";
+  var physTxt=(comp&&comp.physical)?esc(comp.physical):("— "+esc(tr("density note")));
+  var chemTxt=(comp&&comp.chemical)?esc(comp.chemical):"—";
+  var title=(lang()==="vi"?nmVi:nmEn)||nmVi||nmEn;
+  var html="<h2 id=\"spTitle\">"+esc(title)+"</h2>"+
     '<div class="formula">'+e.sym+"</div><dl>"+
+    rowHtml(tr("element type"), esc(tr("element type")))+
     rowHtml(tr("name (VI)"), esc(nmVi))+rowHtml(tr("name (EN)"), esc(nmEn))+
     rowHtml(tr("atomic number"), e.z)+rowHtml(tr("relative atomic mass"), e.mass)+
     rowHtml(tr("protons"), e.z)+rowHtml(tr("electron config"), esc(e.econf||"—"))+
@@ -726,8 +771,10 @@ function openElement(e){
     rowHtml(tr("group"), e.group||"—")+rowHtml(tr("period"), e.period||"—")+rowHtml(tr("block"), e.block||"—")+
     rowHtml(tr("pauling electronegativity"), e.en!=null?e.en.toFixed(2):"—")+
     rowHtml(tr("common oxidation states"), oxList)+
-    rowHtml(tr("state at STP"), stateMap[e.phase]||e.phase)+
+    rowHtml(tr("state label"), (stateMap[e.phase]||e.phase)+" "+esc(stateLabel(e.phase)))+
     rowHtml("e⁻ hoá trị", valence+ " — "+esc(tr("valence note ei")))+
+    rowHtml(tr("physical properties"), physTxt)+
+    rowHtml(tr("chemical properties"), chemTxt)+
     rowHtml(tr("typical reactions"), reactHtml)+
     "</dl>"+
     '<div class="sp-src">'+esc(tr("source note"))+"<br>"+
@@ -735,6 +782,13 @@ function openElement(e){
     '<a href="https://vi.wikipedia.org/wiki/'+encodeURIComponent(nmVi)+'" target="_blank" rel="noopener">'+tr("open wikipedia vi")+"</a> · "+
     '<a href="https://en.wikipedia.org/wiki/'+encodeURIComponent(nmEn.replace(/ /g,"_"))+'" target="_blank" rel="noopener">'+tr("open wikipedia en")+"</a></div>";
   openPanel(html);
+  document.querySelectorAll("#spBody [data-use-eq]").forEach(function(b){
+    b.addEventListener("click", function(){
+      closePanel(); activateTab("reaction");
+      document.getElementById("eqInput").value=b.dataset.useEq.replace(/->/g," -> ");
+      runReaction(b.dataset.useEq);
+    });
+  });
 }
 function openCompound(c){
   var nmVi=c.name_vi, nmEn=c.name_en;
@@ -747,13 +801,14 @@ function openCompound(c){
       var useEq=isNo? r.lhs.join(" + ")+" -> " : r.equation;
       var btnLabel=isNo? (r.lhs.join(" + ")+" → "+tr("no reaction short")) : r.equation;
       return '<div><button type="button" class="spec-btn" data-use-eq="'+esc(useEq)+'">'+esc(btnLabel)+"</button></div>"; }).join("") : "—";
-  var html="<h2 id=\"spTitle\">"+esc(nmVi)+" / "+esc(nmEn||"")+"</h2>"+
+  var html="<h2 id=\"spTitle\">"+esc((lang()==="vi"?nmVi:nmEn)||nmVi||nmEn)+"</h2>"+
     '<div class="formula">'+fmtF(c.formula)+"</div><dl>"+
     rowHtml(tr("name (VI)"), esc(nmVi||"—"))+rowHtml(tr("name (EN)"), esc(nmEn||"—"))+
     rowHtml(tr("formula"), fmtF(c.formula)+((c.phase&&c.phase!=="unknown")?" ("+c.phase+")":""))+
     rowHtml(tr("molar mass"), c.molar?E.fmtNum(c.molar)+" g/mol":"—")+
     rowHtml(tr("composition"), comp)+rowHtml(tr("atom ratio"), comp)+
     rowHtml(tr("solubility"), esc(c.solubility||"—"))+rowHtml(tr("colour"), esc(c.color||"—"))+
+    rowHtml(tr("physical properties"), esc(c.physical||"—"))+rowHtml(tr("chemical properties"), esc(c.chemical||"—"))+
     rowHtml(tr("type"), esc(c.type||"—"))+rowHtml(tr("common oxidation states"), esc(oxTxt))+
     rowHtml(tr("typical reactions"), reactHtml)+
     "</dl>"+
@@ -866,13 +921,13 @@ function refreshLanguage(){
   // data-i18n elements handled by page script; rebuild grids so names follow language
   buildPeriodic(); filterPeriodic();
   buildCompounds(); filterCompounds();
-  buildLibrary(); filterLibrary();
+  buildLibrary(); fillCondFilter(); filterLibrary();
   if(current){ renderEquation(); renderPhenomena(); renderRedox(); renderMoleTable(); renderNetIonic(); }
 }
 var _lastLang=lang();
 setInterval(function(){ var l=lang(); if(l!==_lastLang){ _lastLang=l; refreshLanguage(); } }, 600);
 
 /* ---------- init ---------- */
-buildPeriodic(); buildCompounds(); buildLibrary();
+buildPeriodic(); buildCompounds(); buildLibrary(); fillCondFilter(); filterLibrary();
 runReaction(document.getElementById("eqInput").value);
 })();
