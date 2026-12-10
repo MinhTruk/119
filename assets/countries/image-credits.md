@@ -188,3 +188,50 @@ geoBoundaries gbOpen (CC BY 4.0), derived from data.gov.sg.
 |---|---|---|
 | `assets/fonts/atlas/fraunces.woff2` | Fraunces (variable, latin) | SIL Open Font License 1.1 |
 | `assets/fonts/atlas/archivo.woff2` | Archivo (variable, latin) | SIL Open Font License 1.1 |
+| File | Subject on Commons | Author | Licence | Source |
+|---|---|---|---|---|
+| `assets/countries/england/hero.webp` | Heel Stone and circle, Stonehenge - geograph.org.uk - 7185687.jpg | Nigel Thompson | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Heel_Stone_and_circle,_Stonehenge_-_geograph.org.uk_-_7185687.jpg) |
+| `assets/countries/england/nature-1.webp` | Wasdale Head from Kirk Fell Lake District 2025 01.jpg | Julian Herzog (Website) | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Wasdale_Head_from_Kirk_Fell_Lake_District_2025_01.jpg) |
+| `assets/countries/england/nature-2.webp` | The Lake District (25158124928).jpg | caroline legg | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_Lake_District_(25158124928).jpg) |
+| `assets/countries/england/culture.webp` | The Saddleworth & District Whit Friday Brass Band Contests (26658102823).jpg | Bryan Ledgard | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_Saddleworth_%26_District_Whit_Friday_Brass_Band_Contests_(26658102823).jpg) |
+| `assets/countries/england/food-1.webp` | Fish and chips blackpool.jpg | Matthias Meckel | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Fish_and_chips_blackpool.jpg) |
+| `assets/countries/england/food-2.webp` | A roast lamb dinner at Black Horse Inn, Nuthurst, West Sussex England.jpg | Acabashi | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:A_roast_lamb_dinner_at_Black_Horse_Inn,_Nuthurst,_West_Sussex_England.jpg) |
+| `assets/countries/england/food-3.webp` | Full English Breakfast, Mature Cheddar & Vine Tomatoes Toasties, by Monella, Hove.jpg | Andy Li | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Full_English_Breakfast,_Mature_Cheddar_%26_Vine_Tomatoes_Toasties,_by_Monella,_Hove.jpg) |
+| `assets/countries/england/dest-1.webp` | Palace of Westminster seen from the north bank of the Thames, London.jpg | Christian David | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_seen_from_the_north_bank_of_the_Thames,_London.jpg) |
+| `assets/countries/england/dest-2.webp` | Roman Baths, Bath - geograph.org.uk - 7357470.jpg | Chris Morgan | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Roman_Baths,_Bath_-_geograph.org.uk_-_7357470.jpg) |
+| `assets/countries/england/dest-3.webp` | Jurassic Coast from Durdle Door - geograph.org.uk - 2772947.jpg | Colin Smith | CC BY-SA 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:Jurassic_Coast_from_Durdle_Door_-_geograph.org.uk_-_2772947.jpg) |
+
+
+## France
+
+| File | Subject on Commons | Author | Licence | Source |
+|---|---|---|---|---|
+| `assets/countries/france/hero.webp` | Mont St Michel – ramparts (1).jpg | Lynx1211 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Mont_St_Michel_%E2%80%93_ramparts_(1).jpg) |
+| `assets/countries/france/nature-1.webp` | Panorama of Mont Blanc du Tacul, Mont Maudit and Mont Blanc from Aiguille du Midi, Chamonix, Haute-Savoie.jpg | Christian David | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Panorama_of_Mont_Blanc_du_Tacul,_Mont_Maudit_and_Mont_Blanc_from_Aiguille_du_Midi,_Chamonix,_Haute-Savoie.jpg) |
+| `assets/countries/france/nature-2.webp` | Lavender fileds in Valensole.jpg | Nuno Alves | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Lavender_fileds_in_Valensole.jpg) |
+| `assets/countries/france/culture.webp` | A well-known coffee terrace (46610470381).jpg | madras91 | CC BY 2.0 | [Commons](https://commons.wikimedia.org/wiki/File:A_well-known_coffee_terrace_(46610470381).jpg) |
+| `assets/countries/france/food-1.webp` | Boulangerie Tout autour du pain.jpg | FreCha | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Boulangerie_Tout_autour_du_pain.jpg) |
+| `assets/countries/france/food-2.webp` | A Yellow and White cheese platter.jpg | Peachyeung316 | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:A_Yellow_and_White_cheese_platter.jpg) |
+| `assets/countries/france/food-3.webp` | Le Cassoulet du Sud-Ouest - Le Florida.jpg | Julien Domec | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Le_Cassoulet_du_Sud-Ouest_-_Le_Florida.jpg) |
+| `assets/countries/france/dest-1.webp` | Tour Eiffel 1er étage vu du Champ de Mars.jpg | Jebulon | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Tour_Eiffel_1er_%C3%A9tage_vu_du_Champ_de_Mars.jpg) |
+| `assets/countries/france/dest-2.webp` | Chambord Castle Northwest facade.jpg | Benh LIEU SONG | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Chambord_Castle_Northwest_facade.jpg) |
+| `assets/countries/france/dest-3.webp` | Verdon Gorge 1.jpg | kallerna | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Verdon_Gorge_1.jpg) |
+
+
+## Russia
+
+| File | Subject on Commons | Author | Licence | Source |
+|---|---|---|---|---|
+| `assets/countries/russia/hero.webp` | Saint Basil's Cathedral, Red Square, 2009-06-19-3.jpg | Own work | Public domain | [Commons](https://commons.wikimedia.org/wiki/File:Saint_Basil%27s_Cathedral,_Red_Square,_2009-06-19-3.jpg) |
+| `assets/countries/russia/nature-1.webp` | Lake Azau (Lake Elbrus) 3264 m.jpg | Александр Байдуков | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Lake_Azau_(Lake_Elbrus)_3264_m.jpg) |
+| `assets/countries/russia/nature-2.webp` | Lake Baikal in winter.jpg | Sergey Pesterev | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Lake_Baikal_in_winter.jpg) |
+| `assets/countries/russia/culture.webp` | The Russian folk folkloric ensemble RASPEV (chant) will be performing in 2021 in the Museum-Reservation of the Manor "Muranovo", named after Fyodor Ivanovich Tyutchev.jpg | WikiMaxChe | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:The_Russian_folk_folkloric_ensemble_RASPEV_(chant)_will_be_performing_in_2021_in_the_Museum-Reservation_of_the_Manor_%22Muranovo%22,_named_after_Fyodor_Ivanovich_Tyutchev.jpg) |
+| `assets/countries/russia/food-1.webp` | Borscht soup, Shashlik Restaurant, Singapore.jpg | Sgconlaw | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Borscht_soup,_Shashlik_Restaurant,_Singapore.jpg) |
+| `assets/countries/russia/food-2.webp` | Russian Pelmeni (Dumplings), Rostov-on-Don, Russia.jpg | Vyacheslav Argenberg | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Russian_Pelmeni_(Dumplings),_Rostov-on-Don,_Russia.jpg) |
+| `assets/countries/russia/food-3.webp` | Russian blini.jpg | Ninaras | CC BY 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Russian_blini.jpg) |
+| `assets/countries/russia/dest-1.webp` | Moika river Griboedov Canal Adamini House Saint Petersburg.jpg | This Photo was taken by Wolfgang Moroder.  
+
+Feel free to use my photos, but ple | CC BY-SA 3.0 | [Commons](https://commons.wikimedia.org/wiki/File:Moika_river_Griboedov_Canal_Adamini_House_Saint_Petersburg.jpg) |
+| `assets/countries/russia/dest-2.webp` | Church Resurrection Suzdal 2024 02.jpg | Perituss | CC0 | [Commons](https://commons.wikimedia.org/wiki/File:Church_Resurrection_Suzdal_2024_02.jpg) |
+| `assets/countries/russia/dest-3.webp` | Vilyuchinsky Pass, panorama.jpg | Nikita Zhuravlev | CC BY-SA 4.0 | [Commons](https://commons.wikimedia.org/wiki/File:Vilyuchinsky_Pass,_panorama.jpg) |
+
