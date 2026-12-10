@@ -1,0 +1,945 @@
+[
+ {
+  "lhs": [
+   "Fe",
+   "O2"
+  ],
+  "rhs": [
+   "Fe2O3"
+  ],
+  "coeff": [
+   4,
+   3,
+   2
+  ],
+  "cond": "đốt nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Sắt nóng đỏ cháy tạo oxit sắt(III).",
+  "net": "",
+  "equation": "Fe + O2 -> Fe2O3"
+ },
+ {
+  "lhs": [
+   "H2",
+   "O2"
+  ],
+  "rhs": [
+   "H2O"
+  ],
+  "coeff": [
+   2,
+   1,
+   2
+  ],
+  "cond": "đốt, tia lửa",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Tạo nước; hỗn hợp hiđro và oxi có thể nổ.",
+  "net": "",
+  "equation": "H2 + O2 -> H2O"
+ },
+ {
+  "lhs": [
+   "C",
+   "O2"
+  ],
+  "rhs": [
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đốt",
+  "type": "cháy / oxi hoá - khử",
+  "phenomenon": "Than cháy; khí cacbon đioxit thoát ra.",
+  "net": "",
+  "equation": "C + O2 -> CO2"
+ },
+ {
+  "lhs": [
+   "CH4",
+   "O2"
+  ],
+  "rhs": [
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "đốt",
+  "type": "cháy / oxi hoá - khử",
+  "phenomenon": "Ngọn lửa xanh nhạt; tạo cacbon đioxit và hơi nước.",
+  "net": "",
+  "equation": "CH4 + O2 -> CO2 + H2O"
+ },
+ {
+  "lhs": [
+   "Zn",
+   "HCl"
+  ],
+  "rhs": [
+   "ZnCl2",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Kẽm tan dần; bọt khí hiđro thoát ra.",
+  "net": "",
+  "equation": "Zn + HCl -> ZnCl2 + H2"
+ },
+ {
+  "lhs": [
+   "Fe",
+   "HCl"
+  ],
+  "rhs": [
+   "FeCl2",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Khí hiđro thoát ra; dung dịch xanh lục nhạt.",
+  "net": "",
+  "equation": "Fe + HCl -> FeCl2 + H2"
+ },
+ {
+  "lhs": [
+   "Al",
+   "HCl"
+  ],
+  "rhs": [
+   "AlCl3",
+   "H2"
+  ],
+  "coeff": [
+   2,
+   6,
+   2,
+   3
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Khí hiđro thoát ra mạnh.",
+  "net": "",
+  "equation": "Al + HCl -> AlCl3 + H2"
+ },
+ {
+  "lhs": [
+   "CuO",
+   "H2"
+  ],
+  "rhs": [
+   "Cu",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Bột đen chuyển thành đồng đỏ; có nước ở thành ống nghiệm.",
+  "net": "",
+  "equation": "CuO + H2 -> Cu + H2O"
+ },
+ {
+  "lhs": [
+   "Fe2O3",
+   "Al"
+  ],
+  "rhs": [
+   "Fe",
+   "Al2O3"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "cond": "nhiệt độ cao",
+  "type": "oxi hoá - khử (nhiệt nhôm)",
+  "phenomenon": "Phản ứng toả nhiệt mạnh; tạo sắt nóng chảy.",
+  "net": "",
+  "equation": "Fe2O3 + Al -> Fe + Al2O3"
+ },
+ {
+  "lhs": [
+   "CaCO3"
+  ],
+  "rhs": [
+   "CaO",
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng mạnh",
+  "type": "phân huỷ",
+  "phenomenon": "Đá vôi phân huỷ; khí cacbon đioxit thoát ra.",
+  "net": "",
+  "equation": "CaCO3 -> CaO + CO2"
+ },
+ {
+  "lhs": [
+   "CaO",
+   "H2O"
+  ],
+  "rhs": [
+   "Ca(OH)2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Vôi sống tôi vôi; toả nhiệt.",
+  "net": "",
+  "equation": "CaO + H2O -> Ca(OH)2"
+ },
+ {
+  "lhs": [
+   "Na",
+   "H2O"
+  ],
+  "rhs": [
+   "NaOH",
+   "H2"
+  ],
+  "coeff": [
+   2,
+   2,
+   2,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Natri nóng chảy, chạy trên mặt nước; khí hiđro có thể cháy.",
+  "net": "",
+  "equation": "Na + H2O -> NaOH + H2"
+ },
+ {
+  "lhs": [
+   "Ca",
+   "H2O"
+  ],
+  "rhs": [
+   "Ca(OH)2",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Canxi phản ứng chậm với nước lạnh; khí hiđro thoát ra.",
+  "net": "",
+  "equation": "Ca + H2O -> Ca(OH)2 + H2"
+ },
+ {
+  "lhs": [
+   "AgNO3(aq)",
+   "NaCl(aq)"
+  ],
+  "rhs": [
+   "AgCl(s)",
+   "NaNO3(aq)"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng AgCl xuất hiện.",
+  "net": "Ag+ + Cl- -> AgCl",
+  "equation": "AgNO3(aq) + NaCl(aq) -> AgCl(s) + NaNO3(aq)"
+ },
+ {
+  "lhs": [
+   "BaCl2(aq)",
+   "Na2SO4(aq)"
+  ],
+  "rhs": [
+   "BaSO4(s)",
+   "NaCl(aq)"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng BaSO4 xuất hiện.",
+  "net": "Ba2+ + SO4^2- -> BaSO4",
+  "equation": "BaCl2(aq) + Na2SO4(aq) -> BaSO4(s) + NaCl(aq)"
+ },
+ {
+  "lhs": [
+   "Pb(NO3)2(aq)",
+   "KI(aq)"
+  ],
+  "rhs": [
+   "PbI2(s)",
+   "KNO3(aq)"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa vàng tươi PbI2 xuất hiện.",
+  "net": "",
+  "equation": "Pb(NO3)2(aq) + KI(aq) -> PbI2(s) + KNO3(aq)"
+ },
+ {
+  "lhs": [
+   "CuSO4(aq)",
+   "NaOH(aq)"
+  ],
+  "rhs": [
+   "Cu(OH)2(s)",
+   "Na2SO4(aq)"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa xanh lam Cu(OH)2 xuất hiện.",
+  "net": "",
+  "equation": "CuSO4(aq) + NaOH(aq) -> Cu(OH)2(s) + Na2SO4(aq)"
+ },
+ {
+  "lhs": [
+   "FeCl3(aq)",
+   "NaOH(aq)"
+  ],
+  "rhs": [
+   "Fe(OH)3(s)",
+   "NaCl(aq)"
+  ],
+  "coeff": [
+   1,
+   3,
+   1,
+   3
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa nâu đỏ Fe(OH)3 xuất hiện.",
+  "net": "",
+  "equation": "FeCl3(aq) + NaOH(aq) -> Fe(OH)3(s) + NaCl(aq)"
+ },
+ {
+  "lhs": [
+   "FeCl2(aq)",
+   "NaOH(aq)"
+  ],
+  "rhs": [
+   "Fe(OH)2(s)",
+   "NaCl(aq)"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng lục Fe(OH)2, hoá nâu đỏ trong không khí.",
+  "net": "",
+  "equation": "FeCl2(aq) + NaOH(aq) -> Fe(OH)2(s) + NaCl(aq)"
+ },
+ {
+  "lhs": [
+   "AlCl3(aq)",
+   "NaOH(aq)"
+  ],
+  "rhs": [
+   "Al(OH)3(s)",
+   "NaCl(aq)"
+  ],
+  "coeff": [
+   1,
+   3,
+   1,
+   3
+  ],
+  "cond": "cho NaOH từ từ đến dư",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa keo trắng Al(OH)3; tan khi thừa NaOH.",
+  "net": "Al3+ + 3OH- -> Al(OH)3",
+  "equation": "AlCl3(aq) + NaOH(aq) -> Al(OH)3(s) + NaCl(aq)"
+ },
+ {
+  "lhs": [
+   "Ca(OH)2(aq)",
+   "CO2(g)"
+  ],
+  "rhs": [
+   "CaCO3(s)",
+   "H2O(l)"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo tủa",
+  "phenomenon": "Nước vôi trong hoá đục.",
+  "net": "Ca2+ + CO3^2- -> CaCO3",
+  "equation": "Ca(OH)2(aq) + CO2(g) -> CaCO3(s) + H2O(l)"
+ },
+ {
+  "lhs": [
+   "CaCO3",
+   "HCl"
+  ],
+  "rhs": [
+   "CaCl2",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit; canxi cacbonat tan trong axit.",
+  "net": "CO3^2- + 2H+ -> CO2 + H2O",
+  "equation": "CaCO3 + HCl -> CaCl2 + CO2 + H2O"
+ },
+ {
+  "lhs": [
+   "Na2CO3(aq)",
+   "HCl(aq)"
+  ],
+  "rhs": [
+   "NaCl(aq)",
+   "CO2(g)",
+   "H2O(l)"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit.",
+  "net": "",
+  "equation": "Na2CO3(aq) + HCl(aq) -> NaCl(aq) + CO2(g) + H2O(l)"
+ },
+ {
+  "lhs": [
+   "Zn",
+   "H2SO4"
+  ],
+  "rhs": [
+   "ZnSO4",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Khí hiđro thoát ra.",
+  "net": "",
+  "equation": "Zn + H2SO4 -> ZnSO4 + H2"
+ },
+ {
+  "lhs": [
+   "Cu",
+   "AgNO3"
+  ],
+  "rhs": [
+   "Cu(NO3)2",
+   "Ag"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Đồng tan dần; tinh thể bạc bám trên thanh đồng; dung dịch hoá xanh.",
+  "net": "",
+  "equation": "Cu + AgNO3 -> Cu(NO3)2 + Ag"
+ },
+ {
+  "lhs": [
+   "Fe",
+   "CuSO4"
+  ],
+  "rhs": [
+   "FeSO4",
+   "Cu"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Sắt tan; đồng đỏ bám trên đinh sắt.",
+  "net": "",
+  "equation": "Fe + CuSO4 -> FeSO4 + Cu"
+ },
+ {
+  "lhs": [
+   "HCl",
+   "NaOH"
+  ],
+  "rhs": [
+   "NaCl",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà",
+  "phenomenon": "Không có hiện tượng rõ nếu không có chất chỉ thị.",
+  "net": "H+ + OH- -> H2O",
+  "equation": "HCl + NaOH -> NaCl + H2O"
+ },
+ {
+  "lhs": [
+   "H2SO4",
+   "NaOH"
+  ],
+  "rhs": [
+   "Na2SO4",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà",
+  "phenomenon": "Không có hiện tượng rõ nếu không có chất chỉ thị.",
+  "net": "",
+  "equation": "H2SO4 + NaOH -> Na2SO4 + H2O"
+ },
+ {
+  "lhs": [
+   "HNO3",
+   "Cu"
+  ],
+  "rhs": [
+   "Cu(NO3)2",
+   "NO",
+   "H2O"
+  ],
+  "coeff": [
+   8,
+   3,
+   3,
+   2,
+   4
+  ],
+  "cond": "HNO3 loãng",
+  "type": "oxi hoá - khử / tạo khí",
+  "phenomenon": "Dung dịch hoá xanh; khí NO hoá nâu ngoài không khí.",
+  "net": "",
+  "equation": "HNO3 + Cu -> Cu(NO3)2 + NO + H2O"
+ },
+ {
+  "lhs": [
+   "KMnO4",
+   "HCl"
+  ],
+  "rhs": [
+   "KCl",
+   "MnCl2",
+   "Cl2",
+   "H2O"
+  ],
+  "coeff": [
+   2,
+   16,
+   2,
+   2,
+   5,
+   8
+  ],
+  "cond": "đun nóng nhẹ",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Dung dịch tím mất màu; khí clo vàng lục thoát ra.",
+  "net": "",
+  "equation": "KMnO4 + HCl -> KCl + MnCl2 + Cl2 + H2O"
+ },
+ {
+  "lhs": [
+   "K2Cr2O7",
+   "HCl"
+  ],
+  "rhs": [
+   "KCl",
+   "CrCl3",
+   "Cl2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   14,
+   2,
+   2,
+   3,
+   7
+  ],
+  "cond": "đun nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Dung dịch cam chuyển xanh lục; khí clo thoát ra.",
+  "net": "",
+  "equation": "K2Cr2O7 + HCl -> KCl + CrCl3 + Cl2 + H2O"
+ },
+ {
+  "lhs": [
+   "NH4Cl",
+   "Ca(OH)2"
+  ],
+  "rhs": [
+   "CaCl2",
+   "NH3",
+   "H2O"
+  ],
+  "coeff": [
+   2,
+   1,
+   1,
+   2,
+   2
+  ],
+  "cond": "đun nóng",
+  "type": "trao đổi / tạo khí",
+  "phenomenon": "Khí amoniac mùi khai thoát ra.",
+  "net": "",
+  "equation": "NH4Cl + Ca(OH)2 -> CaCl2 + NH3 + H2O"
+ },
+ {
+  "lhs": [
+   "NaHCO3"
+  ],
+  "rhs": [
+   "Na2CO3",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "phân huỷ",
+  "phenomenon": "Khí cacbon đioxit thoát ra khi nung.",
+  "net": "",
+  "equation": "NaHCO3 -> Na2CO3 + CO2 + H2O"
+ },
+ {
+  "lhs": [
+   "Cu",
+   "H2SO4"
+  ],
+  "rhs": [
+   "CuSO4",
+   "SO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1,
+   2
+  ],
+  "cond": "axit đặc, nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Đồng tan; khí lưu huỳnh đioxit mùi hắc thoát ra.",
+  "net": "",
+  "equation": "Cu + H2SO4 -> CuSO4 + SO2 + H2O"
+ },
+ {
+  "lhs": [
+   "SO2",
+   "H2O"
+  ],
+  "rhs": [
+   "H2SO3"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Tạo axit yếu H2SO3.",
+  "net": "",
+  "equation": "SO2 + H2O -> H2SO3"
+ },
+ {
+  "lhs": [
+   "H2",
+   "Cl2"
+  ],
+  "rhs": [
+   "HCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   2
+  ],
+  "cond": "ánh sáng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Hỗn hợp có thể nổ khi chiếu sáng mạnh.",
+  "net": "",
+  "equation": "H2 + Cl2 -> HCl"
+ },
+ {
+  "lhs": [
+   "Na",
+   "Cl2"
+  ],
+  "rhs": [
+   "NaCl"
+  ],
+  "coeff": [
+   2,
+   1,
+   2
+  ],
+  "cond": "đốt",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Ngọn lửa vàng; khói trắng natri clorua.",
+  "net": "",
+  "equation": "Na + Cl2 -> NaCl"
+ },
+ {
+  "lhs": [
+   "Fe",
+   "Cl2"
+  ],
+  "rhs": [
+   "FeCl3"
+  ],
+  "coeff": [
+   2,
+   3,
+   2
+  ],
+  "cond": "đốt nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Sắt cháy trong clo tạo khói nâu.",
+  "net": "",
+  "equation": "Fe + Cl2 -> FeCl3"
+ },
+ {
+  "lhs": [
+   "Cu",
+   "Cl2"
+  ],
+  "rhs": [
+   "CuCl2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đốt nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Đồng cháy tạo đồng(II) clorua.",
+  "net": "",
+  "equation": "Cu + Cl2 -> CuCl2"
+ },
+ {
+  "lhs": [
+   "ZnO",
+   "HCl"
+  ],
+  "rhs": [
+   "ZnCl2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + oxit bazơ",
+  "phenomenon": "Kẽm oxit tan trong axit.",
+  "net": "",
+  "equation": "ZnO + HCl -> ZnCl2 + H2O"
+ },
+ {
+  "lhs": [
+   "CuO",
+   "HCl"
+  ],
+  "rhs": [
+   "CuCl2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "axit + oxit bazơ",
+  "phenomenon": "Bột đen tan; dung dịch xanh lam.",
+  "net": "",
+  "equation": "CuO + HCl -> CuCl2 + H2O"
+ },
+ {
+  "lhs": [
+   "CO2",
+   "NaOH"
+  ],
+  "rhs": [
+   "Na2CO3",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + bazơ",
+  "phenomenon": "Không quan sát rõ nếu không có chất chỉ thị.",
+  "net": "",
+  "equation": "CO2 + NaOH -> Na2CO3 + H2O"
+ },
+ {
+  "lhs": [
+   "CH4",
+   "Cl2"
+  ],
+  "rhs": [
+   "CH3Cl",
+   "HCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "ánh sáng khuếch tán",
+  "type": "thế (hữu cơ)",
+  "phenomenon": "Phản ứng thế gốc tự do.",
+  "net": "",
+  "equation": "CH4 + Cl2 -> CH3Cl + HCl"
+ },
+ {
+  "lhs": [
+   "C2H5OH",
+   "O2"
+  ],
+  "rhs": [
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   3,
+   2,
+   3
+  ],
+  "cond": "đốt",
+  "type": "cháy / oxi hoá - khử",
+  "phenomenon": "Cháy với ngọn lửa xanh nhạt.",
+  "net": "",
+  "equation": "C2H5OH + O2 -> CO2 + H2O"
+ },
+ {
+  "lhs": [
+   "C6H12O6",
+   "O2"
+  ],
+  "rhs": [
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   6,
+   6,
+   6
+  ],
+  "cond": "hô hấp tế bào",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Hô hấp tạo cacbon đioxit và nước.",
+  "net": "",
+  "equation": "C6H12O6 + O2 -> CO2 + H2O"
+ }
+]
