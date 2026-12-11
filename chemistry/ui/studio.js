@@ -745,6 +745,8 @@ function rowHtml(k,v){ return "<dt>"+esc(k)+"</dt><dd>"+v+"</dd>"; }
 function condTextOf(r){ if(!r) return ""; var ct=r.condText; if(ct){ var v=ct[lang()]||ct.vi||ct.en; if(v) return v; } return r.cond||""; }
 function phenTextOf(r){ if(!r) return ""; if(lang()==="vi") return r.phenomenon||""; return r.phenomenon_en||r.phenomenon||""; }
 function stateLabel(st){ var m={s:["(r)","(s)","(solide)","(тв.)"],l:["(lỏng)","(l)","(liquide)","(ж.)"],g:["(khí)","(g)","(gazeux)","(г.)"],aq:["(dung dịch)","(aq)","(aqueux)","(р-р)"]}; var a=m[st]; if(!a) return ""; var i={vi:0,en:1,fr:2,ru:3}[lang()]||0; return a[i]; }
+function propOf(o,base){ if(!o) return ""; var lg=lang(); if(lg==="vi") return o[base]||""; return o[base+"_"+lg]||o[base]||""; }
+function fieldOf(o,base){ return propOf(o,base); }
 function openElement(e){
   var nmVi=e.name_vi, nmEn=e.name_en;
   var shells=(e.shells||[]).join(", ");
@@ -758,8 +760,8 @@ function openElement(e){
       var useEq=isNo? r.lhs.join(" + ")+" -> " : r.equation;
       var btnLabel=isNo? (r.lhs.join(" + ")+" → "+tr("no reaction short")) : r.equation;
       return '<div><button type="button" class="spec-btn" data-use-eq="'+esc(useEq)+'">'+esc(btnLabel)+"</button></div>"; }).join("") : "—";
-  var physTxt=(comp&&comp.physical)?esc(comp.physical):("— "+esc(tr("density note")));
-  var chemTxt=(comp&&comp.chemical)?esc(comp.chemical):"—";
+  var physTxt=(comp&&propOf(comp,"physical"))?esc(propOf(comp,"physical")):("— "+esc(tr("density note")));
+  var chemTxt=(comp&&propOf(comp,"chemical"))?esc(propOf(comp,"chemical")):"—";
   var title=(lang()==="vi"?nmVi:nmEn)||nmVi||nmEn;
   var html="<h2 id=\"spTitle\">"+esc(title)+"</h2>"+
     '<div class="formula">'+e.sym+"</div><dl>"+
@@ -807,9 +809,9 @@ function openCompound(c){
     rowHtml(tr("formula"), fmtF(c.formula)+((c.phase&&c.phase!=="unknown")?" ("+c.phase+")":""))+
     rowHtml(tr("molar mass"), c.molar?E.fmtNum(c.molar)+" g/mol":"—")+
     rowHtml(tr("composition"), comp)+rowHtml(tr("atom ratio"), comp)+
-    rowHtml(tr("solubility"), esc(c.solubility||"—"))+rowHtml(tr("colour"), esc(c.color||"—"))+
-    rowHtml(tr("physical properties"), esc(c.physical||"—"))+rowHtml(tr("chemical properties"), esc(c.chemical||"—"))+
-    rowHtml(tr("type"), esc(c.type||"—"))+rowHtml(tr("common oxidation states"), esc(oxTxt))+
+    rowHtml(tr("solubility"), esc(fieldOf(c,"solubility")||"—"))+rowHtml(tr("colour"), esc(fieldOf(c,"color")||"—"))+
+    rowHtml(tr("physical properties"), esc(propOf(c,"physical")||"—"))+rowHtml(tr("chemical properties"), esc(propOf(c,"chemical")||"—"))+
+    rowHtml(tr("type"), esc(fieldOf(c,"type")||"—"))+rowHtml(tr("common oxidation states"), esc(oxTxt))+
     rowHtml(tr("typical reactions"), reactHtml)+
     "</dl>"+
     '<div class="sp-src">'+esc(tr("source note"))+"<br>"+
