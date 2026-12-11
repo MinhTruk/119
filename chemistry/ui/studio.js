@@ -745,7 +745,7 @@ function rowHtml(k,v){ return "<dt>"+esc(k)+"</dt><dd>"+v+"</dd>"; }
 function condTextOf(r){ if(!r) return ""; var ct=r.condText; if(ct){ var v=ct[lang()]||ct.vi||ct.en; if(v) return v; } return r.cond||""; }
 function phenTextOf(r){ if(!r) return ""; if(lang()==="vi") return r.phenomenon||""; return r.phenomenon_en||r.phenomenon||""; }
 function stateLabel(st){ var m={s:["(r)","(s)","(solide)","(тв.)"],l:["(lỏng)","(l)","(liquide)","(ж.)"],g:["(khí)","(g)","(gazeux)","(г.)"],aq:["(dung dịch)","(aq)","(aqueux)","(р-р)"]}; var a=m[st]; if(!a) return ""; var i={vi:0,en:1,fr:2,ru:3}[lang()]||0; return a[i]; }
-function propOf(o,base){ if(!o) return ""; var lg=lang(); if(lg==="vi") return o[base]||""; return o[base+"_"+lg]||o[base]||""; }
+function propOf(o,base){ if(!o) return ""; var lg=lang(); if(lg==="vi") return o[base+"_vi"]||o[base]||""; return o[base+"_"+lg]||o[base]||""; }
 function fieldOf(o,base){ return propOf(o,base); }
 function openElement(e){
   var nmVi=e.name_vi, nmEn=e.name_en;

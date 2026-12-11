@@ -4,6 +4,7 @@
   "name_vi": "nước",
   "name_en": "water",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 18.015,
   "comp": {
    "H": 2,
@@ -35,6 +36,7 @@
   "name_vi": "hiđro",
   "name_en": "hydrogen",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 2.016,
   "comp": {
    "H": 2
@@ -65,6 +67,7 @@
   "name_vi": "oxi",
   "name_en": "oxygen",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 31.998,
   "comp": {
    "O": 2
@@ -95,6 +98,7 @@
   "name_vi": "sắt",
   "name_en": "iron",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 55.845,
   "comp": {
    "Fe": 1
@@ -125,6 +129,7 @@
   "name_vi": "đồng",
   "name_en": "copper",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 63.546,
   "comp": {
    "Cu": 1
@@ -155,6 +160,7 @@
   "name_vi": "kẽm",
   "name_en": "zinc",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 65.38,
   "comp": {
    "Zn": 1
@@ -185,6 +191,7 @@
   "name_vi": "nhôm",
   "name_en": "aluminium",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 26.982,
   "comp": {
    "Al": 1
@@ -215,6 +222,7 @@
   "name_vi": "bạc",
   "name_en": "silver",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 107.868,
   "comp": {
    "Ag": 1
@@ -245,6 +253,7 @@
   "name_vi": "vàng",
   "name_en": "gold",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 196.967,
   "comp": {
    "Au": 1
@@ -275,6 +284,7 @@
   "name_vi": "natri",
   "name_en": "sodium",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 22.99,
   "comp": {
    "Na": 1
@@ -305,6 +315,7 @@
   "name_vi": "canxi",
   "name_en": "calcium",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 40.078,
   "comp": {
    "Ca": 1
@@ -335,6 +346,7 @@
   "name_vi": "cacbon đioxit",
   "name_en": "carbon dioxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 44.009,
   "comp": {
    "C": 1,
@@ -366,6 +378,7 @@
   "name_vi": "lưu huỳnh đioxit",
   "name_en": "sulfur dioxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 64.058,
   "comp": {
    "S": 1,
@@ -397,6 +410,7 @@
   "name_vi": "hiđro clorua",
   "name_en": "hydrogen chloride",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 36.458,
   "comp": {
    "H": 1,
@@ -428,6 +442,7 @@
   "name_vi": "axit sunfuric",
   "name_en": "sulfuric acid",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 98.072,
   "comp": {
    "H": 2,
@@ -460,6 +475,7 @@
   "name_vi": "axit nitric",
   "name_en": "nitric acid",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 63.012,
   "comp": {
    "H": 1,
@@ -492,6 +508,7 @@
   "name_vi": "axit axetic",
   "name_en": "acetic acid",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 60.052,
   "comp": {
    "C": 2,
@@ -524,6 +541,7 @@
   "name_vi": "axit cacbonic",
   "name_en": "carbonic acid",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 62.024,
   "comp": {
    "H": 2,
@@ -556,6 +574,7 @@
   "name_vi": "natri hiđroxit",
   "name_en": "sodium hydroxide",
   "type": "base",
+  "type_vi": "bazơ",
   "molar": 39.997,
   "comp": {
    "Na": 1,
@@ -588,6 +607,7 @@
   "name_vi": "canxi hiđroxit",
   "name_en": "calcium hydroxide",
   "type": "base",
+  "type_vi": "bazơ",
   "molar": 74.092,
   "comp": {
    "Ca": 1,
@@ -620,6 +640,7 @@
   "name_vi": "kali hiđroxit",
   "name_en": "potassium hydroxide",
   "type": "base",
+  "type_vi": "bazơ",
   "molar": 56.105,
   "comp": {
    "K": 1,
@@ -652,6 +673,7 @@
   "name_vi": "amoniac",
   "name_en": "ammonia",
   "type": "base",
+  "type_vi": "bazơ",
   "molar": 17.031,
   "comp": {
    "N": 1,
@@ -683,6 +705,7 @@
   "name_vi": "natri clorua (muối ăn)",
   "name_en": "sodium chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 58.44,
   "comp": {
    "Na": 1,
@@ -714,6 +737,7 @@
   "name_vi": "bạc nitrat",
   "name_en": "silver nitrate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 169.872,
   "comp": {
    "Ag": 1,
@@ -746,6 +770,7 @@
   "name_vi": "bari clorua",
   "name_en": "barium chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 208.227,
   "comp": {
    "Ba": 1,
@@ -777,6 +802,7 @@
   "name_vi": "natri cacbonat",
   "name_en": "sodium carbonate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 105.988,
   "comp": {
    "Na": 2,
@@ -809,6 +835,7 @@
   "name_vi": "canxi cacbonat (đá vôi)",
   "name_en": "calcium carbonate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 100.086,
   "comp": {
    "Ca": 1,
@@ -841,6 +868,7 @@
   "name_vi": "natri hiđrocacbonat",
   "name_en": "sodium hydrogen carbonate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 84.006,
   "comp": {
    "Na": 1,
@@ -874,6 +902,7 @@
   "name_vi": "đồng(II) sunfat",
   "name_en": "copper(II) sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 159.602,
   "comp": {
    "Cu": 1,
@@ -906,6 +935,7 @@
   "name_vi": "sắt(II) sunfat",
   "name_en": "iron(II) sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 151.901,
   "comp": {
    "Fe": 1,
@@ -938,6 +968,7 @@
   "name_vi": "sắt(III) sunfat",
   "name_en": "iron(III) sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 399.858,
   "comp": {
    "Fe": 2,
@@ -970,6 +1001,7 @@
   "name_vi": "kẽm sunfat",
   "name_en": "zinc sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 161.436,
   "comp": {
    "Zn": 1,
@@ -1002,6 +1034,7 @@
   "name_vi": "magie sunfat",
   "name_en": "magnesium sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 120.361,
   "comp": {
    "Mg": 1,
@@ -1034,6 +1067,7 @@
   "name_vi": "natri sunfat",
   "name_en": "sodium sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 142.036,
   "comp": {
    "Na": 2,
@@ -1066,6 +1100,7 @@
   "name_vi": "kali sunfat",
   "name_en": "potassium sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 174.253,
   "comp": {
    "K": 2,
@@ -1098,6 +1133,7 @@
   "name_vi": "bari sunfat",
   "name_en": "barium sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 233.383,
   "comp": {
    "Ba": 1,
@@ -1130,6 +1166,7 @@
   "name_vi": "bạc clorua",
   "name_en": "silver chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 143.318,
   "comp": {
    "Ag": 1,
@@ -1161,6 +1198,7 @@
   "name_vi": "chì(II) clorua",
   "name_en": "lead(II) chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 278.1,
   "comp": {
    "Pb": 1,
@@ -1192,6 +1230,7 @@
   "name_vi": "đồng(II) clorua",
   "name_en": "copper(II) chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 134.446,
   "comp": {
    "Cu": 1,
@@ -1223,6 +1262,7 @@
   "name_vi": "sắt(II) clorua",
   "name_en": "iron(II) chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 126.745,
   "comp": {
    "Fe": 1,
@@ -1254,6 +1294,7 @@
   "name_vi": "sắt(III) clorua",
   "name_en": "iron(III) chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 162.195,
   "comp": {
    "Fe": 1,
@@ -1285,6 +1326,7 @@
   "name_vi": "natri nitrat",
   "name_en": "sodium nitrate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 84.994,
   "comp": {
    "Na": 1,
@@ -1317,6 +1359,7 @@
   "name_vi": "kali nitrat",
   "name_en": "potassium nitrate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 101.102,
   "comp": {
    "K": 1,
@@ -1349,6 +1392,7 @@
   "name_vi": "canxi nitrat",
   "name_en": "calcium nitrate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 164.086,
   "comp": {
    "Ca": 1,
@@ -1381,6 +1425,7 @@
   "name_vi": "amoni clorua",
   "name_en": "ammonium chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 53.489,
   "comp": {
    "N": 1,
@@ -1413,6 +1458,7 @@
   "name_vi": "magie clorua",
   "name_en": "magnesium chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 95.205,
   "comp": {
    "Mg": 1,
@@ -1444,6 +1490,7 @@
   "name_vi": "nhôm clorua",
   "name_en": "aluminium chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 133.332,
   "comp": {
    "Al": 1,
@@ -1475,6 +1522,7 @@
   "name_vi": "natri sunfua",
   "name_en": "sodium sulfide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 78.04,
   "comp": {
    "Na": 2,
@@ -1506,6 +1554,7 @@
   "name_vi": "sắt(II) sunfua",
   "name_en": "iron(II) sulfide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 87.905,
   "comp": {
    "Fe": 1,
@@ -1537,6 +1586,7 @@
   "name_vi": "đồng(II) sunfua",
   "name_en": "copper(II) sulfide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 95.606,
   "comp": {
    "Cu": 1,
@@ -1568,6 +1618,7 @@
   "name_vi": "kẽm sunfua",
   "name_en": "zinc sulfide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 97.44,
   "comp": {
    "Zn": 1,
@@ -1599,6 +1650,7 @@
   "name_vi": "chì(II) sunfua",
   "name_en": "lead(II) sulfide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 239.26,
   "comp": {
    "Pb": 1,
@@ -1630,6 +1682,7 @@
   "name_vi": "bạc sunfua",
   "name_en": "silver sulfide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 247.796,
   "comp": {
    "Ag": 2,
@@ -1661,6 +1714,7 @@
   "name_vi": "đồng(II) hiđroxit",
   "name_en": "copper(II) hydroxide",
   "type": "base",
+  "type_vi": "bazơ",
   "molar": 97.56,
   "comp": {
    "Cu": 1,
@@ -1693,6 +1747,7 @@
   "name_vi": "sắt(II) hiđroxit",
   "name_en": "iron(II) hydroxide",
   "type": "base",
+  "type_vi": "bazơ",
   "molar": 89.859,
   "comp": {
    "Fe": 1,
@@ -1725,6 +1780,7 @@
   "name_vi": "sắt(III) hiđroxit",
   "name_en": "iron(III) hydroxide",
   "type": "base",
+  "type_vi": "bazơ",
   "molar": 106.866,
   "comp": {
    "Fe": 1,
@@ -1757,6 +1813,7 @@
   "name_vi": "nhôm hiđroxit",
   "name_en": "aluminium hydroxide",
   "type": "base",
+  "type_vi": "bazơ",
   "molar": 78.003,
   "comp": {
    "Al": 1,
@@ -1789,6 +1846,7 @@
   "name_vi": "kẽm hiđroxit",
   "name_en": "zinc hydroxide",
   "type": "base",
+  "type_vi": "bazơ",
   "molar": 99.394,
   "comp": {
    "Zn": 1,
@@ -1821,6 +1879,7 @@
   "name_vi": "magie hiđroxit",
   "name_en": "magnesium hydroxide",
   "type": "base",
+  "type_vi": "bazơ",
   "molar": 58.319,
   "comp": {
    "Mg": 1,
@@ -1853,6 +1912,7 @@
   "name_vi": "canxi oxit (vôi sống)",
   "name_en": "calcium oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 56.077,
   "comp": {
    "Ca": 1,
@@ -1884,6 +1944,7 @@
   "name_vi": "sắt(III) oxit",
   "name_en": "iron(III) oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 159.687,
   "comp": {
    "Fe": 2,
@@ -1915,6 +1976,7 @@
   "name_vi": "sắt(II) oxit",
   "name_en": "iron(II) oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 71.844,
   "comp": {
    "Fe": 1,
@@ -1946,6 +2008,7 @@
   "name_vi": "oxit sắt từ",
   "name_en": "iron(II,III) oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 231.531,
   "comp": {
    "Fe": 3,
@@ -1977,6 +2040,7 @@
   "name_vi": "đồng(II) oxit",
   "name_en": "copper(II) oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 79.545,
   "comp": {
    "Cu": 1,
@@ -2008,6 +2072,7 @@
   "name_vi": "kẽm oxit",
   "name_en": "zinc oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 81.379,
   "comp": {
    "Zn": 1,
@@ -2039,6 +2104,7 @@
   "name_vi": "nhôm oxit",
   "name_en": "aluminium oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 101.96,
   "comp": {
    "Al": 2,
@@ -2070,6 +2136,7 @@
   "name_vi": "lưu huỳnh trioxit",
   "name_en": "sulfur trioxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 80.057,
   "comp": {
    "S": 1,
@@ -2101,6 +2168,7 @@
   "name_vi": "nitơ",
   "name_en": "nitrogen",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 28.014,
   "comp": {
    "N": 2
@@ -2131,6 +2199,7 @@
   "name_vi": "cacbon monoxit",
   "name_en": "carbon monoxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 28.01,
   "comp": {
    "C": 1,
@@ -2162,6 +2231,7 @@
   "name_vi": "nitơ đioxit",
   "name_en": "nitrogen dioxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 46.005,
   "comp": {
    "N": 1,
@@ -2193,6 +2263,7 @@
   "name_vi": "metan",
   "name_en": "methane",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 16.043,
   "comp": {
    "C": 1,
@@ -2224,6 +2295,7 @@
   "name_vi": "etanol (rượu etylic)",
   "name_en": "ethanol",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 46.069,
   "comp": {
    "C": 2,
@@ -2256,6 +2328,7 @@
   "name_vi": "glucozơ",
   "name_en": "glucose",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 180.156,
   "comp": {
    "C": 6,
@@ -2288,6 +2361,7 @@
   "name_vi": "kali pemanganat (thuốc tím)",
   "name_en": "potassium permanganate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 158.032,
   "comp": {
    "K": 1,
@@ -2320,6 +2394,7 @@
   "name_vi": "kali đicromat",
   "name_en": "potassium dichromate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 294.182,
   "comp": {
    "K": 2,
@@ -2352,6 +2427,7 @@
   "name_vi": "hiđro peroxit",
   "name_en": "hydrogen peroxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 34.014,
   "comp": {
    "H": 2,
@@ -2383,6 +2459,7 @@
   "name_vi": "natri oxit",
   "name_en": "sodium oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 61.979,
   "comp": {
    "Na": 2,
@@ -2414,6 +2491,7 @@
   "name_vi": "bari hiđroxit",
   "name_en": "barium hydroxide",
   "type": "base",
+  "type_vi": "bazơ",
   "molar": 171.341,
   "comp": {
    "Ba": 1,
@@ -2446,6 +2524,7 @@
   "name_vi": "chì(II) nitrat",
   "name_en": "lead(II) nitrate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 331.208,
   "comp": {
    "Pb": 1,
@@ -2478,6 +2557,7 @@
   "name_vi": "natri photphat",
   "name_en": "sodium phosphate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 163.939,
   "comp": {
    "Na": 3,
@@ -2510,6 +2590,7 @@
   "name_vi": "canxi photphat",
   "name_en": "calcium phosphate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 310.174,
   "comp": {
    "Ca": 3,
@@ -2542,6 +2623,7 @@
   "name_vi": "bạc oxit",
   "name_en": "silver oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 231.735,
   "comp": {
    "Ag": 2,
@@ -2573,6 +2655,7 @@
   "name_vi": "mangan đioxit",
   "name_en": "manganese dioxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 86.936,
   "comp": {
    "Mn": 1,
@@ -2604,6 +2687,7 @@
   "name_vi": "silic đioxit (cát thạch anh)",
   "name_en": "silicon dioxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 60.083,
   "comp": {
    "Si": 1,
@@ -2635,6 +2719,7 @@
   "name_vi": "clo",
   "name_en": "chlorine",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 70.9,
   "comp": {
    "Cl": 2
@@ -2665,6 +2750,7 @@
   "name_vi": "brom",
   "name_en": "bromine",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 159.808,
   "comp": {
    "Br": 2
@@ -2695,6 +2781,7 @@
   "name_vi": "iốt",
   "name_en": "iodine",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 253.809,
   "comp": {
    "I": 2
@@ -2725,6 +2812,7 @@
   "name_vi": "lưu huỳnh",
   "name_en": "sulfur",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 32.06,
   "comp": {
    "S": 1
@@ -2755,6 +2843,7 @@
   "name_vi": "photpho",
   "name_en": "phosphorus",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 30.974,
   "comp": {
    "P": 1
@@ -2785,6 +2874,7 @@
   "name_vi": "cacbon",
   "name_en": "carbon",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 12.011,
   "comp": {
    "C": 1
@@ -2815,6 +2905,7 @@
   "name_vi": "kẽm clorua",
   "name_en": "zinc chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 136.28,
   "comp": {
    "Zn": 1,
@@ -2846,6 +2937,7 @@
   "name_vi": "kali clorua",
   "name_en": "potassium chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 74.548,
   "comp": {
    "K": 1,
@@ -2877,6 +2969,7 @@
   "name_vi": "mangan(II) clorua",
   "name_en": "manganese(II) chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 125.838,
   "comp": {
    "Mn": 1,
@@ -2908,6 +3001,7 @@
   "name_vi": "crom(III) clorua",
   "name_en": "chromium(III) chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 158.346,
   "comp": {
    "Cr": 1,
@@ -2939,6 +3033,7 @@
   "name_vi": "đồng(II) nitrat",
   "name_en": "copper(II) nitrate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 187.554,
   "comp": {
    "Cu": 1,
@@ -2971,6 +3066,7 @@
   "name_vi": "clometan",
   "name_en": "chloromethane",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 50.485,
   "comp": {
    "C": 1,
@@ -3003,6 +3099,7 @@
   "name_vi": "axit sunfurơ",
   "name_en": "sulfurous acid",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 82.073,
   "comp": {
    "H": 2,
@@ -3035,6 +3132,7 @@
   "name_vi": "pirit (sắt đisunfua)",
   "name_en": "iron pyrite",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 119.965,
   "comp": {
    "Fe": 1,
@@ -3066,6 +3164,7 @@
   "name_vi": "canxi clorua",
   "name_en": "calcium chloride",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 110.98,
   "comp": {
    "Ca": 1,
@@ -3097,6 +3196,7 @@
   "name_vi": "kali clorat",
   "name_en": "potassium chlorate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 122.55,
   "comp": {
    "K": 1,
@@ -3129,6 +3229,7 @@
   "name_vi": "kali manganat",
   "name_en": "potassium manganate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 197.13,
   "comp": {
    "K": 2,
@@ -3161,6 +3262,7 @@
   "name_vi": "bari nitrat",
   "name_en": "barium nitrate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 261.33,
   "comp": {
    "Ba": 1,
@@ -3193,6 +3295,7 @@
   "name_vi": "canxi sunfat",
   "name_en": "calcium sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 136.13,
   "comp": {
    "Ca": 1,
@@ -3225,6 +3328,7 @@
   "name_vi": "sắt(III) nitrat",
   "name_en": "iron(III) nitrate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 241.86,
   "comp": {
    "Fe": 1,
@@ -3257,6 +3361,7 @@
   "name_vi": "sắt(II) nitrat",
   "name_en": "iron(II) nitrate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 179.85,
   "comp": {
    "Fe": 1,
@@ -3289,6 +3394,7 @@
   "name_vi": "natri sunfit",
   "name_en": "sodium sulfite",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 126.04,
   "comp": {
    "Na": 2,
@@ -3321,6 +3427,7 @@
   "name_vi": "natri hiđrosunfat",
   "name_en": "sodium bisulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 120.05,
   "comp": {
    "Na": 1,
@@ -3354,6 +3461,7 @@
   "name_vi": "natri hiđrosunfit",
   "name_en": "sodium bisulfite",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 104.05,
   "comp": {
    "Na": 1,
@@ -3387,6 +3495,7 @@
   "name_vi": "kali cacbonat",
   "name_en": "potassium carbonate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 138.2,
   "comp": {
    "K": 2,
@@ -3419,6 +3528,7 @@
   "name_vi": "kali hiđrocacbonat",
   "name_en": "potassium bicarbonate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 100.11,
   "comp": {
    "K": 1,
@@ -3452,6 +3562,7 @@
   "name_vi": "magie cacbonat",
   "name_en": "magnesium carbonate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 84.31,
   "comp": {
    "Mg": 1,
@@ -3484,6 +3595,7 @@
   "name_vi": "bari cacbonat",
   "name_en": "barium carbonate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 197.34,
   "comp": {
    "Ba": 1,
@@ -3516,6 +3628,7 @@
   "name_vi": "natri silicat",
   "name_en": "sodium silicate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 122.06,
   "comp": {
    "Na": 2,
@@ -3548,6 +3661,7 @@
   "name_vi": "amoni nitrat",
   "name_en": "ammonium nitrate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 80.04,
   "comp": {
    "N": 2,
@@ -3580,6 +3694,7 @@
   "name_vi": "amoni sunfat",
   "name_en": "ammonium sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 132.13,
   "comp": {
    "N": 2,
@@ -3613,6 +3728,7 @@
   "name_vi": "amoni hiđrocacbonat",
   "name_en": "ammonium bicarbonate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 79.05,
   "comp": {
    "N": 1,
@@ -3646,6 +3762,7 @@
   "name_vi": "magie oxit",
   "name_en": "magnesium oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 40.3,
   "comp": {
    "Mg": 1,
@@ -3677,6 +3794,7 @@
   "name_vi": "kali oxit",
   "name_en": "potassium oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 94.2,
   "comp": {
    "K": 2,
@@ -3708,6 +3826,7 @@
   "name_vi": "điphotpho pentaoxit",
   "name_en": "phosphorus pentoxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 141.94,
   "comp": {
    "P": 2,
@@ -3739,6 +3858,7 @@
   "name_vi": "nitơ monoxit",
   "name_en": "nitric oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 30.01,
   "comp": {
    "N": 1,
@@ -3770,6 +3890,7 @@
   "name_vi": "đinitơ monoxit",
   "name_en": "nitrous oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 44.01,
   "comp": {
    "N": 2,
@@ -3801,6 +3922,7 @@
   "name_vi": "axit bromhiđric",
   "name_en": "hydrobromic acid",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 80.91,
   "comp": {
    "H": 1,
@@ -3832,6 +3954,7 @@
   "name_vi": "axit iothiđric",
   "name_en": "hydroiodic acid",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 127.91,
   "comp": {
    "H": 1,
@@ -3863,6 +3986,7 @@
   "name_vi": "axit photphoric",
   "name_en": "phosphoric acid",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 97.99,
   "comp": {
    "H": 3,
@@ -3895,6 +4019,7 @@
   "name_vi": "hiđro sunfua",
   "name_en": "hydrogen sulfide",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 34.08,
   "comp": {
    "H": 2,
@@ -3926,6 +4051,7 @@
   "name_vi": "axit flohiđric",
   "name_en": "hydrofluoric acid",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 20.01,
   "comp": {
    "H": 1,
@@ -3957,6 +4083,7 @@
   "name_vi": "metanol",
   "name_en": "methanol",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 32.04,
   "comp": {
    "C": 1,
@@ -3989,6 +4116,7 @@
   "name_vi": "axetilen",
   "name_en": "acetylene",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 26.04,
   "comp": {
    "C": 2,
@@ -4020,6 +4148,7 @@
   "name_vi": "etilen",
   "name_en": "ethylene",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 28.05,
   "comp": {
    "C": 2,
@@ -4051,6 +4180,7 @@
   "name_vi": "etan",
   "name_en": "ethane",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 30.07,
   "comp": {
    "C": 2,
@@ -4082,6 +4212,7 @@
   "name_vi": "benzen",
   "name_en": "benzene",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 78.11,
   "comp": {
    "C": 6,
@@ -4113,6 +4244,7 @@
   "name_vi": "axetanđehit",
   "name_en": "acetaldehyde",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 44.05,
   "comp": {
    "C": 2,
@@ -4145,6 +4277,7 @@
   "name_vi": "axit fomic",
   "name_en": "formic acid",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 46.02,
   "comp": {
    "C": 1,
@@ -4177,6 +4310,7 @@
   "name_vi": "saccarozơ",
   "name_en": "sucrose",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 342.3,
   "comp": {
    "C": 12,
@@ -4209,6 +4343,7 @@
   "name_vi": "natri axetat",
   "name_en": "sodium acetate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 82.03,
   "comp": {
    "C": 2,
@@ -4242,6 +4377,7 @@
   "name_vi": "etyl axetat",
   "name_en": "ethyl acetate",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 88.11,
   "comp": {
    "C": 4,
@@ -4274,6 +4410,7 @@
   "name_vi": "canxi cacbua",
   "name_en": "calcium carbide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 64.1,
   "comp": {
    "Ca": 1,
@@ -4305,6 +4442,7 @@
   "name_vi": "natri peroxit",
   "name_en": "sodium peroxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 77.98,
   "comp": {
    "Na": 2,
@@ -4336,6 +4474,7 @@
   "name_vi": "bari oxit",
   "name_en": "barium oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 153.33,
   "comp": {
    "Ba": 1,
@@ -4367,6 +4506,7 @@
   "name_vi": "đồng(I) oxit",
   "name_en": "copper(I) oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 143.09,
   "comp": {
    "Cu": 2,
@@ -4398,6 +4538,7 @@
   "name_vi": "chì(II) oxit",
   "name_en": "lead(II) oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 223.2,
   "comp": {
    "Pb": 1,
@@ -4429,6 +4570,7 @@
   "name_vi": "ozon",
   "name_en": "ozone",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 48.0,
   "comp": {
    "O": 3
@@ -4459,6 +4601,7 @@
   "name_vi": "natri aluminat",
   "name_en": "sodium aluminate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 81.97,
   "comp": {
    "Na": 1,
@@ -4491,6 +4634,7 @@
   "name_vi": "bạc sunfat",
   "name_en": "silver sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 311.79,
   "comp": {
    "Ag": 2,
@@ -4523,6 +4667,7 @@
   "name_vi": "kali sunfua",
   "name_en": "potassium sulfide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 110.26,
   "comp": {
    "K": 2,
@@ -4554,6 +4699,7 @@
   "name_vi": "natri bromua",
   "name_en": "sodium bromide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 102.89,
   "comp": {
    "Na": 1,
@@ -4585,6 +4731,7 @@
   "name_vi": "natri iođua",
   "name_en": "sodium iodide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 149.89,
   "comp": {
    "Na": 1,
@@ -4616,6 +4763,7 @@
   "name_vi": "canxi hiđrocacbonat",
   "name_en": "calcium hydrogen carbonate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 162.11,
   "comp": {
    "Ca": 1,
@@ -4649,6 +4797,7 @@
   "name_vi": "nhôm sunfat",
   "name_en": "aluminium sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 342.13,
   "comp": {
    "Al": 2,
@@ -4681,6 +4830,7 @@
   "name_vi": "axit nitrơ",
   "name_en": "nitrous acid",
   "type": "acid",
+  "type_vi": "axit",
   "molar": 47.01,
   "comp": {
    "H": 1,
@@ -4713,6 +4863,7 @@
   "name_vi": "đinitơ pentaoxit",
   "name_en": "dinitrogen pentoxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 108.01,
   "comp": {
    "N": 2,
@@ -4744,6 +4895,7 @@
   "name_vi": "crom(III) oxit",
   "name_en": "chromium(III) oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 151.99,
   "comp": {
    "Cr": 2,
@@ -4775,6 +4927,7 @@
   "name_vi": "vanadi(V) oxit",
   "name_en": "vanadium(V) oxide",
   "type": "oxide",
+  "type_vi": "oxit",
   "molar": 181.88,
   "comp": {
    "V": 2,
@@ -4806,6 +4959,7 @@
   "name_vi": "platin",
   "name_en": "platinum",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 195.08,
   "comp": {
    "Pt": 1
@@ -4836,6 +4990,7 @@
   "name_vi": "niken",
   "name_en": "nickel",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 58.69,
   "comp": {
    "Ni": 1
@@ -4866,6 +5021,7 @@
   "name_vi": "thiếc",
   "name_en": "tin",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 118.71,
   "comp": {
    "Sn": 1
@@ -4896,6 +5052,7 @@
   "name_vi": "thuỷ ngân",
   "name_en": "mercury",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 200.59,
   "comp": {
    "Hg": 1
@@ -4926,6 +5083,7 @@
   "name_vi": "chì",
   "name_en": "lead",
   "type": "element",
+  "type_vi": "đơn chất",
   "molar": 207.2,
   "comp": {
    "Pb": 1
@@ -4956,6 +5114,7 @@
   "name_vi": "kali iođua",
   "name_en": "potassium iodide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 166.0,
   "comp": {
    "K": 1,
@@ -4987,6 +5146,7 @@
   "name_vi": "chì(II) iođua",
   "name_en": "lead(II) iodide",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 461.01,
   "comp": {
    "Pb": 1,
@@ -5018,6 +5178,7 @@
   "name_vi": "mangan(II) sunfat",
   "name_en": "manganese(II) sulfate",
   "type": "salt",
+  "type_vi": "muối",
   "molar": 150.99,
   "comp": {
    "Mn": 1,
@@ -5050,6 +5211,7 @@
   "name_vi": "1,2-đibrometan",
   "name_en": "1,2-dibromoethane",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 187.86,
   "comp": {
    "C": 2,
@@ -5082,6 +5244,7 @@
   "name_vi": "tetrabrometan",
   "name_en": "tetrabromoethane",
   "type": "organic",
+  "type_vi": "hữu cơ",
   "molar": 345.65,
   "comp": {
    "C": 2,
