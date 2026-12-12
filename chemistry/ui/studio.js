@@ -50,7 +50,7 @@ vi:{
   "scope reactions":"Phạm vi phản ứng: {R} mục đã kiểm chứng, gồm {B} phản ứng cân bằng được và {N} trường hợp không xảy ra. Dùng Reaction Studio để cân bằng các phương trình khác.",
   "no reaction":"Phản ứng không xảy ra.","no reaction short":"không xảy ra",
   "stepwise":"Giải thích từng bước","only result":"Chỉ kết quả","ion spectator tip":"Ion khán giả bị loại khỏi phương trình rút gọn.",
-  "valence note ei":"Electron hoá trị từ cấu hình lớp ngoài cùng của nguyên tử trung hoà.",
+  "valence electrons":"e⁻ hoá trị","valence note ei":"Electron hoá trị từ cấu hình lớp ngoài cùng của nguyên tử trung hoà.",
   "results found":"kết quả",
   "all conditions":"Mọi điều kiện","heated / burned":"Đun nóng / đốt","room temperature":"Nhiệt độ thường","dilute acid":"Axit loãng","concentrated acid":"Axit đặc","cold concentrated acid (passivation)":"Axit đặc nguội (thụ động)","no reaction":"Không xảy ra","passivated (conditional)":"Có điều kiện (thụ động)","caution gas vs evaporation":"Khí thoát ra do phản ứng hoá học này, không phải sự bay hơi của dung môi. Trang không đánh dấu bay hơi khi không có dữ liệu hay điều kiện vật lý tương ứng.",
   "physical properties":"Tính chất vật lí","chemical properties":"Tính chất hoá học","element type":"Đơn chất","compound type":"Hợp chất","density note":"Khối lượng riêng và điểm nóng chảy/ sôi: xem Wikipedia/PubChem ở liên kết dưới đây (trang này không ghi số chưa kiểm chứng).","use in lab":"Ứng dụng thường gặp","state label":"Trạng thái ở điều kiện thường","click a cell":"Bấm vào một ô nguyên tố để xem chi tiết."
@@ -82,7 +82,7 @@ en:{
   "scope reactions":"Reaction scope: {R} verified entries: {B} balanced reactions that pass atom conservation, plus {N} reactions that do not occur. Use Reaction Studio to balance other equations.",
   "no reaction":"This reaction does not occur.","no reaction short":"no reaction",
   "stepwise":"Step-by-step","only result":"Result only","ion spectator tip":"Spectator ions are removed from the net equation.",
-  "valence note ei":"Valence electrons from the outermost shell of the neutral atom.",
+  "valence electrons":"Valence electrons","valence note ei":"Valence electrons from the outermost shell of the neutral atom.",
   "results found":"results",
   "all conditions":"All conditions","heated / burned":"Heated / burned","room temperature":"Room temperature","dilute acid":"Dilute acid","concentrated acid":"Concentrated acid","cold concentrated acid (passivation)":"Cold concentrated acid (passivation)","no reaction":"No reaction","passivated (conditional)":"Conditional (passivated)","caution gas vs evaporation":"Gas evolved by this chemical reaction, not solvent evaporation. The page does not mark evaporation without matching data or physical conditions.",
   "physical properties":"Physical properties","chemical properties":"Chemical properties","element type":"Element (single substance)","compound type":"Compound","density note":"Density and melting/boiling points: see the Wikipedia/PubChem links below (this page does not print unverified numbers).","use in lab":"Common uses","state label":"State at room conditions","click a cell":"Click an element cell to see its details."
@@ -114,7 +114,7 @@ fr:{
   "scope reactions":"Portée des réactions : {R} entrées vérifiées, dont {B} réactions équilibrées et {N} réactions qui n'ont pas lieu. Utilisez Reaction Studio pour d'autres équations.",
   "no reaction":"Cette réaction n'a pas lieu.","no reaction short":"pas de réaction",
   "stepwise":"Étape par étape","only result":"Résultat seul","ion spectator tip":"Les ions spectateurs sont retirés de l'équation nette.",
-  "valence note ei":"Électrons de valence de la couche externe de l'atome neutre.",
+  "valence electrons":"Électrons de valence","valence note ei":"Électrons de valence de la couche externe de l'atome neutre.",
   "results found":"résultats",
   "all conditions":"Toutes les conditions","heated / burned":"Chauffé / brûlé","room temperature":"Température ambiante","dilute acid":"Acide dilué","concentrated acid":"Acide concentré","cold concentrated acid (passivation)":"Acide concentré froid (passivation)","no reaction":"Pas de réaction","passivated (conditional)":"Conditionnel (passivation)","caution gas vs evaporation":"Gaz dégagé par cette réaction chimique, pas une évaporation du solvant. La page ne signale pas d'évaporation sans données ni conditions physiques correspondantes.",
   "physical properties":"Propriétés physiques","chemical properties":"Propriétés chimiques","element type":"Corps simple","compound type":"Composé","density note":"Densité et points de fusion/ébullition : voir les liens Wikipédia/PubChem ci-dessous (cette page n'affiche pas de chiffres non vérifiés).","use in lab":"Usages courants","state label":"État aux conditions ambiantes","click a cell":"Cliquez sur une case pour voir le détail."
@@ -146,7 +146,7 @@ ru:{
   "scope reactions":"Охват реакций: {R} проверенных записей, включая {B} сбалансированных реакций и {N} случаев, когда реакция не идёт. Используйте Reaction Studio для других уравнений.",
   "no reaction":"Реакция не идёт.","no reaction short":"реакция не идёт",
   "stepwise":"Пошагово","only result":"Только результат","ion spectator tip":"Ионы-зрители удалены из сокращённого уравнения.",
-  "valence note ei":"Валентные электроны внешней оболочки нейтрального атома.",
+  "valence electrons":"Валентные электроны","valence note ei":"Валентные электроны внешней оболочки нейтрального атома.",
   "results found":"результатов",
   "all conditions":"Все условия","heated / burned":"Нагревание / горение","room temperature":"Комнатная температура","dilute acid":"Разбавленная кислота","concentrated acid":"Концентрированная кислота","cold concentrated acid (passivation)":"Холодная концентрированная кислота (пассивация)","no reaction":"Без реакции","passivated (conditional)":"Условно (пассивация)","caution gas vs evaporation":"Газ выделяется в результате этой химической реакции, а не испарения растворителя. Страница не отмечает испарение без соответствующих данных или физических условий.",
   "physical properties":"Физические свойства","chemical properties":"Химические свойства","element type":"Простое вещество","compound type":"Соединение","density note":"Плотность и температуры плавления/кипения: см. ссылки на Википедию/PubChem ниже (эта страница не печатает непроверенные числа).","use in lab":"Обычное применение","state label":"Состояние при обычных условиях","click a cell":"Нажмите на ячейку элемента, чтобы увидеть подробности."
@@ -745,13 +745,14 @@ function rowHtml(k,v){ return "<dt>"+esc(k)+"</dt><dd>"+v+"</dd>"; }
 function condTextOf(r){ if(!r) return ""; var ct=r.condText; if(ct){ var v=ct[lang()]||ct.vi||ct.en; if(v) return v; } return r.cond||""; }
 function phenTextOf(r){ if(!r) return ""; if(lang()==="vi") return r.phenomenon||""; return r.phenomenon_en||r.phenomenon||""; }
 function stateLabel(st){ var m={s:["(r)","(s)","(solide)","(тв.)"],l:["(lỏng)","(l)","(liquide)","(ж.)"],g:["(khí)","(g)","(gazeux)","(г.)"],aq:["(dung dịch)","(aq)","(aqueux)","(р-р)"]}; var a=m[st]; if(!a) return ""; var i={vi:0,en:1,fr:2,ru:3}[lang()]||0; return a[i]; }
-function propOf(o,base){ if(!o) return ""; var lg=lang(); if(lg==="vi") return o[base+"_vi"]||o[base]||""; return o[base+"_"+lg]||o[base]||""; }
+function propOf(o,base){ if(!o) return ""; var lg=lang(); if(lg==="vi") return o[base+"_vi"]||o[base]||""; return o[base+"_"+lg]||""; }
 function fieldOf(o,base){ return propOf(o,base); }
 function openElement(e){
   var nmVi=e.name_vi, nmEn=e.name_en;
   var shells=(e.shells||[]).join(", ");
   var valence=e.shells&&e.shells.length?e.shells[e.shells.length-1]:"—";
   var stateMap={g:"(g)",l:"(l)",s:"(s)",unknown:"?"};
+  var stateTxt=(e.phase==="unknown"||!e.phase)?"— "+esc(tr("even if unknown")):((stateLabel(e.phase)?esc(stateLabel(e.phase)):(stateMap[e.phase]||e.phase)));
   var oxList=(e.ox&&e.ox.length)?e.ox.map(E.fmtOx).join(", "):"—";
   var comp=CHEM.compByFormula[e.sym];
   var reacts=CHEM.reactions.filter(function(r){ return r.lhs.concat(r.rhs).some(function(f){ return f.replace(/\((s|l|g|aq)\)$/,"")===e.sym; }); });
@@ -770,11 +771,11 @@ function openElement(e){
     rowHtml(tr("atomic number"), e.z)+rowHtml(tr("relative atomic mass"), e.mass)+
     rowHtml(tr("protons"), e.z)+rowHtml(tr("electron config"), esc(e.econf||"—"))+
     rowHtml(tr("electron shells"), esc(shells||"—"))+
-    rowHtml(tr("group"), e.group||"—")+rowHtml(tr("period"), e.period||"—")+rowHtml(tr("block"), e.block||"—")+
+    rowHtml(tr("group"), e.group||"—")+rowHtml(tr("period"), e.period||"—")+rowHtml(tr("block"), e.block?(e.block+"-"+tr("block")):"—")+
     rowHtml(tr("pauling electronegativity"), e.en!=null?e.en.toFixed(2):"—")+
     rowHtml(tr("common oxidation states"), oxList)+
-    rowHtml(tr("state label"), (stateMap[e.phase]||e.phase)+" "+esc(stateLabel(e.phase)))+
-    rowHtml("e⁻ hoá trị", valence+ " — "+esc(tr("valence note ei")))+
+    rowHtml(tr("state label"), stateTxt)+
+    rowHtml(tr("valence electrons"), valence+ " — "+esc(tr("valence note ei")))+
     rowHtml(tr("physical properties"), physTxt)+
     rowHtml(tr("chemical properties"), chemTxt)+
     rowHtml(tr("typical reactions"), reactHtml)+
@@ -806,7 +807,7 @@ function openCompound(c){
   var html="<h2 id=\"spTitle\">"+esc((lang()==="vi"?nmVi:nmEn)||nmVi||nmEn)+"</h2>"+
     '<div class="formula">'+fmtF(c.formula)+"</div><dl>"+
     rowHtml(tr("name (VI)"), esc(nmVi||"—"))+rowHtml(tr("name (EN)"), esc(nmEn||"—"))+
-    rowHtml(tr("formula"), fmtF(c.formula)+((c.phase&&c.phase!=="unknown")?" ("+c.phase+")":""))+
+    rowHtml(tr("formula"), fmtF(c.formula)+((c.phase&&c.phase!=="unknown")?" "+esc(stateLabel(c.phase)||("("+c.phase+")")):""))+
     rowHtml(tr("molar mass"), c.molar?E.fmtNum(c.molar)+" g/mol":"—")+
     rowHtml(tr("composition"), comp)+rowHtml(tr("atom ratio"), comp)+
     rowHtml(tr("solubility"), esc(fieldOf(c,"solubility")||"—"))+rowHtml(tr("colour"), esc(fieldOf(c,"color")||"—"))+
