@@ -40,7 +40,7 @@ vi:{
   "pauling electronegativity":"Độ âm điện Pauling","common oxidation states":"Số oxi hóa phổ biến","state at STP":"Trạng thái ở điều kiện chuẩn",
   "category":"Phân loại","protons":"Proton","even if unknown":"Không xác định được","molar mass":"Khối lượng mol (g/mol)",
   "composition":"Thành phần","atom ratio":"Tỉ lệ nguyên tử","solubility":"Tính tan","colour":"Màu sắc","formula":"Công thức",
-  "name (VI)":"Tên tiếng Việt","name (EN)":"Tên tiếng Anh","type":"Loại","typical reactions":"Phản ứng tiêu biểu trong thư viện",
+    "name (VI)":"Tên tiếng Việt","name (EN)":"Tên tiếng Anh","name (FR)":"Tên tiếng Pháp","name (RU)":"Tên tiếng Nga","type":"Loại","typical reactions":"Phản ứng tiêu biểu trong thư viện",
   "viewer note":"Mô hình hạt minh họa: số hạt hiển thị được rút gọn, không phải tỉ lệ vi mô thật.",
   "badge precipitate in solution":"(ở dạng kết tủa trong dung dịch)","phase note":"Trạng thái suy ra từ dữ liệu chất và ngữ cảnh dung dịch; khi bạn ghi rõ (s)/(l)/(g)/(aq), hệ thống dùng đúng trạng thái bạn ghi.",
   "net ionic":"Phương trình ion rút gọn","no net ionic":"Không áp dụng: phản ứng không có ion rút gọn rõ ràng trong dữ liệu.",
@@ -72,7 +72,7 @@ en:{
   "pauling electronegativity":"Pauling electronegativity","common oxidation states":"Common oxidation states","state at STP":"State at standard conditions",
   "category":"Category","protons":"Protons","even if unknown":"Not determined","molar mass":"Molar mass (g/mol)",
   "composition":"Composition","atom ratio":"Atom ratio","solubility":"Solubility","colour":"Colour","formula":"Formula",
-  "name (VI)":"Vietnamese name","name (EN)":"English name","type":"Type","typical reactions":"Typical reactions in the library",
+    "name (VI)":"Vietnamese name","name (EN)":"English name","name (FR)":"French name","name (RU)":"Russian name","type":"Type","typical reactions":"Typical reactions in the library",
   "viewer note":"Illustrative particle model: displayed particle counts are reduced and are not a literal microscopic ratio.",
   "badge precipitate in solution":"(as a precipitate in solution)","phase note":"States are inferred from substance data and solution context; states you write yourself, such as (s), (l), (g) or (aq), are used as written.",
   "net ionic":"Net ionic equation","no net ionic":"Not applicable: no clear net ionic equation in the data for this reaction.",
@@ -104,7 +104,7 @@ fr:{
   "pauling electronegativity":"Électronégativité de Pauling","common oxidation states":"Nombres d'oxydation courants","state at STP":"État dans les conditions normales",
   "category":"Catégorie","protons":"Protons","even if unknown":"Non déterminé","molar mass":"Masse molaire (g/mol)",
   "composition":"Composition","atom ratio":"Rapport atomique","solubility":"Solubilité","colour":"Couleur","formula":"Formule",
-  "name (VI)":"Nom vietnamien","name (EN)":"Nom anglais","type":"Type","typical reactions":"Réactions typiques de la bibliothèque",
+    "name (VI)":"Nom vietnamien","name (EN)":"Nom anglais","name (FR)":"Nom français","name (RU)":"Nom russe","type":"Type","typical reactions":"Réactions typiques de la bibliothèque",
   "viewer note":"Modèle particulaire illustratif : les nombres affichés sont réduits, ce ne sont pas les proportions microscopiques réelles.",
   "badge precipitate in solution":"(sous forme de précipité en solution)","phase note":"Les états sont déduits des données et du contexte de solution ; les états que vous écrivez, comme (s), (l), (g) ou (aq), sont utilisés tels quels.",
   "net ionic":"Équation ionique nette","no net ionic":"Non applicable : pas d'équation ionique nette claire dans les données pour cette réaction.",
@@ -136,7 +136,7 @@ ru:{
   "pauling electronegativity":"Электроотрицательность по Полингу","common oxidation states":"Обычные степени окисления","state at STP":"Состояние при стандартных условиях",
   "category":"Категория","protons":"Протоны","even if unknown":"Не определено","molar mass":"Молярная масса (г/моль)",
   "composition":"Состав","atom ratio":"Атомное соотношение","solubility":"Растворимость","colour":"Цвет","formula":"Формула",
-  "name (VI)":"Вьетнамское название","name (EN)":"Английское название","type":"Тип","typical reactions":"Типичные реакции в подборке",
+    "name (VI)":"Вьетнамское название","name (EN)":"Английское название","name (FR)":"Французское название","name (RU)":"Русское название","type":"Тип","typical reactions":"Типичные реакции в подборке",
   "viewer note":"Иллюстративная частичная модель: отображаемые количества сокращены и не являются буквальным микроскопическим соотношением.",
   "badge precipitate in solution":"(в виде осадка в растворе)","phase note":"Состояния выводятся из данных о веществах и контекста раствора; состояния, записанные вами, например (s), (l), (g) или (aq), используются как записано.",
   "net ionic":"Сокращённое ионное уравнение","no net ionic":"Неприменимо: в данных нет ясного сокращённого ионного уравнения для этой реакции.",
@@ -584,7 +584,7 @@ function buildPeriodic(){
       var cell=document.createElement("button"); cell.type="button"; cell.className="pt-cell"; cell.style.gridColumn=col; cell.style.gridRow=row;
       if(found){
         cell.classList.add(catClass(found.cat)); cell.dataset.sym=found.sym; cell.setAttribute("role","gridcell");
-        cell.setAttribute("aria-label", found.sym+" "+(lang()==="vi"?found.name_vi:found.name_en));
+        cell.setAttribute("aria-label", found.sym+" "+elemName(found));
         cell.innerHTML='<span class="z">'+found.z+'</span><span class="s">'+found.sym+"</span>";
         (function(el0, cell0){
           cell0.addEventListener("click", function(){ openElement(el0); });
@@ -607,7 +607,7 @@ var tipEl=null;
 function showTip(e, anchor){
   hideTip();
   tipEl=document.createElement("div"); tipEl.className="pt-tip";
-  var nm=lang()==="vi"?e.name_vi:e.name_en;
+  var nm=elemName(e);
   tipEl.innerHTML="<strong>"+esc(e.sym)+"</strong> "+esc(nm)+"<br>"+e.z+" · "+e.mass+(e.en!=null?" · EN "+e.en.toFixed(2):"")+"<br>"+esc(e.econf||"");
   document.body.appendChild(tipEl);
   var r=anchor.getBoundingClientRect();
@@ -621,7 +621,7 @@ function filterPeriodic(){
   document.querySelectorAll(".pt-cell[data-sym]").forEach(function(cell){
     var e=CHEM.elemBySym[cell.dataset.sym];
     var matchCat=(f==="all"||e.cat===f);
-    var matchQ=!q||e.sym.toLowerCase()===q||(e.name_vi||"").toLowerCase().indexOf(q)>=0||(e.name_en||"").toLowerCase().indexOf(q)>=0;
+    var matchQ=!q||e.sym.toLowerCase()===q||(e.name_vi||"").toLowerCase().indexOf(q)>=0||(e.name_en||"").toLowerCase().indexOf(q)>=0||(e.name_fr||"").toLowerCase().indexOf(q)>=0||(e.name_ru||"").toLowerCase().indexOf(q)>=0;
     cell.classList.toggle("is-dim", !(matchCat&&matchQ));
     cell.style.pointerEvents=(matchCat&&matchQ)?"":"none";
   });
@@ -747,8 +747,9 @@ function phenTextOf(r){ if(!r) return ""; if(lang()==="vi") return r.phenomenon|
 function stateLabel(st){ var m={s:["(r)","(s)","(solide)","(тв.)"],l:["(lỏng)","(l)","(liquide)","(ж.)"],g:["(khí)","(g)","(gazeux)","(г.)"],aq:["(dung dịch)","(aq)","(aqueux)","(р-р)"]}; var a=m[st]; if(!a) return ""; var i={vi:0,en:1,fr:2,ru:3}[lang()]||0; return a[i]; }
 function propOf(o,base){ if(!o) return ""; var lg=lang(); if(lg==="vi") return o[base+"_vi"]||o[base]||""; return o[base+"_"+lg]||""; }
 function fieldOf(o,base){ return propOf(o,base); }
+function elemName(e){ if(!e) return ""; var lg=lang(); if(lg==="vi") return e.name_vi||e.name_en||""; return e["name_"+lg]||e.name_en||e.name_vi||""; }
 function openElement(e){
-  var nmVi=e.name_vi, nmEn=e.name_en;
+  var nmVi=e.name_vi, nmEn=e.name_en, nmFr=e.name_fr, nmRu=e.name_ru;
   var shells=(e.shells||[]).join(", ");
   var valence=e.shells&&e.shells.length?e.shells[e.shells.length-1]:"—";
   var stateMap={g:"(g)",l:"(l)",s:"(s)",unknown:"?"};
@@ -763,11 +764,12 @@ function openElement(e){
       return '<div><button type="button" class="spec-btn" data-use-eq="'+esc(useEq)+'">'+esc(btnLabel)+"</button></div>"; }).join("") : "—";
   var physTxt=(comp&&propOf(comp,"physical"))?esc(propOf(comp,"physical")):("— "+esc(tr("density note")));
   var chemTxt=(comp&&propOf(comp,"chemical"))?esc(propOf(comp,"chemical")):"—";
-  var title=(lang()==="vi"?nmVi:nmEn)||nmVi||nmEn;
+  var title=elemName(e)||nmVi||nmEn;
   var html="<h2 id=\"spTitle\">"+esc(title)+"</h2>"+
     '<div class="formula">'+e.sym+"</div><dl>"+
     rowHtml(tr("element type"), esc(tr("element type")))+
     rowHtml(tr("name (VI)"), esc(nmVi))+rowHtml(tr("name (EN)"), esc(nmEn))+
+    (((lang()==="fr"&&nmFr)||(lang()==="ru"&&nmRu))?rowHtml(tr(lang()==="fr"?"name (FR)":"name (RU)"), esc(lang()==="fr"?nmFr:nmRu)):"")+
     rowHtml(tr("atomic number"), e.z)+rowHtml(tr("relative atomic mass"), e.mass)+
     rowHtml(tr("protons"), e.z)+rowHtml(tr("electron config"), esc(e.econf||"—"))+
     rowHtml(tr("electron shells"), esc(shells||"—"))+
@@ -853,8 +855,8 @@ function doSearch(qRaw){
   if(!q){ box.hidden=true; box.innerHTML=""; return; }
   var out=[];
   CHEM.elements.forEach(function(e){
-    if(e.sym.toLowerCase()===q || normalize(e.name_vi).indexOf(q)>=0 || normalize(e.name_en).indexOf(q)>=0){
-      out.push({kind:tr("element"), label:e.sym+" — "+(lang()==="vi"?e.name_vi:e.name_en), act:function(){ openElement(e); }});
+    if(e.sym.toLowerCase()===q || normalize(e.name_vi).indexOf(q)>=0 || normalize(e.name_en).indexOf(q)>=0 || normalize(e.name_fr||"").indexOf(q)>=0 || normalize(e.name_ru||"").indexOf(q)>=0){
+      out.push({kind:tr("element"), label:e.sym+" — "+elemName(e), act:function(){ openElement(e); }});
     }
   });
   CHEM.compounds.forEach(function(c){
