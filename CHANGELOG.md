@@ -33,6 +33,25 @@ Still BLOCKED / human-only:
 - Slide overflow inside the canvas needs a check in Present mode.
 - Grammar correctness of every sentence and unverified sources need teacher review.
 
+## 5.html — PDF test + all-14 audit fixes (2026-12-14)
+
+PDF (Vietnam, real file `out/vietnam-5-print.pdf`, 12,048,461 bytes):
+- Produced by the TESTING exporter `printPDF('deck')` (stubbed `window.print`) and Chromium print-to-PDF emulation (`page.pdf`, preferCSSPageSize). This is an emulated print-to-PDF, not a human interaction with the print dialog.
+- Parsed with PyMuPDF: 12 pages, every page 960x540 pt (13.333x7.5 in at @page size), 272-1402 chars per page, no blank pages. Page 12 is "Sources and references".
+- Embedded font subsets include BeVietnamPro and Menlo; raw bytes contain the Fraunces/Archivo names. No span font name contains "Bold" in the slide PDF.
+- Bold gerunds belong to the DOCX talking script, not the slide PDF: DOCX has 25 bold runs and 12 page breaks. The slide PDF itself was not changed.
+- Pages 1, 3 and 12 were rendered to PNG and viewed: cover, Geography (with 331,338 km2 area) and References are complete on one page each.
+
+All-14 audit fixes (TESTING data only; `1.html`, `3.html`, `4.html` untouched):
+- Geography: added the sourced land-area figure with km2 unit and year to the Geography slide of every country (was only on "At a glance"). Figures copied from each deck's own At a glance slide.
+- Gerunds and ASEAN vocabulary: added one "Speaking notes" box to the Field notes slide of every deck, with 5 valid gerund sentences (subject/object; continuous forms still excluded) and the missing ASEAN terms, using each deck's own capital, language, food and festival names. No new numbers were invented.
+- Russia References: `ru-gov` URL changed from http to https (same official government.ru site).
+- Flag-colour meanings: left as WARNING where no sourced source exists in the deck (spec requires meanings only "if source exists"); no unsourced meanings were added. Indonesia and Malaysia decks already mention the flag word.
+
+Fixed `SeaTest` export in `assets/js/presentation-testing.js` (`analyzeCountry` pointed at the wrong function; external callers got a TypeError).
+
+Re-test after fixes (real `analyzeCountry` in a Node harness, English text): every country now has gerunds 5-6/5, ASEAN vocabulary 8-10/8, km2 + year on Geography, and zero FAIL issues. Remaining WARNINGs are by design or human-only: 12 slides instead of 8-10 (Economy included), wordy slides, small body text, unverified sources, slide overflow (Present mode), real speaking time and pronunciation (BLOCKED).
+
 ## Earlier
 
 See git history (`git log --oneline`) for the 3.html DOCX font fixes (`447af72`, `de31519`) and the 4.html DEMO build.

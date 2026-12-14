@@ -787,7 +787,7 @@
     }, 700);
   }
 
-  window.SeaTest = { analyzeCountry: analyzeGerunds, testExports: testExports, auditAll: auditAll, renderAll: renderAll };
+  window.SeaTest = { analyzeCountry: analyzeCountry, analyzeGerunds: analyzeGerunds, testExports: testExports, auditAll: auditAll, renderAll: renderAll };
   // expose for node-based verification of the pure logic
   document.addEventListener('DOMContentLoaded', init);
 })();
