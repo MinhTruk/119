@@ -54,6 +54,8 @@ Fixed `SeaTest` export in `assets/js/presentation-testing.js` (`analyzeCountry` 
 
 Re-test after fixes (real `analyzeCountry` in a Node harness, English text): every country now has gerunds 5-6/5, ASEAN vocabulary 8-10/8, km2 + year on Geography, and zero FAIL issues. Remaining WARNINGs are by design or human-only: 12 slides instead of 8-10 (Economy included), wordy slides, small body text, unverified sources, slide overflow (Present mode), real speaking time and pronunciation (BLOCKED).
 
+- Vietnam PDF regenerated from current TESTING data (out/vietnam-5-print-current.pdf, 12 pages, no blanks, References on page 12). First pass found the Speaking notes box on Field notes clipped its last line; fixed by size 12 and box y592 h72 (bottom 664, above footer 668) for all 14 decks. Retest: full last sentence visible, exports TXT/DOCX still PASS.
+
 ## Earlier
 
 See git history (`git log --oneline`) for the 3.html DOCX font fixes (`447af72`, `de31519`) and the 4.html DEMO build.
