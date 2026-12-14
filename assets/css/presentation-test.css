@@ -1,0 +1,91 @@
+/* THE COLOURS OF ASEAN — Presentation Studio TESTING panel */
+:root {
+  --test-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --test-pass: #137547;
+  --test-warn: #9a6a00;
+  --test-fail: #b3261e;
+  --test-not: #5b6b7a;
+  --test-block: #6d4c00;
+}
+.demo-badge.test-badge { background: #8a5a00; color: #fff; }
+body .testing { background: #f6f1e7; border-top: 2px solid #191714; padding: 28px 18px 44px; }
+.testing__inner { max-width: 1240px; margin: 0 auto; }
+.testing__head { display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start; justify-content: space-between; }
+.testing__kicker { font: 700 12px/1.4 Archivo, sans-serif; letter-spacing: .14em; margin: 0; color: #8a5a00; }
+.testing__head h2 { font-family: Fraunces, serif; font-size: clamp(26px, 4vw, 40px); margin: 4px 0 8px; }
+.testing__sub { max-width: 68ch; color: #4a4438; margin: 0; }
+.testing__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.testing__actions .btn:active { transform: scale(0.97); }
+.testing__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 20px; }
+.testcard { background: #fffdf8; border: 1px solid #d8cdb6; border-radius: 14px; padding: 18px; min-width: 0; }
+.testcard--wide { grid-column: 1 / -1; }
+.testcard h3 { margin: 0 0 10px; font-size: 18px; }
+.testcard__note { color: #5b5344; font-size: 13px; margin: 8px 0 0; }
+.badge { display: inline-block; font: 700 11px/1 Archivo, sans-serif; letter-spacing: .06em; padding: 5px 9px; border-radius: 999px; color: #fff; background: var(--test-not); }
+.badge--pass { background: var(--test-pass); }
+.badge--warning { background: var(--test-warn); }
+.badge--fail { background: var(--test-fail); }
+.badge--blocked { background: var(--test-block); }
+.badge--not-tested { background: var(--test-not); }
+.modrow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid #e3d9c3; padding: 9px 2px; cursor: pointer; font: inherit; }
+.modrow:hover { background: #fbf6ea; }
+.modrow:active { transform: scale(0.99); }
+.modrow .modname { font-weight: 700; }
+.modcounts { font-size: 12px; color: #5b5344; }
+.dash-detail { margin-top: 10px; font-size: 14px; }
+.dash-detail ul, .testcard ul { margin: 6px 0; padding-left: 20px; }
+.issue { padding: 10px 12px; border-left: 4px solid var(--test-not); background: #f6f1e7; border-radius: 8px; margin: 8px 0; }
+.issue--fail { border-color: var(--test-fail); }
+.issue--warning { border-color: var(--test-warn); }
+.issue--pass { border-color: var(--test-pass); }
+.issue--blocked { border-color: var(--test-block); }
+.issue b { display: block; margin-bottom: 2px; }
+.issue p { margin: 2px 0; }
+.rubric-crit { border-top: 1px solid #e3d9c3; padding: 12px 0; }
+.rubric-crit h4 { margin: 0 0 4px; font-size: 15px; }
+.rubric-crit .level { font-size: 13px; color: #4a4438; margin: 2px 0 8px; }
+.rubric-crit label { display: block; font-size: 12px; font-weight: 700; margin-top: 8px; }
+.rubric-crit input, .rubric-crit textarea { width: 100%; margin-top: 4px; padding: 8px; border: 1px solid #b8aa8a; border-radius: 8px; font: inherit; background: #fff; }
+.rubric-total { font-size: 20px; font-weight: 800; margin-bottom: 6px; }
+.countbig { font-size: clamp(22px, 3vw, 30px); font-weight: 800; }
+.tablewrap { overflow-x: auto; }
+.vocabtable { border-collapse: collapse; width: 100%; min-width: 560px; font-size: 13px; }
+.vocabtable th, .vocabtable td { border-bottom: 1px solid #e3d9c3; padding: 7px 8px; text-align: left; vertical-align: top; }
+.vocab-tools { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+.vocab-tools input, .vocab-tools select { padding: 9px; border: 1px solid #b8aa8a; border-radius: 8px; font: inherit; }
+.qa-item, .gram-item, .pron-item, .team-row { border-top: 1px solid #e3d9c3; padding: 10px 0; }
+.qa-item b, .gram-item b { display: block; }
+.pron-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+.pron-item { border: 1px solid #e3d9c3; border-radius: 10px; padding: 12px; }
+.pron-item h4 { margin: 0 0 4px; }
+.pron-item select { width: 100%; padding: 8px; margin-top: 8px; border: 1px solid #b8aa8a; border-radius: 8px; background: #fff; font: inherit; }
+.team-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 8px; align-items: end; }
+.team-row label { font-size: 12px; font-weight: 700; display: block; }
+.team-row input, .team-row select { width: 100%; padding: 8px; margin-top: 4px; border: 1px solid #b8aa8a; border-radius: 8px; font: inherit; background: #fff; }
+.nowican-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between; border-top: 1px solid #e3d9c3; padding: 10px 0; }
+.nowican-row .btn[aria-pressed="true"] { outline: 2px solid #191714; }
+@media (max-width: 860px) { .testing__grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) {
+  .testing *, .testing *::before, .testing *::after { transition: none !important; animation: none !important; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .modrow:hover { background: #fbf6ea; }
+}
+.testing .btn { transition: transform 160ms var(--test-ease-out), background-color 160ms var(--test-ease-out); }
+
+.testing, .testing * { box-sizing: border-box; }
+.testing .vocabtable { min-width: 0; }
+@media (max-width: 900px) {
+  .testing__grid { grid-template-columns: 1fr; }
+  .testing__head { flex-direction: column; }
+  .testcard { padding: 14px; }
+}
+@media (max-width: 560px) {
+  .vocabtable { font-size: 12px; }
+  .tablewrap { overflow-x: auto; }
+}
+
+@media (min-width: 720px) and (max-width: 860px) {
+  .topbar { flex-wrap: wrap; }
+  .topbar .actions { flex-wrap: wrap; }
+}
