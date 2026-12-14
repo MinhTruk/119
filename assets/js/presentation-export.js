@@ -252,7 +252,7 @@
       else if (texts.length) body = 'On this slide, ' + title.toLowerCase() + ' is the topic. ' + texts.slice(0, 2).join(' ') + ' Visiting local places and talking with people can teach us more.';
       else body = 'On this slide, ' + title.toLowerCase() + ' is the topic. Look at the pictures and think about daily life here.';
       var gerund = SCRIPT_GERUNDS[i % SCRIPT_GERUNDS.length];
-      var vocab = SCRIPT_VOCAB.slice(i % SCRIPT_VOCAB.length, (i % SCRIPT_VOCAB.length) + 2).join(' and ');
+      var vocab = [SCRIPT_VOCAB[i % SCRIPT_VOCAB.length], SCRIPT_VOCAB[(i + 1) % SCRIPT_VOCAB.length]].join(' and ');
       pages.push({ title: title, body: body, gerund: gerund, vocab: vocab, index: i + 1 });
     });
     return pages;
@@ -286,9 +286,12 @@
       var run = '<w:r>' + (bold ? '<w:rPr><w:b/></w:rPr>' : '') + '<w:t xml:space="preserve">' + xmlEsc(text) + '</w:t></w:r>';
       return '<w:p>' + run + '</w:p>';
     }
-    function titlePara(text) { return '<w:p><w:pPr><w:pStyle w:val="Title"/></w:pPr><w:r><w:t>' + xmlEsc(text) + '</w:t></w:r></w:p>'; }
+    function titlePara(text) { return '<w:p><w:r><w:rPr><w:b/><w:sz w:val="36"/></w:rPr><w:t>' + xmlEsc(text) + '</w:t></w:r></w:p>'; }
     var body = [];
     body.push(titlePara(name + ' - speaking script (easy English, about A2)'));
+    body.push(para('How to use: one page = one slide. Read the part under Say aloud. The gerund sentence is bold.'));
+    body.push(para('ASEAN words to use: ' + SCRIPT_VOCAB.join(', ') + '.'));
+    body.push(para('Say these words carefully: ' + SCRIPT_ELISION.join(', ') + '.'));
     body.push('<w:p><w:r><w:br w:type="page"/></w:r></w:p>');
     scriptPages(slug, deck).forEach(function (p, idx) {
       body.push(para('Slide ' + p.index + ': ' + p.title, true));
