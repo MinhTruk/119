@@ -10,6 +10,7 @@ const path = require('path');
 
 const ROOT = path.join(__dirname, '..');
 const html = fs.readFileSync(path.join(ROOT, '1.html'), 'utf8');
+const DEMO = process.argv.includes('--demo'); /* demo build adds Economy slides; 3.html data stays unchanged */
 
 /* ---------- small HTML helpers ---------- */
 const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', mdash: '\u2014', ndash: '\u2013', middot: '\u00b7', hellip: '\u2026', rsquo: '\u2019', lsquo: '\u2018', ldquo: '\u201c', rdquo: '\u201d', copy: '\u00a9', deg: '\u00b0' };
@@ -161,7 +162,7 @@ for (const slug of ATLAS.order) {
   }
 
   /* parse sections */
-  const sections = all(art, /<section class="sec">([\s\S]*?)<\/section>/g).map((x) => x[1]);
+  const sections = all(art, /<section class="sec"[^>]*>([\s\S]*?)<\/section>/g).map((x) => x[1]);
   const secTitle = (s) => { const t = s.match(/<h2 class="sec__title"[^>]*>([\s\S]*?)<\/h2>/); return t ? txt(t[1]) : ''; };
   const secNote = (s) => { const t = s.match(/<span class="sec__note">([\s\S]*?)<\/span>/); return t ? txt(t[1]) : ''; };
   const findSec = (prefix) => sections.find((s) => secTitle(s).toLowerCase().indexOf(prefix) === 0) || '';
@@ -329,6 +330,59 @@ for (const slug of ATLAS.order) {
     slides.push(slide(U('Famous destinations'), 'dest', objs));
   }
 
+  /* economy (demo build only: adds one slide per country from the 07 Economy section) */
+  if (DEMO) {
+    const eSec = sections.find((s0) => secTitle(s0).toLowerCase().indexOf('economy') === 0) || '';
+    const eIntro = txt((eSec.match(/<p class="prose econ__intro[^"]*">([\s\S]*?)<\/p>/) || [, ''])[1]);
+    const eStats = all(eSec, /<div class="stat"[^>]*>([\s\S]*?)<\/div>/g).map((x) => ({
+      k: txt((x[1].match(/<p class="stat__k">([\s\S]*?)<\/p>/) || [, ''])[1]),
+      v: txt((x[1].match(/<p class="stat__v">([\s\S]*?)<\/p>/) || [, ''])[1]),
+      n: txt((x[1].match(/<p class="stat__n">([\s\S]*?)<\/p>/) || [, ''])[1])
+    })).filter((x) => x.k);
+    const eNote = (h) => { const m = eSec.match(new RegExp('<h3>' + h + '<\\/h3><p>([\\s\\S]*?)<\\/p>')); return m ? txt(m[1]) : ''; };
+    const eSrc = all(eSec, /<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g).map((x) => ({ url: dec(x[1]), label: txt(x[2]) }));
+    const shares = eStats.slice(3, 6).map((x) => parseFloat(String(x.v).replace(/[^0-9.\-]/g, '')) || 0);
+    const gauge = { gdp: eStats[0], pc: eStats[1], growth: eStats[2] };
+    if (eSec) {
+      const objs = sectionHead(U('Economy'), '09', name, code, U(secNote(eSec))); /* demo slide sequence: destinations is 08 */
+      objs.push(T(U(eIntro), 64, 208, 560, 148, { font: 'sans', size: 14.5, color: 'ink', lh: 1.55 }));
+      [gauge.gdp, gauge.pc, gauge.growth].forEach((g2, i) => {
+        if (!g2) return;
+        const x = 660 + i * 0, y = 208 + i * 106;
+        objs.push(SHP(660, y, 556, 1, { fill: 'line' }));
+        objs.push(T(U(g2.k), 660, y + 8, 556, 16, { font: 'mono', size: 9.5, color: 'muted', caps: true, ls: 1.3 }));
+        objs.push(T(U(g2.v), 660, y + 28, 300, 42, { font: 'display', size: 32, weight: 600, color: 'accent', lh: 1.05 }));
+        objs.push(T(U(g2.n), 960, y + 34, 256, 44, { font: 'sans', size: 11.5, color: 'ink', lh: 1.4, opacity: 0.78 }));
+      });
+      objs.push(SHP(660, 526, 556, 1, { fill: 'line' }));
+      objs.push(T(U('International trade'), 64, 372, 520, 18, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.4 }));
+      objs.push(T(U(eNote('International trade') || eNote('Trade')), 64, 396, 560, 120, { font: 'sans', size: 13, color: 'ink', lh: 1.5, opacity: 0.88 }));
+      objs.push(T(U('Investment and development'), 64, 524, 520, 18, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.4 }));
+      objs.push(T(U(eNote('Investment and development')), 64, 548, 560, 96, { font: 'sans', size: 13, color: 'ink', lh: 1.5, opacity: 0.88 }));
+      const tot = shares.reduce((a, b) => a + b, 0) || 1;
+      const bx = 660, by = 540, bw = 556, fills = ['accent2', 'accent', 'ink'];
+      objs.push(T(U('Economic structure'), 660, 540, 300, 16, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.3 }));
+      let cx = bx;
+      shares.forEach((v2, i) => {
+        const w = Math.max(0, bw * v2 / tot);
+        if (w > 1) objs.push(SHP(cx, by + 22, w, 18, { fill: fills[i] }));
+        cx += w;
+      });
+      const leg = ['Agriculture', 'Industry', 'Services'];
+      leg.forEach((lg, i) => {
+        if (shares[i] == null) return;
+        objs.push(T(U(lg + ' \u00b7 ' + (eStats[3 + i] ? eStats[3 + i].v : '')), bx + i * 196, by + 48, 190, 16, { font: 'mono', size: 10, color: 'ink', caps: true, ls: 0.6 }));
+      });
+      objs.push(T(U('Major industries'), 660, 592, 400, 16, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.3 }));
+      objs.push(T(U(eNote('Major industries')), 660, 612, 556, 44, { font: 'sans', size: 11.5, color: 'ink', lh: 1.45, opacity: 0.85 }));
+      if (eSrc.length) {
+        objs.push(T(U('Sources:') + ' ' + eSrc.map((z) => z.label).join(' \u00b7 '), 64, 648, 900, 16, { font: 'mono', size: 9.5, color: 'muted', caps: true, ls: 0.8 }));
+        eSrc.slice(0, 2).forEach((z, i) => objs.push({ id: nid(), t: 'link', x: 64, y: 648, w: 900, h: 16, url: z.url, label: z.label }));
+      }
+      slides.push(slide(U('Economy'), 'economy', objs));
+    }
+  }
+
   /* field notes x2 */
   {
     const sec = findSec('field');
@@ -337,7 +391,7 @@ for (const slug of ATLAS.order) {
       const chunk = notes.slice(part * 3, part * 3 + 3);
       if (!chunk.length) continue;
       const title = part === 0 ? U('Field notes') : U('Wildlife and government');
-      const objs = sectionHead(title, '09', name, code, part === 0 ? U('Economy \u00b7 travel \u00b7 climate') : U('Wildlife \u00b7 government \u00b7 facts'));
+      const objs = sectionHead(title, DEMO ? '10' : '09', name, code, part === 0 ? U('Economy \u00b7 travel \u00b7 climate') : U('Wildlife \u00b7 government \u00b7 facts'));
       chunk.forEach((nt, i) => {
         const y = 224 + i * 128;
         objs.push(T(U(nt[0]), 64, y, 300, 20, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.4 }));
@@ -353,7 +407,7 @@ for (const slug of ATLAS.order) {
     const foot = art.match(/<footer class="sources">([\s\S]*?)<\/footer>/);
     const paras = foot ? all(foot[1], /<p>([\s\S]*?)<\/p>/g).map((x) => txt(x[1])) : [];
     const links = foot ? all(foot[1], /<li><a href="([^"]+)"[^>]*>([\s\S]*?)<span class="u">([^<]+)<\/span><\/a>/g).map((x) => ({ url: x[1], label: txt(x[2]), host: txt(x[3]) })) : [];
-    const objs = sectionHead(U('Sources and references'), '10', name, code, U('Verified \u00b7 cross-checked \u00b7 estimated'));
+    const objs = sectionHead(U('Sources and references'), DEMO ? '11' : '10', name, code, U('Verified \u00b7 cross-checked \u00b7 estimated'));
     objs.push(T(U(paras[0] || ''), 64, 210, 548, 118, { font: 'sans', size: 12.5, color: 'ink', lh: 1.5, opacity: 0.88 }));
     objs.push(T(U(paras[1] || 'Photographs: Wikimedia Commons, CC BY, CC BY-SA or CC0.'), 64, 332, 548, 66, { font: 'sans', size: 11, color: 'ink', lh: 1.45, opacity: 0.7 }));
     objs.push(T(U('Image credits'), 64, 410, 300, 16, { font: 'mono', size: 9, color: 'muted', caps: true, ls: 1.2 }));
@@ -484,7 +538,7 @@ for (const lang of ['vi', 'fr', 'ru']) {
 }
 
 const out = {
-  version: 2,
+  version: DEMO ? 3 : 2, demo: DEMO,
   generated: new Date().toISOString().slice(0, 10),
   sourceDate: ATLAS.accessed,
   order: ATLAS.order,
@@ -497,9 +551,10 @@ const out = {
 };
 
 fs.mkdirSync(path.join(ROOT, 'assets/data'), { recursive: true });
-const js = '/* Generated by tools/build-presentation.js from 1.html. Do not edit by hand. */\nwindow.PRESENTATION_DATA = ' + JSON.stringify(out) + ';\n';
-fs.writeFileSync(path.join(ROOT, 'assets/data/presentation.js'), js);
+const outFile = DEMO ? 'assets/data/presentation-demo.js' : 'assets/data/presentation.js';
+const js = '/* Generated by tools/build-presentation.js' + (DEMO ? ' --demo' : '') + ' from 1.html. Do not edit by hand. */\nwindow.PRESENTATION_DATA = ' + JSON.stringify(out) + ';\n';
+fs.writeFileSync(path.join(ROOT, outFile), js);
 let count = 0, objs = 0;
 for (const k in decks) { count += decks[k].slides.length; decks[k].slides.forEach((s) => objs += s.objects.length); }
-console.log('wrote assets/data/presentation.js', (js.length / 1024).toFixed(0) + ' KB');
+console.log('wrote ' + outFile, (js.length / 1024).toFixed(0) + ' KB');
 console.log('countries', Object.keys(decks).length, 'slides', count, 'objects', objs, 'translations', Object.keys(tr.vi).length);
