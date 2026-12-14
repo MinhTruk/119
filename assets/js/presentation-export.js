@@ -29,10 +29,10 @@
     var deck = JSON.parse(JSON.stringify(D.decks[slug]));
     var theme = null;
     try {
-      var raw = localStorage.getItem('sea-atlas-deck:v1:' + slug);
+      var raw = localStorage.getItem('sea-atlas-deck:v2:' + slug);
       if (raw) {
         var s = JSON.parse(raw);
-        if (s && s.v === 1 && Array.isArray(s.slides) && s.slides.length) {
+        if (s && s.v === 2 && Array.isArray(s.slides) && s.slides.length) {
           deck.slides = s.slides;
           deck.palette = Object.assign(deck.palette, s.palette || {});
           if (s.theme) theme = s.theme;
@@ -220,7 +220,7 @@
   function resetDeck() {
     if (!window.confirm(ui('Delete all edits for this deck and restore the original slides?'))) return;
     try {
-      localStorage.removeItem('sea-atlas-deck:v1:' + S.slug);
+      localStorage.removeItem('sea-atlas-deck:v2:' + S.slug);
       localStorage.removeItem('sea-atlas-deck-theme:v1');
     } catch (e) {}
     SeaDeck.loadDeck(S.slug);

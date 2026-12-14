@@ -10,7 +10,7 @@
   if (!D) { document.body.innerHTML = '<p style="padding:2rem;font-family:sans-serif">Presentation data did not load.</p>'; return; }
 
   var LANGS = ['vi', 'en', 'fr', 'ru'];
-  var STORE = 'sea-atlas-deck:v1:';
+  var STORE = 'sea-atlas-deck:v2:';
   var THEME_STORE = 'sea-atlas-deck-theme:v1';
   var LANG_KEY = 'sea-atlas-lang';
   var W = 1280, H = 720;
@@ -25,6 +25,7 @@
   var hooks = { afterRender: [], afterDeck: [] };
   var undoStack = [], redoStack = [];
   var saveTimer = null, idleTimer = null, islandTimer = null;
+  var ISLAND_ZONE = 48; // px from the top edge that reveals the dynamic island
   var toastTimer = null;
 
   /* ---------- language ---------- */
@@ -126,7 +127,7 @@
       var raw = localStorage.getItem(STORE + slug);
       if (raw) {
         var saved = JSON.parse(raw);
-        if (saved && saved.v === 1 && Array.isArray(saved.slides) && saved.slides.length) {
+        if (saved && saved.v === 2 && Array.isArray(saved.slides) && saved.slides.length) {
           base.slides = saved.slides;
           base.palette = Object.assign(base.palette, saved.palette || {});
           if (saved.theme) S.theme = mergeTheme(saved.theme);
@@ -168,7 +169,7 @@
   }
 
   function serialize() {
-    return { v: 1, slides: S.deck.slides, palette: S.deck.palette, theme: S.theme };
+    return { v: 2, slides: S.deck.slides, palette: S.deck.palette, theme: S.theme };
   }
   function saveSoon() {
     S.dirty = true;
@@ -522,6 +523,16 @@
     renderCanvas(el.presentCanvas, slide());
     fitPresent();
     hideIsland(true);
+    // Real fullscreen when the browser allows it (called from click/keydown).
+    try {
+      var root = document.documentElement;
+      if (!document.fullscreenElement && root.requestFullscreen) {
+        var req = root.requestFullscreen({ navigationUI: 'hide' });
+        if (req && req.catch) req.catch(function () {
+          return root.requestFullscreen().catch(function () {});
+        });
+      }
+    } catch (e) {}
     if (el.hint) {
       el.hint.textContent = presentHint();
       el.hint.style.opacity = '1';
@@ -534,8 +545,19 @@
     el.present.hidden = true;
     document.body.classList.remove('is-presenting');
     closeIslandPanel();
+    try { if (document.fullscreenElement) document.exitFullscreen().catch(function () {}); } catch (e) {}
     render();
   }
+  // If the user leaves fullscreen with Esc/F11, sync the present state.
+  document.addEventListener('fullscreenchange', function () {
+    if (S.present && !document.fullscreenElement) {
+      S.present = false;
+      el.present.hidden = true;
+      document.body.classList.remove('is-presenting');
+      closeIslandPanel();
+      render();
+    }
+  });
   function showIsland() {
     if (!S.present) return;
     el.island.classList.add('is-in');
@@ -853,7 +875,8 @@
     el.island.addEventListener('click', function (e) { e.stopPropagation(); toggleIslandPanel(); });
     document.addEventListener('mousemove', function (e) {
       if (!S.present) return;
-      if (e.clientY < 90) showIsland();
+      if (e.clientY <= ISLAND_ZONE) showIsland();
+      else if (!S.islandOpen && !el.island.matches(':hover')) hideIsland(true);
     });
     document.addEventListener('click', function () {
       if (S.present && !S.islandOpen) hideIsland();

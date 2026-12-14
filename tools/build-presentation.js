@@ -279,7 +279,9 @@ for (const slug of ATLAS.order) {
   /* festivals */
   {
     const sec = findSec('food');
-    const band = sec.match(/<div class="festband">([\s\S]*?)<\/div>/);
+    // BUGFIX: the old regex stopped at the first </div> (inside the first <li>), so no festival matched.
+    // Match up to the end of the festband block instead, then take every <li> item.
+    const band = sec.match(/<div class="festband">([\s\S]*?)<\/ul>\s*<\/div>/);
     const fests = band ? all(band[1], /<li><span class="m">([\s\S]*?)<\/span><div><b>([\s\S]*?)<\/b><span class="d">([\s\S]*?)<\/span><\/div><\/li>/g).map((x) => [txt(x[1]), txt(x[2]), txt(x[3])]) : [];
     const objs = sectionHead(U('Festivals'), '07', name, code, U('The year, roughly'));
     fests.slice(0, 6).forEach((f, i) => {
@@ -482,7 +484,7 @@ for (const lang of ['vi', 'fr', 'ru']) {
 }
 
 const out = {
-  version: 1,
+  version: 2,
   generated: new Date().toISOString().slice(0, 10),
   sourceDate: ATLAS.accessed,
   order: ATLAS.order,
