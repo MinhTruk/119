@@ -48,6 +48,8 @@ All-14 audit fixes (TESTING data only; `1.html`, `3.html`, `4.html` untouched):
 - Russia References: `ru-gov` URL changed from http to https (same official government.ru site).
 - Flag-colour meanings: left as WARNING where no sourced source exists in the deck (spec requires meanings only "if source exists"); no unsourced meanings were added. Indonesia and Malaysia decks already mention the flag word.
 
+- Gerund detector tightening: words that merely end in "ing" (king, manufacturing, banking) are no longer counted. Only known action verbs count, as subject or after enjoy/like verbs or a preposition. Sample check: Visiting/Learning/enjoy celebrating/Eating count; present continuous, "king" and adjective "interesting" do not. All 14 decks still show 5-6 valid gerunds.
+
 Fixed `SeaTest` export in `assets/js/presentation-testing.js` (`analyzeCountry` pointed at the wrong function; external callers got a TypeError).
 
 Re-test after fixes (real `analyzeCountry` in a Node harness, English text): every country now has gerunds 5-6/5, ASEAN vocabulary 8-10/8, km2 + year on Geography, and zero FAIL issues. Remaining WARNINGs are by design or human-only: 12 slides instead of 8-10 (Economy included), wordy slides, small body text, unverified sources, slide overflow (Present mode), real speaking time and pronunciation (BLOCKED).

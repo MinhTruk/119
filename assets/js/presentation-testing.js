@@ -88,6 +88,8 @@
   var ENJOY_VERBS = ['enjoy', 'like', 'love', 'prefer', 'hate', 'avoid', 'finish', 'keep', 'start', 'stop', 'try', 'practise', 'practice', 'miss', 'appreciate', 'consider', 'suggest', 'imagine', 'mention', 'risk', 'delay', 'deny', 'prefer', 'admire', 'value'];
   var ADJ_ING = ['interesting', 'amazing', 'exciting', 'surprising', 'boring', 'outstanding', 'following', 'remaining', 'existing', 'leading'];
   var BE_WORDS = ['am', 'is', 'are', 'was', 'were', 'be', 'been', 'being'];
+  var GERUND_VERBS = ['visiting', 'learning', 'travelling', 'traveling', 'eating', 'speaking', 'walking', 'cooking', 'shopping', 'sitting', 'celebrating', 'looking', 'talking', 'tasting', 'exploring', 'reading', 'writing', 'studying', 'working', 'farming', 'fishing', 'swimming', 'hiking', 'cycling', 'meeting', 'joining', 'taking', 'making', 'trying', 'using', 'watching', 'listening', 'playing', 'dancing', 'singing', 'counting', 'pouring'];
+  var NOT_GERUND_ING = ['king', 'during', 'morning', 'evening', 'something', 'anything', 'nothing', 'everything', 'thing', 'things', 'string', 'ring', 'spring', 'wing', 'sting', 'bring', 'during', 'manufacturing', 'banking', 'marketing', 'housing', 'warning', 'meeting'];
 
   /* ---------------- helpers on deck text ---------------- */
   function displayText(S, D, tr, o) { return o.edited ? o.text : tr(o.text); }
@@ -124,10 +126,10 @@
       if (!found) {
         for (var i = 0; i < words.length - 1; i++) {
           var w = words[i], nx = words[i + 1];
-          if (!/ing$/.test(nx) || ADJ_ING.indexOf(nx) >= 0) continue;
+          if (!/ing$/.test(nx) || ADJ_ING.indexOf(nx) >= 0 || NOT_GERUND_ING.indexOf(nx) >= 0) continue;
           if (BE_WORDS.indexOf(w) >= 0) continue; // continuous — not a gerund object
-          if (ENJOY_VERBS.indexOf(w) >= 0) { found = nx; how = 'Gerund as object of "' + w + '"'; break; }
-          if (['for', 'about', 'before', 'after', 'without', 'by', 'at', 'in', 'on', 'from', 'into', 'of'].indexOf(w) >= 0 && i >= 2) {
+          if (ENJOY_VERBS.indexOf(w) >= 0 && GERUND_VERBS.indexOf(nx) >= 0) { found = nx; how = 'Gerund as object of "' + w + '"'; break; }
+          if (['for', 'about', 'before', 'after', 'without', 'by', 'at', 'in', 'on', 'from', 'into', 'of'].indexOf(w) >= 0 && i >= 2 && GERUND_VERBS.indexOf(nx) >= 0) {
             found = nx; how = 'Gerund after preposition "' + w + '"'; break;
           }
         }
