@@ -287,7 +287,7 @@ for (const slug of ATLAS.order) {
     fests.slice(0, 6).forEach((f, i) => {
       const col = i % 2, row = Math.floor(i / 2);
       const x = 64 + col * 588, y = 224 + row * 132;
-      objs.push(T(U(f[0]), x, y, 110, 20, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.2 }));
+      objs.push(T(U(f[0]), x, y, 110, 36, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.2 })); // 36px: long month labels ('10th day, 3rd lunar month') wrap to 2 lines
       objs.push(T(U(f[1]), x + 116, y - 6, 460, 30, { font: 'display', size: 22, weight: 600, color: 'ink', lh: 1.1 }));
       objs.push(T(U(f[2]), x + 116, y + 28, 456, 56, { font: 'sans', size: 12.5, color: 'ink', lh: 1.5, opacity: 0.82 }));
       objs.push(SHP(x, y + 104, 560, 1, { fill: 'line' }));
