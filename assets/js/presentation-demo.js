@@ -487,7 +487,7 @@
       a.href = '4.html?country=' + slug;
       a.setAttribute('data-slug', slug);
       a.innerHTML = '<span class="rail__idx">' + String(i + 1).padStart(2, '0') + '</span>' +
-        '<span class="rail__flag">' + D.codes[slug] + '</span>' +
+        '<span class="rail__flag" aria-hidden="true"><svg viewBox="0 0 30 20" focusable="false"><use href="#flag-' + ({'indonesia':'id','singapore':'sg','malaysia':'my','brunei':'bn','cambodia':'kh','laos':'la','myanmar':'mm','philippines':'ph','timor-leste':'tl','vietnam':'vn','thailand':'th','england':'eng','france':'fr','russia':'ru'}[slug] || slug) + '"/></svg></span>' +
         '<span class="rail__name">' + D.names[slug] + '</span>' +
         '<span class="rail__code">' + (D.decks[slug] ? D.decks[slug].slides.length : '') + '</span>';
       el.railList.appendChild(a);

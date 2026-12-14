@@ -100,7 +100,9 @@ a{color:inherit}
 .rail__item:hover{background:rgba(0,0,0,.05)}
 .rail__item.is-active{background:rgba(0,0,0,.06);font-weight:600}
 .rail__idx{font-family:var(--mono);font-size:.58rem;color:var(--muted);width:17px;flex:none}
-.rail__flag{font-family:var(--mono);font-size:.58rem;letter-spacing:.06em;color:var(--accent);width:26px;flex:none;text-align:center}
+.rail__flag{width:26px;flex:none;display:flex;align-items:center;justify-content:center}
+.rail__flag svg{width:26px;height:auto;display:block;border:1px solid var(--line);border-radius:2px}
+.rail__flag--code{width:26px;font-family:var(--mono);font-size:.58rem;letter-spacing:.06em;color:var(--accent);text-align:center}
 .rail__name{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .rail__code{font-family:var(--mono);font-size:.54rem;color:var(--muted);letter-spacing:.08em}
 .rail__foot{margin-top:auto;padding:14px 16px 6px;border-top:1px solid var(--line)}

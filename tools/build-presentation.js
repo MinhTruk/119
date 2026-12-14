@@ -348,20 +348,20 @@ for (const slug of ATLAS.order) {
       objs.push(T(U(eIntro), 64, 208, 560, 148, { font: 'sans', size: 14.5, color: 'ink', lh: 1.55 }));
       [gauge.gdp, gauge.pc, gauge.growth].forEach((g2, i) => {
         if (!g2) return;
-        const x = 660 + i * 0, y = 208 + i * 106;
+        const x = 660, y = 208 + i * 96; /* tighter rows leave room for the share bar, legend and Major industries below */
         objs.push(SHP(660, y, 556, 1, { fill: 'line' }));
         objs.push(T(U(g2.k), 660, y + 8, 556, 16, { font: 'mono', size: 9.5, color: 'muted', caps: true, ls: 1.3 }));
         objs.push(T(U(g2.v), 660, y + 28, 300, 42, { font: 'display', size: 32, weight: 600, color: 'accent', lh: 1.05 }));
         objs.push(T(U(g2.n), 960, y + 34, 256, 44, { font: 'sans', size: 11.5, color: 'ink', lh: 1.4, opacity: 0.78 }));
       });
-      objs.push(SHP(660, 526, 556, 1, { fill: 'line' }));
+      objs.push(SHP(660, 496, 556, 1, { fill: 'line' }));
       objs.push(T(U('International trade'), 64, 372, 520, 18, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.4 }));
       objs.push(T(U(eNote('International trade') || eNote('Trade')), 64, 396, 560, 120, { font: 'sans', size: 13, color: 'ink', lh: 1.5, opacity: 0.88 }));
       objs.push(T(U('Investment and development'), 64, 524, 520, 18, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.4 }));
       objs.push(T(U(eNote('Investment and development')), 64, 548, 560, 96, { font: 'sans', size: 13, color: 'ink', lh: 1.5, opacity: 0.88 }));
       const tot = shares.reduce((a, b) => a + b, 0) || 1;
-      const bx = 660, by = 540, bw = 556, fills = ['accent2', 'accent', 'ink'];
-      objs.push(T(U('Economic structure'), 660, 540, 300, 16, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.3 }));
+      const bx = 660, by = 506, bw = 556, fills = ['accent2', 'accent', 'ink'];
+      objs.push(T(U('Economic structure'), 660, by, 300, 16, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.3 }));
       let cx = bx;
       shares.forEach((v2, i) => {
         const w = Math.max(0, bw * v2 / tot);
@@ -373,8 +373,8 @@ for (const slug of ATLAS.order) {
         if (shares[i] == null) return;
         objs.push(T(U(lg + ' \u00b7 ' + (eStats[3 + i] ? eStats[3 + i].v : '')), bx + i * 196, by + 48, 190, 16, { font: 'mono', size: 10, color: 'ink', caps: true, ls: 0.6 }));
       });
-      objs.push(T(U('Major industries'), 660, 592, 400, 16, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.3 }));
-      objs.push(T(U(eNote('Major industries')), 660, 612, 556, 44, { font: 'sans', size: 11.5, color: 'ink', lh: 1.45, opacity: 0.85 }));
+      objs.push(T(U('Major industries'), 660, 578, 400, 16, { font: 'mono', size: 10, color: 'accent', caps: true, ls: 1.3 }));
+      objs.push(T(U(eNote('Major industries')), 660, 596, 556, 44, { font: 'sans', size: 11, color: 'ink', lh: 1.4, opacity: 0.85 }));
       if (eSrc.length) {
         objs.push(T(U('Sources:') + ' ' + eSrc.map((z) => z.label).join(' \u00b7 '), 64, 648, 900, 16, { font: 'mono', size: 9.5, color: 'muted', caps: true, ls: 0.8 }));
         eSrc.slice(0, 2).forEach((z, i) => objs.push({ id: nid(), t: 'link', x: 64, y: 648, w: 900, h: 16, url: z.url, label: z.label }));
