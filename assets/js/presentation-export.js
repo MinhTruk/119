@@ -6,7 +6,7 @@
 
   function init() {
     S = SeaDeck.state; D = SeaDeck.data; el = SeaDeck.el; tr = SeaDeck.tr; ui = SeaDeck.ui;
-    var ids = ['export-pdf', 'export-pdf-all', 'export-md', 'reset-deck'];
+    var ids = ['export-pdf', 'export-pdf-all', 'export-md', 'export-txt', 'export-docx', 'reset-deck'];
     ids.forEach(function (id) {
       var n = document.getElementById(id);
       if (!n) return;
@@ -15,6 +15,8 @@
         if (id === 'export-pdf') printPDF('deck');
         else if (id === 'export-pdf-all') printPDF('all');
         else if (id === 'export-md') downloadMarkdown();
+        else if (id === 'export-txt') downloadScript('txt');
+        else if (id === 'export-docx') downloadScript('docx');
         else if (id === 'reset-deck') resetDeck();
       });
     });
@@ -215,6 +217,156 @@
     a.click();
     setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
     SeaDeck.toast(ui('Markdown prompt downloaded.'));
+  }
+
+  /* ---------- A2 speaking script: one page per slide, editable text ---------- */
+  var SCRIPT_GERUNDS = [
+    'Travelling to a new country helps us learn about a different culture.',
+    'Visiting the capital is a good first step for visitors.',
+    'Learning about history makes a trip more interesting.',
+    'Many people enjoy celebrating local festivals with their family.',
+    'Eating local food is a simple way to understand a country.',
+    'Speaking with local people helps us practise a new language.',
+    'Walking in nature is comfortable and peaceful.',
+    'Cooking with fresh vegetables is popular in many homes.'
+  ];
+  var SCRIPT_VOCAB = ['ASEAN member country', 'official language', 'regional cooperation', 'mainland', 'population', 'ethnic group', 'capital city', 'currency', 'national festival', 'local food'];
+  var SCRIPT_ELISION = ['different', 'interesting', 'comfortable', 'vegetable', 'family'];
+
+  function cleanForScript(t) {
+    return String(t || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+
+  function scriptPages(slug, deck) {
+    var name = D.names[slug] || slug;
+    var intro;
+    if (slug === 'vietnam') intro = 'Hello. Our group will talk about Viet Nam. Viet Nam is an ASEAN member country in Southeast Asia. Our capital city is Ha Noi. The currency is the dong, and the official language is Vietnamese. The population is about 101 million people.';
+    else if (slug === 'indonesia') intro = 'Hello. Our group will talk about Indonesia. Indonesia is an ASEAN member country. Our capital city is Jakarta, and the official language is Indonesian. The currency is the rupiah. Talking about the population is interesting because it is very large.';
+    else intro = 'Hello. Our group will talk about ' + name + '. ' + name + ' is an ASEAN member country. Our topic is colours of ASEAN: people, food, festivals and places. Regional cooperation helps ASEAN member countries work together.';
+    var pages = [];
+    (deck.slides || []).forEach(function (sl, i) {
+      var title = sl.renamed || (sl.title ? tr(sl.title) : 'Slide');
+      var texts = (sl.objects || []).filter(function (o) { return o.t === 'text'; }).map(function (o) { return cleanForScript(displayText(o)); }).filter(function (t) { return t && t.length > 18; });
+      var body = '';
+      if (i === 0) body = intro;
+      else if (texts.length) body = 'On this slide, ' + title.toLowerCase() + ' is the topic. ' + texts.slice(0, 2).join(' ') + ' Visiting local places and talking with people can teach us more.';
+      else body = 'On this slide, ' + title.toLowerCase() + ' is the topic. Look at the pictures and think about daily life here.';
+      var gerund = SCRIPT_GERUNDS[i % SCRIPT_GERUNDS.length];
+      var vocab = SCRIPT_VOCAB.slice(i % SCRIPT_VOCAB.length, (i % SCRIPT_VOCAB.length) + 2).join(' and ');
+      pages.push({ title: title, body: body, gerund: gerund, vocab: vocab, index: i + 1 });
+    });
+    return pages;
+  }
+
+  function scriptText(slug, deck) {
+    var name = D.names[slug] || slug;
+    var lines = [];
+    lines.push(name.toUpperCase() + ' - speaking script (easy English, about A2)');
+    lines.push('');
+    lines.push('How to use: one page = one slide. Read the part under Say aloud. The gerund sentence is bold in DOCX.');
+    lines.push('ASEAN words to use: ' + SCRIPT_VOCAB.join(', ') + '.');
+    lines.push('Say these words carefully: ' + SCRIPT_ELISION.join(', ') + '.');
+    lines.push('');
+    scriptPages(slug, deck).forEach(function (p) {
+      lines.push('--- Slide ' + p.index + ': ' + p.title + ' ---');
+      lines.push('Say aloud: ' + p.body);
+      lines.push('Gerund example: ' + p.gerund);
+      lines.push('ASEAN words on this page: ' + p.vocab);
+      lines.push('');
+    });
+    lines.push('Sources: see the Sources slide in the presentation.');
+    return lines.join('\n');
+  }
+
+  function xmlEsc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
+
+  function scriptDocx(slug, deck) {
+    var name = D.names[slug] || slug;
+    function para(text, bold) {
+      var run = '<w:r>' + (bold ? '<w:rPr><w:b/></w:rPr>' : '') + '<w:t xml:space="preserve">' + xmlEsc(text) + '</w:t></w:r>';
+      return '<w:p>' + run + '</w:p>';
+    }
+    function titlePara(text) { return '<w:p><w:pPr><w:pStyle w:val="Title"/></w:pPr><w:r><w:t>' + xmlEsc(text) + '</w:t></w:r></w:p>'; }
+    var body = [];
+    body.push(titlePara(name + ' - speaking script (easy English, about A2)'));
+    body.push('<w:p><w:r><w:br w:type="page"/></w:r></w:p>');
+    scriptPages(slug, deck).forEach(function (p, idx) {
+      body.push(para('Slide ' + p.index + ': ' + p.title, true));
+      body.push(para('Say aloud: ' + p.body));
+      body.push(para('Gerund sentence: ' + p.gerund, true));
+      body.push(para('ASEAN words: ' + p.vocab));
+      if (idx < deck.slides.length - 1) body.push('<w:p><w:r><w:br w:type="page"/></w:r></w:p>');
+    });
+    var documentXml = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+      '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' + body.join('') +
+      '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/></w:sectPr></w:body></w:document>';
+    var contentTypes = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+      '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
+      '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
+      '<Default Extension="xml" ContentType="application/xml"/>' +
+      '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>' +
+      '</Types>';
+    var rels = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+      '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+      '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/>' +
+      '</Relationships>';
+    var wordRels = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+      '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"></Relationships>';
+    return zipStore([
+      { name: '[Content_Types].xml', data: contentTypes },
+      { name: '_rels/.rels', data: rels },
+      { name: 'word/document.xml', data: documentXml },
+      { name: 'word/_rels/document.xml.rels', data: wordRels }
+    ]);
+  }
+
+  var CRC_TABLE = null;
+  function crc32(bytes) {
+    if (!CRC_TABLE) {
+      CRC_TABLE = [];
+      for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; CRC_TABLE[n] = c >>> 0; }
+    }
+    var crc = 0xFFFFFFFF;
+    for (var i = 0; i < bytes.length; i++) crc = CRC_TABLE[(crc ^ bytes[i]) & 0xFF] ^ (crc >>> 8);
+    return (crc ^ 0xFFFFFFFF) >>> 0;
+  }
+  function zipStore(files) {
+    var enc = new TextEncoder();
+    var chunks = [], central = [], offset = 0;
+    files.forEach(function (f) {
+      var nameBytes = enc.encode(f.name), data = enc.encode(f.data);
+      var crc = crc32(data);
+      var local = new DataView(new ArrayBuffer(30));
+      local.setUint32(0, 0x04034b50, true); local.setUint16(4, 20, true); local.setUint16(8, 0, true);
+      local.setUint32(14, crc, true); local.setUint32(18, data.length, true); local.setUint32(22, data.length, true);
+      local.setUint16(26, nameBytes.length, true); local.setUint16(28, 0, true);
+      chunks.push(new Uint8Array(local.buffer), nameBytes, data);
+      var cen = new DataView(new ArrayBuffer(46));
+      cen.setUint32(0, 0x02014b50, true); cen.setUint16(4, 20, true); cen.setUint16(42, 20, true);
+      cen.setUint32(16, crc, true); cen.setUint32(20, data.length, true); cen.setUint32(24, data.length, true);
+      cen.setUint16(28, nameBytes.length, true);
+      cen.setUint32(42, offset, true);
+      central.push(new Uint8Array(cen.buffer), nameBytes);
+      offset += 30 + nameBytes.length + data.length;
+    });
+    var cenSize = central.reduce(function (a, c) { return a + c.length; }, 0);
+    var end = new DataView(new ArrayBuffer(22));
+    end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true);
+    end.setUint32(12, cenSize, true); end.setUint16(16, offset, true);
+    chunks.push.apply(chunks, central); chunks.push(new Uint8Array(end.buffer));
+    return new Blob(chunks, { type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' });
+  }
+
+  function downloadScript(kind) {
+    var blob, fileName;
+    if (kind === 'docx') { blob = scriptDocx(S.slug, S.deck); fileName = 'sea-atlas-' + S.slug + '-script.docx'; }
+    else { blob = new Blob([scriptText(S.slug, S.deck)], { type: 'text/plain;charset=utf-8' }); fileName = 'sea-atlas-' + S.slug + '-script.txt'; }
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = fileName;
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    SeaDeck.toast(ui('Script downloaded.'));
   }
 
   function resetDeck() {
