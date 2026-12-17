@@ -1,0 +1,4799 @@
+[
+ {
+  "lhs": [
+   "Fe",
+   "O2"
+  ],
+  "rhs": [
+   "Fe2O3"
+  ],
+  "coeff": [
+   4,
+   3,
+   2
+  ],
+  "cond": "đốt nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Sắt nóng đỏ cháy tạo oxit sắt(III).",
+  "net": "",
+  "equation": "Fe + O2 -> Fe2O3",
+  "condKey": [
+   "heat",
+   "burn"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "H2",
+   "O2"
+  ],
+  "rhs": [
+   "H2O"
+  ],
+  "coeff": [
+   2,
+   1,
+   2
+  ],
+  "cond": "đốt, tia lửa",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Tạo nước; hỗn hợp hiđro và oxi có thể nổ.",
+  "net": "",
+  "equation": "H2 + O2 -> H2O",
+  "condKey": [
+   "burn",
+   "sparks"
+  ],
+  "condText": {
+   "vi": "đốt cháy trong oxi",
+   "en": "burning in oxygen",
+   "fr": "combustion dans l'oxygène",
+   "ru": "горение в кислороде"
+  },
+  "states": [
+   "g",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "C",
+   "O2"
+  ],
+  "rhs": [
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đốt",
+  "type": "cháy / oxi hoá - khử",
+  "phenomenon": "Than cháy; khí cacbon đioxit thoát ra.",
+  "net": "",
+  "equation": "C + O2 -> CO2",
+  "condKey": [
+   "burn"
+  ],
+  "condText": {
+   "vi": "đốt cháy trong oxi",
+   "en": "burning in oxygen",
+   "fr": "combustion dans l'oxygène",
+   "ru": "горение в кислороде"
+  },
+  "states": [
+   "unknown",
+   "g",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "CH4",
+   "O2"
+  ],
+  "rhs": [
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "đốt",
+  "type": "cháy / oxi hoá - khử",
+  "phenomenon": "Ngọn lửa xanh nhạt; tạo cacbon đioxit và hơi nước.",
+  "net": "",
+  "equation": "CH4 + O2 -> CO2 + H2O",
+  "condKey": [
+   "burn"
+  ],
+  "condText": {
+   "vi": "đốt cháy trong oxi",
+   "en": "burning in oxygen",
+   "fr": "combustion dans l'oxygène",
+   "ru": "горение в кислороде"
+  },
+  "states": [
+   "g",
+   "g",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Zn",
+   "HCl"
+  ],
+  "rhs": [
+   "ZnCl2",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Kẽm tan dần; bọt khí hiđro thoát ra.",
+  "net": "",
+  "equation": "Zn + HCl -> ZnCl2 + H2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Fe",
+   "HCl"
+  ],
+  "rhs": [
+   "FeCl2",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Khí hiđro thoát ra; dung dịch xanh lục nhạt.",
+  "net": "",
+  "equation": "Fe + HCl -> FeCl2 + H2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Al",
+   "HCl"
+  ],
+  "rhs": [
+   "AlCl3",
+   "H2"
+  ],
+  "coeff": [
+   2,
+   6,
+   2,
+   3
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Khí hiđro thoát ra mạnh.",
+  "net": "",
+  "equation": "Al + HCl -> AlCl3 + H2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "CuO",
+   "H2"
+  ],
+  "rhs": [
+   "Cu",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Bột đen chuyển thành đồng đỏ; có nước ở thành ống nghiệm.",
+  "net": "",
+  "equation": "CuO + H2 -> Cu + H2O",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Fe2O3",
+   "Al"
+  ],
+  "rhs": [
+   "Fe",
+   "Al2O3"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "cond": "nhiệt độ cao",
+  "type": "oxi hoá - khử (nhiệt nhôm)",
+  "phenomenon": "Phản ứng toả nhiệt mạnh; tạo sắt nóng chảy.",
+  "net": "",
+  "equation": "Fe2O3 + Al -> Fe + Al2O3",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "CaCO3"
+  ],
+  "rhs": [
+   "CaO",
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng mạnh",
+  "type": "phân huỷ",
+  "phenomenon": "Đá vôi phân huỷ; khí cacbon đioxit thoát ra.",
+  "net": "",
+  "equation": "CaCO3 -> CaO + CO2",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "CaO",
+   "H2O"
+  ],
+  "rhs": [
+   "Ca(OH)2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Vôi sống tôi vôi; toả nhiệt.",
+  "net": "",
+  "equation": "CaO + H2O -> Ca(OH)2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Na",
+   "H2O"
+  ],
+  "rhs": [
+   "NaOH",
+   "H2"
+  ],
+  "coeff": [
+   2,
+   2,
+   2,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Natri nóng chảy, chạy trên mặt nước; khí hiđro có thể cháy.",
+  "net": "",
+  "equation": "Na + H2O -> NaOH + H2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Ca",
+   "H2O"
+  ],
+  "rhs": [
+   "Ca(OH)2",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Canxi phản ứng chậm với nước lạnh; khí hiđro thoát ra.",
+  "net": "",
+  "equation": "Ca + H2O -> Ca(OH)2 + H2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "AgNO3(aq)",
+   "NaCl(aq)"
+  ],
+  "rhs": [
+   "AgCl(s)",
+   "NaNO3(aq)"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng AgCl xuất hiện.",
+  "net": "Ag+ + Cl- -> AgCl",
+  "equation": "AgNO3(aq) + NaCl(aq) -> AgCl(s) + NaNO3(aq)",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "aq",
+   "aq",
+   "s",
+   "aq"
+  ]
+ },
+ {
+  "lhs": [
+   "BaCl2(aq)",
+   "Na2SO4(aq)"
+  ],
+  "rhs": [
+   "BaSO4(s)",
+   "NaCl(aq)"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng BaSO4 xuất hiện.",
+  "net": "Ba2+ + SO4^2- -> BaSO4",
+  "equation": "BaCl2(aq) + Na2SO4(aq) -> BaSO4(s) + NaCl(aq)",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "aq",
+   "aq",
+   "s",
+   "aq"
+  ]
+ },
+ {
+  "lhs": [
+   "Pb(NO3)2(aq)",
+   "KI(aq)"
+  ],
+  "rhs": [
+   "PbI2(s)",
+   "KNO3(aq)"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa vàng tươi PbI2 xuất hiện.",
+  "net": "",
+  "equation": "Pb(NO3)2(aq) + KI(aq) -> PbI2(s) + KNO3(aq)",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "aq",
+   "aq",
+   "s",
+   "aq"
+  ]
+ },
+ {
+  "lhs": [
+   "CuSO4(aq)",
+   "NaOH(aq)"
+  ],
+  "rhs": [
+   "Cu(OH)2(s)",
+   "Na2SO4(aq)"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa xanh lam Cu(OH)2 xuất hiện.",
+  "net": "",
+  "equation": "CuSO4(aq) + NaOH(aq) -> Cu(OH)2(s) + Na2SO4(aq)",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "aq",
+   "aq",
+   "s",
+   "aq"
+  ]
+ },
+ {
+  "lhs": [
+   "FeCl3(aq)",
+   "NaOH(aq)"
+  ],
+  "rhs": [
+   "Fe(OH)3(s)",
+   "NaCl(aq)"
+  ],
+  "coeff": [
+   1,
+   3,
+   1,
+   3
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa nâu đỏ Fe(OH)3 xuất hiện.",
+  "net": "",
+  "equation": "FeCl3(aq) + NaOH(aq) -> Fe(OH)3(s) + NaCl(aq)",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "aq",
+   "aq",
+   "s",
+   "aq"
+  ]
+ },
+ {
+  "lhs": [
+   "FeCl2(aq)",
+   "NaOH(aq)"
+  ],
+  "rhs": [
+   "Fe(OH)2(s)",
+   "NaCl(aq)"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng lục Fe(OH)2, hoá nâu đỏ trong không khí.",
+  "net": "",
+  "equation": "FeCl2(aq) + NaOH(aq) -> Fe(OH)2(s) + NaCl(aq)",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "aq",
+   "aq",
+   "s",
+   "aq"
+  ]
+ },
+ {
+  "lhs": [
+   "AlCl3(aq)",
+   "NaOH(aq)"
+  ],
+  "rhs": [
+   "Al(OH)3(s)",
+   "NaCl(aq)"
+  ],
+  "coeff": [
+   1,
+   3,
+   1,
+   3
+  ],
+  "cond": "cho NaOH từ từ đến dư",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa keo trắng Al(OH)3; tan khi thừa NaOH.",
+  "net": "Al3+ + 3OH- -> Al(OH)3",
+  "equation": "AlCl3(aq) + NaOH(aq) -> Al(OH)3(s) + NaCl(aq)",
+  "condKey": [
+   "pour-slowly"
+  ],
+  "condText": {
+   "vi": "cho từ từ đến dư",
+   "en": "added slowly to excess",
+   "fr": "ajouté lentement en excès",
+   "ru": "добавляют медленно, в избытке"
+  },
+  "states": [
+   "aq",
+   "aq",
+   "s",
+   "aq"
+  ]
+ },
+ {
+  "lhs": [
+   "Ca(OH)2(aq)",
+   "CO2(g)"
+  ],
+  "rhs": [
+   "CaCO3(s)",
+   "H2O(l)"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo tủa",
+  "phenomenon": "Nước vôi trong hoá đục.",
+  "net": "Ca2+ + CO3^2- -> CaCO3",
+  "equation": "Ca(OH)2(aq) + CO2(g) -> CaCO3(s) + H2O(l)",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "aq",
+   "g",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "CaCO3",
+   "HCl"
+  ],
+  "rhs": [
+   "CaCl2",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit; canxi cacbonat tan trong axit.",
+  "net": "CO3^2- + 2H+ -> CO2 + H2O",
+  "equation": "CaCO3 + HCl -> CaCl2 + CO2 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Na2CO3(aq)",
+   "HCl(aq)"
+  ],
+  "rhs": [
+   "NaCl(aq)",
+   "CO2(g)",
+   "H2O(l)"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit.",
+  "net": "",
+  "equation": "Na2CO3(aq) + HCl(aq) -> NaCl(aq) + CO2(g) + H2O(l)",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "aq",
+   "aq",
+   "aq",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Zn",
+   "H2SO4"
+  ],
+  "rhs": [
+   "ZnSO4",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Khí hiđro thoát ra.",
+  "net": "",
+  "equation": "Zn + H2SO4 -> ZnSO4 + H2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Cu",
+   "AgNO3"
+  ],
+  "rhs": [
+   "Cu(NO3)2",
+   "Ag"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Đồng tan dần; tinh thể bạc bám trên thanh đồng; dung dịch hoá xanh.",
+  "net": "",
+  "equation": "Cu + AgNO3 -> Cu(NO3)2 + Ag",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Fe",
+   "CuSO4"
+  ],
+  "rhs": [
+   "FeSO4",
+   "Cu"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Sắt tan; đồng đỏ bám trên đinh sắt.",
+  "net": "",
+  "equation": "Fe + CuSO4 -> FeSO4 + Cu",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "HCl",
+   "NaOH"
+  ],
+  "rhs": [
+   "NaCl",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà",
+  "phenomenon": "Không có hiện tượng rõ nếu không có chất chỉ thị.",
+  "net": "H+ + OH- -> H2O",
+  "equation": "HCl + NaOH -> NaCl + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "g",
+   "s",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "H2SO4",
+   "NaOH"
+  ],
+  "rhs": [
+   "Na2SO4",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà",
+  "phenomenon": "Không có hiện tượng rõ nếu không có chất chỉ thị.",
+  "net": "",
+  "equation": "H2SO4 + NaOH -> Na2SO4 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "l",
+   "s",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "HNO3",
+   "Cu"
+  ],
+  "rhs": [
+   "Cu(NO3)2",
+   "NO",
+   "H2O"
+  ],
+  "coeff": [
+   8,
+   3,
+   3,
+   2,
+   4
+  ],
+  "cond": "HNO3 loãng",
+  "type": "oxi hoá - khử / tạo khí",
+  "phenomenon": "Dung dịch hoá xanh; khí NO hoá nâu ngoài không khí.",
+  "net": "",
+  "equation": "HNO3 + Cu -> Cu(NO3)2 + NO + H2O",
+  "condKey": [
+   "dilute-acid"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường, axit loãng",
+   "en": "dilute acid, room temperature",
+   "fr": "acide dilué, température ambiante",
+   "ru": "разбавленная кислота, комнатная температура"
+  },
+  "states": [
+   "l",
+   "s",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "KMnO4",
+   "HCl"
+  ],
+  "rhs": [
+   "KCl",
+   "MnCl2",
+   "Cl2",
+   "H2O"
+  ],
+  "coeff": [
+   2,
+   16,
+   2,
+   2,
+   5,
+   8
+  ],
+  "cond": "đun nóng nhẹ",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Dung dịch tím mất màu; khí clo vàng lục thoát ra.",
+  "net": "",
+  "equation": "KMnO4 + HCl -> KCl + MnCl2 + Cl2 + H2O",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "K2Cr2O7",
+   "HCl"
+  ],
+  "rhs": [
+   "KCl",
+   "CrCl3",
+   "Cl2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   14,
+   2,
+   2,
+   3,
+   7
+  ],
+  "cond": "đun nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Dung dịch cam chuyển xanh lục; khí clo thoát ra.",
+  "net": "",
+  "equation": "K2Cr2O7 + HCl -> KCl + CrCl3 + Cl2 + H2O",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "NH4Cl",
+   "Ca(OH)2"
+  ],
+  "rhs": [
+   "CaCl2",
+   "NH3",
+   "H2O"
+  ],
+  "coeff": [
+   2,
+   1,
+   1,
+   2,
+   2
+  ],
+  "cond": "đun nóng",
+  "type": "trao đổi / tạo khí",
+  "phenomenon": "Khí amoniac mùi khai thoát ra.",
+  "net": "",
+  "equation": "NH4Cl + Ca(OH)2 -> CaCl2 + NH3 + H2O",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "NaHCO3"
+  ],
+  "rhs": [
+   "Na2CO3",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "phân huỷ",
+  "phenomenon": "Khí cacbon đioxit thoát ra khi nung.",
+  "net": "",
+  "equation": "NaHCO3 -> Na2CO3 + CO2 + H2O",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Cu",
+   "H2SO4"
+  ],
+  "rhs": [
+   "CuSO4",
+   "SO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1,
+   2
+  ],
+  "cond": "axit đặc, nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Đồng tan; khí lưu huỳnh đioxit mùi hắc thoát ra.",
+  "net": "",
+  "equation": "Cu + H2SO4 -> CuSO4 + SO2 + H2O",
+  "condKey": [
+   "hot-conc-acid",
+   "heat"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "SO2",
+   "H2O"
+  ],
+  "rhs": [
+   "H2SO3"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Tạo axit yếu H2SO3.",
+  "net": "",
+  "equation": "SO2 + H2O -> H2SO3",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "g",
+   "l",
+   "aq"
+  ]
+ },
+ {
+  "lhs": [
+   "H2",
+   "Cl2"
+  ],
+  "rhs": [
+   "HCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   2
+  ],
+  "cond": "ánh sáng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Hỗn hợp có thể nổ khi chiếu sáng mạnh.",
+  "net": "",
+  "equation": "H2 + Cl2 -> HCl",
+  "condKey": [
+   "light"
+  ],
+  "condText": {
+   "vi": "ánh sáng",
+   "en": "light",
+   "fr": "lumière",
+   "ru": "свет"
+  },
+  "states": [
+   "g",
+   "g",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Na",
+   "Cl2"
+  ],
+  "rhs": [
+   "NaCl"
+  ],
+  "coeff": [
+   2,
+   1,
+   2
+  ],
+  "cond": "đốt",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Ngọn lửa vàng; khói trắng natri clorua.",
+  "net": "",
+  "equation": "Na + Cl2 -> NaCl",
+  "condKey": [
+   "burn"
+  ],
+  "condText": {
+   "vi": "đốt cháy trong oxi",
+   "en": "burning in oxygen",
+   "fr": "combustion dans l'oxygène",
+   "ru": "горение в кислороде"
+  },
+  "states": [
+   "s",
+   "g",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Fe",
+   "Cl2"
+  ],
+  "rhs": [
+   "FeCl3"
+  ],
+  "coeff": [
+   2,
+   3,
+   2
+  ],
+  "cond": "đốt nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Sắt cháy trong clo tạo khói nâu.",
+  "net": "",
+  "equation": "Fe + Cl2 -> FeCl3",
+  "condKey": [
+   "heat",
+   "burn"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Cu",
+   "Cl2"
+  ],
+  "rhs": [
+   "CuCl2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đốt nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Đồng cháy tạo đồng(II) clorua.",
+  "net": "",
+  "equation": "Cu + Cl2 -> CuCl2",
+  "condKey": [
+   "heat",
+   "burn"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "ZnO",
+   "HCl"
+  ],
+  "rhs": [
+   "ZnCl2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + oxit bazơ",
+  "phenomenon": "Kẽm oxit tan trong axit.",
+  "net": "",
+  "equation": "ZnO + HCl -> ZnCl2 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "CuO",
+   "HCl"
+  ],
+  "rhs": [
+   "CuCl2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "axit + oxit bazơ",
+  "phenomenon": "Bột đen tan; dung dịch xanh lam.",
+  "net": "",
+  "equation": "CuO + HCl -> CuCl2 + H2O",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "CO2",
+   "NaOH"
+  ],
+  "rhs": [
+   "Na2CO3",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + bazơ",
+  "phenomenon": "Không quan sát rõ nếu không có chất chỉ thị.",
+  "net": "",
+  "equation": "CO2 + NaOH -> Na2CO3 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "g",
+   "s",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "CH4",
+   "Cl2"
+  ],
+  "rhs": [
+   "CH3Cl",
+   "HCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "ánh sáng khuếch tán",
+  "type": "thế (hữu cơ)",
+  "phenomenon": "Phản ứng thế gốc tự do.",
+  "net": "",
+  "equation": "CH4 + Cl2 -> CH3Cl + HCl",
+  "condKey": [
+   "light"
+  ],
+  "condText": {
+   "vi": "ánh sáng",
+   "en": "light",
+   "fr": "lumière",
+   "ru": "свет"
+  },
+  "states": [
+   "g",
+   "g",
+   "g",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "C2H5OH",
+   "O2"
+  ],
+  "rhs": [
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   3,
+   2,
+   3
+  ],
+  "cond": "đốt",
+  "type": "cháy / oxi hoá - khử",
+  "phenomenon": "Cháy với ngọn lửa xanh nhạt.",
+  "net": "",
+  "equation": "C2H5OH + O2 -> CO2 + H2O",
+  "condKey": [
+   "burn"
+  ],
+  "condText": {
+   "vi": "đốt cháy trong oxi",
+   "en": "burning in oxygen",
+   "fr": "combustion dans l'oxygène",
+   "ru": "горение в кислороде"
+  },
+  "states": [
+   "l",
+   "g",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "C6H12O6",
+   "O2"
+  ],
+  "rhs": [
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   6,
+   6,
+   6
+  ],
+  "cond": "hô hấp tế bào",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Hô hấp tạo cacbon đioxit và nước.",
+  "net": "",
+  "equation": "C6H12O6 + O2 -> CO2 + H2O",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Fe",
+   "S"
+  ],
+  "rhs": [
+   "FeS"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Sắt tác dụng với lưu huỳnh tạo sắt(II) sunfua màu đen.",
+  "net": "",
+  "equation": "Fe + S -> FeS",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "unknown",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Cu",
+   "S"
+  ],
+  "rhs": [
+   "CuS"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Đồng tác dụng với lưu huỳnh tạo đồng(II) sunfua đen.",
+  "net": "",
+  "equation": "Cu + S -> CuS",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "unknown",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Zn",
+   "S"
+  ],
+  "rhs": [
+   "ZnS"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Kẽm cháy trong lưu huỳnh tạo kẽm sunfua trắng.",
+  "net": "",
+  "equation": "Zn + S -> ZnS",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "unknown",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Na",
+   "S"
+  ],
+  "rhs": [
+   "Na2S"
+  ],
+  "coeff": [
+   2,
+   1,
+   1
+  ],
+  "cond": "đun nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Natri tác dụng mãnh liệt với lưu huỳnh.",
+  "net": "",
+  "equation": "Na + S -> Na2S",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "unknown",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "C",
+   "O2"
+  ],
+  "rhs": [
+   "CO"
+  ],
+  "coeff": [
+   2,
+   1,
+   2
+  ],
+  "cond": "thiếu oxi, đun nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Cacbon cháy không hoàn toàn tạo khí CO độc, không màu.",
+  "net": "",
+  "equation": "C + O2 -> CO",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "unknown",
+   "g",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "S",
+   "O2"
+  ],
+  "rhs": [
+   "SO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "đốt",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Lưu huỳnh cháy với ngọn lửa xanh, tạo khí mùi hắc.",
+  "net": "",
+  "equation": "S + O2 -> SO2",
+  "condKey": [
+   "burn"
+  ],
+  "condText": {
+   "vi": "đốt cháy trong oxi",
+   "en": "burning in oxygen",
+   "fr": "combustion dans l'oxygène",
+   "ru": "горение в кислороде"
+  },
+  "states": [
+   "unknown",
+   "g",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "P",
+   "O2"
+  ],
+  "rhs": [
+   "P2O5"
+  ],
+  "coeff": [
+   4,
+   5,
+   2
+  ],
+  "cond": "đốt",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Photpho cháy sáng, tạo khói trắng điphotpho pentaoxit.",
+  "net": "",
+  "equation": "P + O2 -> P2O5",
+  "condKey": [
+   "burn"
+  ],
+  "condText": {
+   "vi": "đốt cháy trong oxi",
+   "en": "burning in oxygen",
+   "fr": "combustion dans l'oxygène",
+   "ru": "горение в кислороде"
+  },
+  "states": [
+   "unknown",
+   "g",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "N2",
+   "H2"
+  ],
+  "rhs": [
+   "NH3"
+  ],
+  "coeff": [
+   1,
+   3,
+   2
+  ],
+  "cond": "nhiệt độ cao, áp suất cao, xúc tác Fe",
+  "type": "hoá hợp",
+  "phenomenon": "Tổng hợp amoniac (quá trình Haber).",
+  "net": "",
+  "equation": "N2 + H2 -> NH3",
+  "condKey": [
+   "heat-catalyst",
+   "high-p-c"
+  ],
+  "condText": {
+   "vi": "đun nóng, có xúc tác",
+   "en": "heating with a catalyst",
+   "fr": "chauffage avec catalyseur",
+   "ru": "нагревание с катализатором"
+  },
+  "states": [
+   "g",
+   "g",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "SO2",
+   "O2"
+  ],
+  "rhs": [
+   "SO3"
+  ],
+  "coeff": [
+   2,
+   1,
+   2
+  ],
+  "cond": "đun nóng, xúc tác V2O5",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Oxi hoá lưu huỳnh đioxit thành lưu huỳnh trioxit.",
+  "net": "",
+  "equation": "SO2 + O2 -> SO3",
+  "condKey": [
+   "heat",
+   "heat-catalyst"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "g",
+   "g",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "SO3",
+   "H2O"
+  ],
+  "rhs": [
+   "H2SO4"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Lưu huỳnh trioxit tan trong nước tạo axit sunfuric.",
+  "net": "",
+  "equation": "SO3 + H2O -> H2SO4",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "P2O5",
+   "H2O"
+  ],
+  "rhs": [
+   "H3PO4"
+  ],
+  "coeff": [
+   1,
+   3,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Điphotpho pentaoxit tan trong nước tạo axit photphoric.",
+  "net": "",
+  "equation": "P2O5 + H2O -> H3PO4",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Na2O",
+   "H2O"
+  ],
+  "rhs": [
+   "NaOH"
+  ],
+  "coeff": [
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Natri oxit tan trong nước tạo dung dịch kiềm mạnh.",
+  "net": "",
+  "equation": "Na2O + H2O -> NaOH",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "K2O",
+   "H2O"
+  ],
+  "rhs": [
+   "KOH"
+  ],
+  "coeff": [
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Kali oxit tan trong nước tạo dung dịch kiềm mạnh.",
+  "net": "",
+  "equation": "K2O + H2O -> KOH",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "BaO",
+   "H2O"
+  ],
+  "rhs": [
+   "Ba(OH)2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Bari oxit tan trong nước tạo bari hiđroxit.",
+  "net": "",
+  "equation": "BaO + H2O -> Ba(OH)2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Mg",
+   "HCl"
+  ],
+  "rhs": [
+   "MgCl2",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Magie tan nhanh; bọt khí hiđro thoát ra.",
+  "net": "",
+  "equation": "Mg + HCl -> MgCl2 + H2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Fe",
+   "H2SO4"
+  ],
+  "rhs": [
+   "FeSO4",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "axit loãng, phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Sắt tan trong axit loãng; khí hiđro thoát ra.",
+  "net": "",
+  "equation": "Fe + H2SO4 -> FeSO4 + H2",
+  "condKey": [
+   "dilute-acid",
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường, axit loãng",
+   "en": "dilute acid, room temperature",
+   "fr": "acide dilué, température ambiante",
+   "ru": "разбавленная кислота, комнатная температура"
+  },
+  "states": [
+   "s",
+   "l",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Na2SO3",
+   "HCl"
+  ],
+  "rhs": [
+   "NaCl",
+   "SO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Khí lưu huỳnh đioxit mùi hắc thoát ra.",
+  "net": "",
+  "equation": "Na2SO3 + HCl -> NaCl + SO2 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "NaHCO3",
+   "HCl"
+  ],
+  "rhs": [
+   "NaCl",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit.",
+  "net": "",
+  "equation": "NaHCO3 + HCl -> NaCl + CO2 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "NaHSO4",
+   "NaOH"
+  ],
+  "rhs": [
+   "Na2SO4",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà",
+  "phenomenon": "Natri hiđrosunfat bị trung hoà bởi kiềm.",
+  "net": "",
+  "equation": "NaHSO4 + NaOH -> Na2SO4 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Fe",
+   "FeCl3"
+  ],
+  "rhs": [
+   "FeCl2"
+  ],
+  "coeff": [
+   1,
+   2,
+   3
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Sắt tan trong dung dịch sắt(III) clorua.",
+  "net": "",
+  "equation": "Fe + FeCl3 -> FeCl2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Cu",
+   "FeCl3"
+  ],
+  "rhs": [
+   "CuCl2",
+   "FeCl2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Đồng tan trong dung dịch sắt(III) clorua; dung dịch hoá xanh.",
+  "net": "",
+  "equation": "Cu + FeCl3 -> CuCl2 + FeCl2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Cl2",
+   "NaBr"
+  ],
+  "rhs": [
+   "NaCl",
+   "Br2"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Clo đẩy brom khỏi dung dịch muối; brom màu nâu đỏ tạo thành.",
+  "net": "",
+  "equation": "Cl2 + NaBr -> NaCl + Br2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "g",
+   "s",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Cl2",
+   "NaI"
+  ],
+  "rhs": [
+   "NaCl",
+   "I2"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Clo đẩy iot khỏi dung dịch muối; iot tím đen tạo thành.",
+  "net": "",
+  "equation": "Cl2 + NaI -> NaCl + I2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "g",
+   "s",
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Br2",
+   "NaI"
+  ],
+  "rhs": [
+   "NaBr",
+   "I2"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Brom đẩy iot khỏi dung dịch muối.",
+  "net": "",
+  "equation": "Br2 + NaI -> NaBr + I2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "l",
+   "s",
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "FeCl2",
+   "Cl2"
+  ],
+  "rhs": [
+   "FeCl3"
+  ],
+  "coeff": [
+   2,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Clo oxi hoá sắt(II) thành sắt(III).",
+  "net": "",
+  "equation": "FeCl2 + Cl2 -> FeCl3",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "NaOH",
+   "NaHCO3"
+  ],
+  "rhs": [
+   "Na2CO3",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + bazơ",
+  "phenomenon": "Không có hiện tượng rõ nếu không có chất chỉ thị.",
+  "net": "",
+  "equation": "NaOH + NaHCO3 -> Na2CO3 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "KClO3"
+  ],
+  "rhs": [
+   "KCl",
+   "O2"
+  ],
+  "coeff": [
+   2,
+   2,
+   3
+  ],
+  "cond": "nung, xúc tác MnO2",
+  "type": "phân huỷ",
+  "phenomenon": "Kali clorat phân huỷ giải phóng khí oxi.",
+  "net": "",
+  "equation": "KClO3 -> KCl + O2",
+  "condKey": [
+   "heat",
+   "heat-catalyst"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "KMnO4"
+  ],
+  "rhs": [
+   "K2MnO4",
+   "MnO2",
+   "O2"
+  ],
+  "coeff": [
+   2,
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "phân huỷ",
+  "phenomenon": "Kali pemanganat phân huỷ, giải phóng khí oxi.",
+  "net": "",
+  "equation": "KMnO4 -> K2MnO4 + MnO2 + O2",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "H2O2"
+  ],
+  "rhs": [
+   "H2O",
+   "O2"
+  ],
+  "coeff": [
+   2,
+   2,
+   1
+  ],
+  "cond": "xúc tác MnO2",
+  "type": "phân huỷ",
+  "phenomenon": "Oxi già sủi bọt khí oxi.",
+  "net": "",
+  "equation": "H2O2 -> H2O + O2",
+  "condKey": [
+   "heat-catalyst"
+  ],
+  "condText": {
+   "vi": "đun nóng, có xúc tác",
+   "en": "heating with a catalyst",
+   "fr": "chauffage avec catalyseur",
+   "ru": "нагревание с катализатором"
+  },
+  "states": [
+   "l",
+   "l",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "CaC2",
+   "H2O"
+  ],
+  "rhs": [
+   "Ca(OH)2",
+   "C2H2"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "phân huỷ / tạo khí",
+  "phenomenon": "Đất đèn sủi bọt khí axetilen.",
+  "net": "",
+  "equation": "CaC2 + H2O -> Ca(OH)2 + C2H2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "C2H4",
+   "H2O"
+  ],
+  "rhs": [
+   "C2H5OH"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "xúc tác axit, đun nóng",
+  "type": "hoá hợp",
+  "phenomenon": "Etilen cộng nước tạo etanol.",
+  "net": "",
+  "equation": "C2H4 + H2O -> C2H5OH",
+  "condKey": [
+   "hot-conc-acid",
+   "heat",
+   "heat-catalyst"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "g",
+   "l",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "C2H2",
+   "H2"
+  ],
+  "rhs": [
+   "C2H6"
+  ],
+  "coeff": [
+   1,
+   2,
+   1
+  ],
+  "cond": "xúc tác Ni, đun nóng",
+  "type": "hoá hợp",
+  "phenomenon": "Axetilen cộng hiđro tạo etan.",
+  "net": "",
+  "equation": "C2H2 + H2 -> C2H6",
+  "condKey": [
+   "heat",
+   "heat-catalyst"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "g",
+   "g",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "CH3COOH",
+   "NaOH"
+  ],
+  "rhs": [
+   "CH3COONa",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà",
+  "phenomenon": "Axit axetic bị trung hoà bởi kiềm.",
+  "net": "",
+  "equation": "CH3COOH + NaOH -> CH3COONa + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "l",
+   "s",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "CH3COOH",
+   "C2H5OH"
+  ],
+  "rhs": [
+   "CH3COOC2H5",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "xúc tác H2SO4 đặc, đun nóng",
+  "type": "este hoá",
+  "phenomenon": "Tạo etyl axetat có mùi thơm.",
+  "net": "",
+  "equation": "CH3COOH + C2H5OH -> CH3COOC2H5 + H2O",
+  "condKey": [
+   "concentrated-acid",
+   "heat",
+   "heat-catalyst"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường, axit đặc (nồng độ cao)",
+   "en": "concentrated acid, room temperature",
+   "fr": "acide concentré, température ambiante",
+   "ru": "концентрированная кислота, комнатная температура"
+  },
+  "states": [
+   "l",
+   "l",
+   "l",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "CH3COOH",
+   "Na2CO3"
+  ],
+  "rhs": [
+   "CH3COONa",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   2,
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit.",
+  "net": "",
+  "equation": "CH3COOH + Na2CO3 -> CH3COONa + CO2 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "l",
+   "s",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Fe3O4",
+   "H2"
+  ],
+  "rhs": [
+   "Fe",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   4,
+   3,
+   4
+  ],
+  "cond": "nung nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Sắt từ oxit bị khử thành sắt.",
+  "net": "",
+  "equation": "Fe3O4 + H2 -> Fe + H2O",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Fe2O3",
+   "CO"
+  ],
+  "rhs": [
+   "Fe",
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   3,
+   2,
+   3
+  ],
+  "cond": "nhiệt độ cao (lò cao)",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Sắt(III) oxit bị khử bởi CO trong lò cao.",
+  "net": "",
+  "equation": "Fe2O3 + CO -> Fe + CO2",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "CuO",
+   "CO"
+  ],
+  "rhs": [
+   "Cu",
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Bột đen chuyển thành đồng đỏ.",
+  "net": "",
+  "equation": "CuO + CO -> Cu + CO2",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Al",
+   "Cl2"
+  ],
+  "rhs": [
+   "AlCl3"
+  ],
+  "coeff": [
+   2,
+   3,
+   2
+  ],
+  "cond": "đốt nóng",
+  "type": "hoá hợp / oxi hoá - khử",
+  "phenomenon": "Nhôm cháy trong clo tạo khói trắng.",
+  "net": "",
+  "equation": "Al + Cl2 -> AlCl3",
+  "condKey": [
+   "heat",
+   "burn"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "AgNO3",
+   "HCl"
+  ],
+  "rhs": [
+   "AgCl",
+   "HNO3"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng AgCl xuất hiện.",
+  "net": "",
+  "equation": "AgNO3 + HCl -> AgCl + HNO3",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "BaCl2",
+   "H2SO4"
+  ],
+  "rhs": [
+   "BaSO4",
+   "HCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng BaSO4 không tan trong axit.",
+  "net": "",
+  "equation": "BaCl2 + H2SO4 -> BaSO4 + HCl",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Ba(OH)2",
+   "H2SO4"
+  ],
+  "rhs": [
+   "BaSO4",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà / tạo tủa",
+  "phenomenon": "Kết tủa trắng BaSO4 xuất hiện; phản ứng toả nhiệt.",
+  "net": "",
+  "equation": "Ba(OH)2 + H2SO4 -> BaSO4 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Ca(OH)2",
+   "Na2CO3"
+  ],
+  "rhs": [
+   "CaCO3",
+   "NaOH"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng CaCO3 xuất hiện.",
+  "net": "",
+  "equation": "Ca(OH)2 + Na2CO3 -> CaCO3 + NaOH",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "FeSO4",
+   "NaOH"
+  ],
+  "rhs": [
+   "Fe(OH)2",
+   "Na2SO4"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng lục Fe(OH)2, hoá nâu đỏ trong không khí.",
+  "net": "",
+  "equation": "FeSO4 + NaOH -> Fe(OH)2 + Na2SO4",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "CuO",
+   "H2SO4"
+  ],
+  "rhs": [
+   "CuSO4",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + oxit bazơ",
+  "phenomenon": "Bột đen tan; dung dịch xanh lam.",
+  "net": "",
+  "equation": "CuO + H2SO4 -> CuSO4 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Al2O3",
+   "HCl"
+  ],
+  "rhs": [
+   "AlCl3",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   6,
+   2,
+   3
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + oxit bazơ",
+  "phenomenon": "Nhôm oxit tan trong axit.",
+  "net": "",
+  "equation": "Al2O3 + HCl -> AlCl3 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Al(OH)3",
+   "NaOH"
+  ],
+  "rhs": [
+   "NaAlO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "axit + bazơ",
+  "phenomenon": "Kết tủa keo trắng tan trong kiềm dư tạo natri aluminat.",
+  "net": "",
+  "equation": "Al(OH)3 + NaOH -> NaAlO2 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "NH3",
+   "HCl"
+  ],
+  "rhs": [
+   "NH4Cl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "hoá hợp",
+  "phenomenon": "Khói trắng amoni clorua tạo thành.",
+  "net": "",
+  "equation": "NH3 + HCl -> NH4Cl",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "g",
+   "g",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "NaHSO3",
+   "NaOH"
+  ],
+  "rhs": [
+   "Na2SO3",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "trung hoà",
+  "phenomenon": "Natri hiđrosunfit bị trung hoà bởi kiềm.",
+  "net": "",
+  "equation": "NaHSO3 + NaOH -> Na2SO3 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "K2CO3",
+   "HCl"
+  ],
+  "rhs": [
+   "KCl",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit.",
+  "net": "",
+  "equation": "K2CO3 + HCl -> KCl + CO2 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "BaCO3",
+   "HCl"
+  ],
+  "rhs": [
+   "BaCl2",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "tạo khí",
+  "phenomenon": "Sủi bọt khí cacbon đioxit; bari cacbonat tan.",
+  "net": "",
+  "equation": "BaCO3 + HCl -> BaCl2 + CO2 + H2O",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "MgCO3"
+  ],
+  "rhs": [
+   "MgO",
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "phân huỷ",
+  "phenomenon": "Magie cacbonat phân huỷ; khí cacbon đioxit thoát ra.",
+  "net": "",
+  "equation": "MgCO3 -> MgO + CO2",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "BaCO3"
+  ],
+  "rhs": [
+   "BaO",
+   "CO2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng mạnh",
+  "type": "phân huỷ",
+  "phenomenon": "Bari cacbonat phân huỷ; khí cacbon đioxit thoát ra.",
+  "net": "",
+  "equation": "BaCO3 -> BaO + CO2",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "NH4HCO3"
+  ],
+  "rhs": [
+   "NH3",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "phân huỷ",
+  "phenomenon": "Amoni hiđrocacbonat phân huỷ hoàn toàn thành khí.",
+  "net": "",
+  "equation": "NH4HCO3 -> NH3 + CO2 + H2O",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "g",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "PbO",
+   "H2"
+  ],
+  "rhs": [
+   "Pb",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Chì(II) oxit bị khử thành chì kim loại.",
+  "net": "",
+  "equation": "PbO + H2 -> Pb + H2O",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Cu2O",
+   "H2"
+  ],
+  "rhs": [
+   "Cu",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   2,
+   1
+  ],
+  "cond": "nung nóng",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Đồng(I) oxit bị khử thành đồng kim loại.",
+  "net": "",
+  "equation": "Cu2O + H2 -> Cu + H2O",
+  "condKey": [
+   "heat"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  },
+  "states": [
+   "s",
+   "g",
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Na2O2",
+   "H2O"
+  ],
+  "rhs": [
+   "NaOH",
+   "O2"
+  ],
+  "coeff": [
+   2,
+   2,
+   4,
+   1
+  ],
+  "cond": "phòng thí nghiệm",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Natri peroxit tan, giải phóng khí oxi.",
+  "net": "",
+  "equation": "Na2O2 + H2O -> NaOH + O2",
+  "condKey": [
+   "room-temp"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l",
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "NaAlO2",
+   "H2O",
+   "HCl"
+  ],
+  "rhs": [
+   "Al(OH)3",
+   "NaCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "cho HCl từ từ",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa keo trắng Al(OH)3 xuất hiện.",
+  "net": "",
+  "equation": "NaAlO2 + H2O + HCl -> Al(OH)3 + NaCl",
+  "condKey": [
+   "pour-slowly"
+  ],
+  "condText": {
+   "vi": "cho từ từ đến dư",
+   "en": "added slowly to excess",
+   "fr": "ajouté lentement en excès",
+   "ru": "добавляют медленно, в избытке"
+  },
+  "states": [
+   "s",
+   "l",
+   "g",
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Cu",
+   "HCl"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Đồng đứng sau hiđro trong dãy hoạt động hoá học, nên không đẩy được hiđro khỏi axit loãng.",
+  "net": "",
+  "equation": "Cu + HCl -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Đồng đứng sau hiđro trong dãy hoạt động hoá học, nên không đẩy được hiđro khỏi axit loãng.",
+  "reason_en": "Copper is below hydrogen in the reactivity series, so it cannot displace hydrogen from a dilute acid.",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Ag",
+   "HCl"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Bạc đứng sau hiđro và rất kém hoạt động; không phản ứng với axit clohiđric.",
+  "net": "",
+  "equation": "Ag + HCl -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Bạc đứng sau hiđro và rất kém hoạt động; không phản ứng với axit clohiđric.",
+  "reason_en": "Silver is below hydrogen and is very unreactive; it does not react with hydrochloric acid.",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Au",
+   "HCl"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Vàng là kim loại kém hoạt động nhất; không phản ứng với axit clohiđric.",
+  "net": "",
+  "equation": "Au + HCl -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Vàng là kim loại kém hoạt động nhất; không phản ứng với axit clohiđric.",
+  "reason_en": "Gold is the least reactive metal here; it does not react with hydrochloric acid.",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "Cu",
+   "ZnSO4"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Đồng đứng sau kẽm trong dãy hoạt động, nên không đẩy được kẽm khỏi muối.",
+  "net": "",
+  "equation": "Cu + ZnSO4 -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Đồng đứng sau kẽm trong dãy hoạt động, nên không đẩy được kẽm khỏi muối.",
+  "reason_en": "Copper is less reactive than zinc, so it cannot displace zinc from its salt.",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Cu",
+   "FeSO4"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Đồng đứng sau sắt trong dãy hoạt động, nên không đẩy được sắt khỏi muối.",
+  "net": "",
+  "equation": "Cu + FeSO4 -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Đồng đứng sau sắt trong dãy hoạt động, nên không đẩy được sắt khỏi muối.",
+  "reason_en": "Copper is less reactive than iron, so it cannot displace iron from its salt.",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Zn",
+   "MgSO4"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Kẽm đứng sau magie trong dãy hoạt động, nên không đẩy được magie khỏi muối.",
+  "net": "",
+  "equation": "Zn + MgSO4 -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Kẽm đứng sau magie trong dãy hoạt động, nên không đẩy được magie khỏi muối.",
+  "reason_en": "Zinc is less reactive than magnesium, so it cannot displace magnesium from its salt.",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Na2SO4",
+   "HCl"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Không tạo kết tủa, khí hay nước, nên không có phản ứng xảy ra.",
+  "net": "",
+  "equation": "Na2SO4 + HCl -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Không tạo kết tủa, khí hay nước, nên không có phản ứng xảy ra.",
+  "reason_en": "No precipitate, gas or water forms, so no reaction occurs.",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "g"
+  ]
+ },
+ {
+  "lhs": [
+   "NaCl",
+   "KNO3"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Cả bốn ion đều tan và không kết hợp tạo chất mới, nên không có phản ứng.",
+  "net": "",
+  "equation": "NaCl + KNO3 -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Cả bốn ion đều tan và không kết hợp tạo chất mới, nên không có phản ứng.",
+  "reason_en": "All four ions stay in solution and form no new substance, so no reaction occurs.",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Fe2O3",
+   "NaOH"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "nhiệt độ thường",
+  "type": "không xảy ra",
+  "phenomenon": "Sắt(III) oxit là oxit bazơ không tan, không phản ứng với dung dịch kiềm.",
+  "net": "",
+  "equation": "Fe2O3 + NaOH -> (không phản ứng)",
+  "noReaction": true,
+  "reason_vi": "Sắt(III) oxit là oxit bazơ không tan, không phản ứng với dung dịch kiềm.",
+  "reason_en": "Iron(III) oxide is an insoluble basic oxide; it does not react with an alkaline solution.",
+  "condKey": [
+   "normal"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "s"
+  ]
+ },
+ {
+  "lhs": [
+   "Fe",
+   "H2SO4"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "axit đặc, nguội",
+  "type": "không xảy ra",
+  "phenomenon": "Sắt bị thụ động hoá trong axit sunfuric đặc nguội: lớp oxit bảo vệ ngăn phản ứng.",
+  "net": "",
+  "equation": "Fe + H2SO4 -> ",
+  "noReaction": true,
+  "reason_vi": "Sắt bị thụ động hoá trong axit sunfuric đặc nguội: lớp oxit bảo vệ ngăn phản ứng.",
+  "reason_en": "Iron is passivated by cold concentrated sulfuric acid: a protective oxide layer stops the reaction.",
+  "conditional": true,
+  "condKey": [
+   "hot-conc-acid"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "Al",
+   "HNO3"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "axit đặc, nguội",
+  "type": "không xảy ra",
+  "phenomenon": "Nhôm bị thụ động hoá trong axit nitric đặc nguội: lớp oxit bảo vệ ngăn phản ứng.",
+  "net": "",
+  "equation": "Al + HNO3 -> ",
+  "noReaction": true,
+  "reason_vi": "Nhôm bị thụ động hoá trong axit nitric đặc nguội: lớp oxit bảo vệ ngăn phản ứng.",
+  "reason_en": "Aluminium is passivated by cold concentrated nitric acid: a protective oxide layer stops the reaction.",
+  "conditional": true,
+  "condKey": [
+   "hot-conc-acid"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  },
+  "states": [
+   "s",
+   "l"
+  ]
+ },
+ {
+  "lhs": [
+   "C2H4",
+   "O2"
+  ],
+  "rhs": [
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   3,
+   2,
+   2
+  ],
+  "cond": "burn",
+  "type": "cháy / oxi hoá - khử",
+  "phenomenon": "Etilen cháy sáng, tạo CO2 và hơi nước.",
+  "phenomenon_en": "Ethylene burns with a bright flame, making carbon dioxide and water.",
+  "net": "",
+  "equation": "C2H4 + O2 -> CO2 + H2O",
+  "states": [
+   "g",
+   "g",
+   "g",
+   "l"
+  ],
+  "condText": {
+   "vi": "đốt cháy trong oxi",
+   "en": "burning in oxygen",
+   "fr": "combustion dans l'oxygène",
+   "ru": "горение в кислороде"
+  }
+ },
+ {
+  "lhs": [
+   "Al",
+   "Cr2O3"
+  ],
+  "rhs": [
+   "Cr",
+   "Al2O3"
+  ],
+  "coeff": [
+   2,
+   1,
+   2,
+   1
+  ],
+  "cond": "heat-strong",
+  "type": "oxi hoá - khử (nhiệt nhôm)",
+  "phenomenon": "Nhôm khử Cr2O3 nóng đỏ tạo crom kim loại.",
+  "phenomenon_en": "Aluminium reduces hot chromium(III) oxide to chromium metal.",
+  "net": "",
+  "equation": "Al + Cr2O3 -> Cr + Al2O3",
+  "states": [
+   "s",
+   "unknown",
+   "s",
+   "s"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "H2",
+   "Fe2O3"
+  ],
+  "rhs": [
+   "Fe",
+   "H2O"
+  ],
+  "coeff": [
+   3,
+   1,
+   2,
+   3
+  ],
+  "cond": "heat",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Bột sắt(III) oxit đỏ nâu chuyển thành sắt xám khi đun nóng trong H2.",
+  "phenomenon_en": "Red-brown iron(III) oxide turns grey iron when heated in hydrogen.",
+  "net": "",
+  "equation": "H2 + Fe2O3 -> Fe + H2O",
+  "states": [
+   "g",
+   "s",
+   "s",
+   "l"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  }
+ },
+ {
+  "lhs": [
+   "Mg",
+   "H2SO4"
+  ],
+  "rhs": [
+   "MgSO4",
+   "H2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "dilute-acid",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Kim loại Mg tan trong axit sunfuric loãng, có khí H2 thoát ra.",
+  "phenomenon_en": "Magnesium dissolves in dilute sulfuric acid, hydrogen is released.",
+  "net": "",
+  "equation": "Mg + H2SO4 -> MgSO4 + H2",
+  "states": [
+   "s",
+   "l",
+   "s",
+   "g"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường, axit loãng",
+   "en": "dilute acid, room temperature",
+   "fr": "acide dilué, température ambiante",
+   "ru": "разбавленная кислота, комнатная температура"
+  }
+ },
+ {
+  "lhs": [
+   "Fe2O3",
+   "HCl"
+  ],
+  "rhs": [
+   "FeCl3",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   6,
+   2,
+   3
+  ],
+  "cond": "heat",
+  "type": "axit + oxit bazơ",
+  "phenomenon": "Oxit sắt(III) màu đỏ nâu tan trong axit tạo dung dịch vàng nâu.",
+  "phenomenon_en": "Red-brown iron(III) oxide dissolves in acid, giving a yellow-brown solution.",
+  "net": "",
+  "equation": "Fe2O3 + HCl -> FeCl3 + H2O",
+  "states": [
+   "s",
+   "g",
+   "s",
+   "l"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  }
+ },
+ {
+  "lhs": [
+   "Na2CO3",
+   "HCl"
+  ],
+  "rhs": [
+   "NaCl",
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   2,
+   2,
+   1,
+   1
+  ],
+  "cond": "room",
+  "type": "tạo khí",
+  "phenomenon": "Muối cacbonat sủi bọt khí CO2 trong axit.",
+  "phenomenon_en": "Carbonate salt fizzes with carbon dioxide in acid.",
+  "net": "",
+  "equation": "Na2CO3 + HCl -> NaCl + CO2 + H2O",
+  "states": [
+   "s",
+   "g",
+   "s",
+   "g",
+   "l"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "AgNO3",
+   "NaCl"
+  ],
+  "rhs": [
+   "AgCl",
+   "NaNO3"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "room-aq",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Xuất hiện kết tủa trắng không tan trong nước.",
+  "phenomenon_en": "A white precipitate insoluble in water appears.",
+  "net": "",
+  "equation": "AgNO3 + NaCl -> AgCl + NaNO3",
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "BaCl2",
+   "Na2SO4"
+  ],
+  "rhs": [
+   "BaSO4",
+   "NaCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "room-aq",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng BaSO4 xuất hiện.",
+  "phenomenon_en": "White barium sulfate precipitate appears.",
+  "net": "",
+  "equation": "BaCl2 + Na2SO4 -> BaSO4 + NaCl",
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "CaCl2",
+   "Na2CO3"
+  ],
+  "rhs": [
+   "CaCO3",
+   "NaCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "room-aq",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa trắng CaCO3 xuất hiện.",
+  "phenomenon_en": "White calcium carbonate precipitate appears.",
+  "net": "",
+  "equation": "CaCl2 + Na2CO3 -> CaCO3 + NaCl",
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "FeCl3",
+   "NaOH"
+  ],
+  "rhs": [
+   "Fe(OH)3",
+   "NaCl"
+  ],
+  "coeff": [
+   1,
+   3,
+   1,
+   3
+  ],
+  "cond": "room-aq",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa nâu đỏ Fe(OH)3 xuất hiện.",
+  "phenomenon_en": "Red-brown iron(III) hydroxide precipitate appears.",
+  "net": "",
+  "equation": "FeCl3 + NaOH -> Fe(OH)3 + NaCl",
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "CuSO4",
+   "NaOH"
+  ],
+  "rhs": [
+   "Cu(OH)2",
+   "Na2SO4"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   1
+  ],
+  "cond": "room-aq",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa xanh lam Cu(OH)2 xuất hiện.",
+  "phenomenon_en": "Blue copper(II) hydroxide precipitate appears.",
+  "net": "",
+  "equation": "CuSO4 + NaOH -> Cu(OH)2 + Na2SO4",
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "Pb(NO3)2",
+   "KI"
+  ],
+  "rhs": [
+   "PbI2",
+   "KNO3"
+  ],
+  "coeff": [
+   1,
+   2,
+   1,
+   2
+  ],
+  "cond": "room-aq",
+  "type": "trao đổi / tạo tủa",
+  "phenomenon": "Kết tủa vàng tươi PbI2 xuất hiện.",
+  "phenomenon_en": "Bright yellow lead(II) iodide precipitate appears.",
+  "net": "",
+  "equation": "Pb(NO3)2 + KI -> PbI2 + KNO3",
+  "states": [
+   "s",
+   "unknown",
+   "unknown",
+   "s"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "NaOH",
+   "HNO3"
+  ],
+  "rhs": [
+   "NaNO3",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "room-aq",
+  "type": "trung hoà",
+  "phenomenon": "Dung dịch bazơ bị trung hoà bởi axit, không có hiện tượng rõ ngoài thay đổi chỉ thị.",
+  "phenomenon_en": "Base solution is neutralised by acid; only an indicator changes.",
+  "net": "",
+  "equation": "NaOH + HNO3 -> NaNO3 + H2O",
+  "states": [
+   "s",
+   "l",
+   "s",
+   "l"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "Ca(OH)2",
+   "CO2"
+  ],
+  "rhs": [
+   "CaCO3",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "room",
+  "type": "tạo tủa / tạo khí",
+  "phenomenon": "Nước vôi trong đục dần do CaCO3 tạo thành, dùng nhận biết CO2.",
+  "phenomenon_en": "Lime water turns cloudy with CaCO3; this tests for carbon dioxide.",
+  "net": "",
+  "equation": "Ca(OH)2 + CO2 -> CaCO3 + H2O",
+  "states": [
+   "s",
+   "g",
+   "s",
+   "l"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "NH4Cl"
+  ],
+  "rhs": [
+   "NH3",
+   "HCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "heat",
+  "type": "phân huỷ",
+  "phenomenon": "Đun nóng NH4Cl tạo khói trắng do NH3 và HCl kết hợp lại ở phần lạnh.",
+  "phenomenon_en": "Heating ammonium chloride gives white fumes where NH3 and HCl recombine.",
+  "net": "",
+  "equation": "NH4Cl -> NH3 + HCl",
+  "states": [
+   "s",
+   "g",
+   "g"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  }
+ },
+ {
+  "lhs": [
+   "Cu(OH)2"
+  ],
+  "rhs": [
+   "CuO",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "heat",
+  "type": "phân huỷ",
+  "phenomenon": "Kết tủa xanh lam chuyển thành bột đen khi đun nóng.",
+  "phenomenon_en": "Blue precipitate turns into black powder on heating.",
+  "net": "",
+  "equation": "Cu(OH)2 -> CuO + H2O",
+  "states": [
+   "s",
+   "s",
+   "l"
+  ],
+  "condText": {
+   "vi": "nung nóng mạnh",
+   "en": "strong heating",
+   "fr": "fort chauffage",
+   "ru": "сильное нагревание"
+  }
+ },
+ {
+  "lhs": [
+   "Zn",
+   "CuSO4"
+  ],
+  "rhs": [
+   "ZnSO4",
+   "Cu"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "cond": "room-aq",
+  "type": "thế / oxi hoá - khử",
+  "phenomenon": "Kẽm bị ăn mòn, đồng đỏ bám ngoài, dung dịch mất màu xanh.",
+  "phenomenon_en": "Zinc is eaten away, red copper coats it, the blue colour fades.",
+  "net": "",
+  "equation": "Zn + CuSO4 -> ZnSO4 + Cu",
+  "states": [
+   "s",
+   "s",
+   "s",
+   "s"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "FeSO4",
+   "KMnO4",
+   "H2SO4"
+  ],
+  "rhs": [
+   "Fe2(SO4)3",
+   "MnSO4",
+   "K2SO4",
+   "H2O"
+  ],
+  "coeff": [
+   10,
+   2,
+   8,
+   5,
+   2,
+   1,
+   8
+  ],
+  "cond": "room-acid",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Dung dịch tím KMnO4 bị khử thành không màu.",
+  "phenomenon_en": "Purple permanganate solution is reduced to colourless.",
+  "net": "",
+  "equation": "FeSO4 + KMnO4 + H2SO4 -> Fe2(SO4)3 + MnSO4 + K2SO4 + H2O",
+  "states": [
+   "s",
+   "s",
+   "l",
+   "s",
+   "unknown",
+   "s",
+   "l"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "KI",
+   "Cl2"
+  ],
+  "rhs": [
+   "I2",
+   "KCl"
+  ],
+  "coeff": [
+   2,
+   1,
+   1,
+   2
+  ],
+  "cond": "room",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Dung dịch KI không màu chuyển nâu do I2 tạo thành.",
+  "phenomenon_en": "Colourless potassium iodide solution turns brown with iodine formed.",
+  "net": "",
+  "equation": "KI + Cl2 -> I2 + KCl",
+  "states": [
+   "unknown",
+   "g",
+   "s",
+   "s"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "H2S",
+   "Cl2"
+  ],
+  "rhs": [
+   "S",
+   "HCl"
+  ],
+  "coeff": [
+   1,
+   1,
+   1,
+   2
+  ],
+  "cond": "room",
+  "type": "oxi hoá - khử",
+  "phenomenon": "Khí H2S làm mất màu vàng lục của clo, tạo lưu huỳnh vàng.",
+  "phenomenon_en": "Hydrogen sulfide decolourises chlorine, yellow sulfur forms.",
+  "net": "",
+  "equation": "H2S + Cl2 -> S + HCl",
+  "states": [
+   "g",
+   "g",
+   "unknown",
+   "g"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "C2H4",
+   "Br2"
+  ],
+  "rhs": [
+   "C2H4Br2"
+  ],
+  "coeff": [
+   1,
+   1,
+   1
+  ],
+  "cond": "room",
+  "type": "cộng / oxi hoá - khử",
+  "phenomenon": "Dung dịch brom màu nâu bị mất màu khi sục khí etilen.",
+  "phenomenon_en": "Brown bromine solution loses its colour when ethylene is bubbled through.",
+  "net": "",
+  "equation": "C2H4 + Br2 -> C2H4Br2",
+  "states": [
+   "g",
+   "l",
+   "unknown"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "C2H2",
+   "Br2"
+  ],
+  "rhs": [
+   "C2H2Br4"
+  ],
+  "coeff": [
+   1,
+   2,
+   1
+  ],
+  "cond": "room",
+  "type": "cộng / oxi hoá - khử",
+  "phenomenon": "Etilen và axetilen đều làm mất màu dung dịch brom.",
+  "phenomenon_en": "Both ethene and ethyne decolourise bromine solution.",
+  "net": "",
+  "equation": "C2H2 + Br2 -> C2H2Br4",
+  "states": [
+   "g",
+   "l",
+   "unknown"
+  ],
+  "condText": {
+   "vi": "nhiệt độ thường trong phòng thí nghiệm",
+   "en": "room temperature, school laboratory",
+   "fr": "température ambiante, laboratoire scolaire",
+   "ru": "комнатная температура, школьная лаборатория"
+  }
+ },
+ {
+  "lhs": [
+   "C12H22O11",
+   "O2"
+  ],
+  "rhs": [
+   "CO2",
+   "H2O"
+  ],
+  "coeff": [
+   1,
+   12,
+   12,
+   11
+  ],
+  "cond": "burn",
+  "type": "cháy / oxi hoá - khử",
+  "phenomenon": "Đường cháy trong oxi tạo CO2 và hơi nước.",
+  "phenomenon_en": "Sugar burns in oxygen to carbon dioxide and steam.",
+  "net": "",
+  "equation": "C12H22O11 + O2 -> CO2 + H2O",
+  "states": [
+   "s",
+   "g",
+   "g",
+   "l"
+  ],
+  "condText": {
+   "vi": "đốt cháy trong oxi",
+   "en": "burning in oxygen",
+   "fr": "combustion dans l'oxygène",
+   "ru": "горение в кислороде"
+  }
+ },
+ {
+  "lhs": [
+   "Cr",
+   "H2SO4"
+  ],
+  "rhs": [],
+  "coeff": [],
+  "cond": "thụ động hoá",
+  "type": "cháy / oxi hoá - khử",
+  "phenomenon": "Crom cũng bị thụ động trong axit đặc nguội ở nhiệt độ thường.",
+  "phenomenon_en": "Chromium is also passivated by cold concentrated acid at room temperature.",
+  "net": "",
+  "equation": "Cr + H2SO4 -> ",
+  "states": [
+   "s",
+   "unknown"
+  ],
+  "noReaction": true,
+  "conditional": true,
+  "reason_vi": "Crom cũng bị thụ động trong axit đặc nguội ở nhiệt độ thường.",
+  "reason_en": "Chromium is also passivated by cold concentrated acid at room temperature.",
+  "condText": {
+   "vi": "axit đặc, nguội, nhiệt độ phòng",
+   "en": "cold concentrated acid, room temperature",
+   "fr": "acide concentré froid, température ambiante",
+   "ru": "холодная концентрированная кислота, комнатная температура"
+  }
+ }
+]

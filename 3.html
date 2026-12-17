@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Presentation Studio — SEA/ATLAS</title>
+<meta name="description" content="Presentation Studio for SEA/ATLAS: fourteen country decks, editable slides, full-screen presenting, PDF and Markdown prompt export.">
+<link rel="icon" href="data:,">
+<link rel="preload" href="assets/fonts/atlas/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/atlas/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300..700&display=swap">
+<link rel="stylesheet" href="assets/css/presentation.css?v=20261214w">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><symbol id="flag-id" viewBox="0 0 30 20"><rect width="30" height="10" fill="#ce1126"/><rect y="10" width="30" height="10" fill="#ffffff"/></symbol><symbol id="flag-sg" viewBox="0 0 30 20"><rect width="30" height="10" fill="#ee2536"/><rect y="10" width="30" height="10" fill="#ffffff"/><circle cx="7.0" cy="5" r="3.5" fill="#ffffff"/><circle cx="8.9" cy="5" r="3.1" fill="#ee2536"/><path d="M11.70 2.43L11.85 2.85L12.29 2.86L11.94 3.13L12.06 3.55L11.70 3.30L11.34 3.55L11.46 3.13L11.11 2.86L11.55 2.85ZM13.55 3.78L13.70 4.20L14.14 4.21L13.79 4.47L13.92 4.90L13.55 4.65L13.19 4.90L13.32 4.47L12.96 4.21L13.41 4.20ZM12.85 5.96L12.99 6.38L13.44 6.39L13.08 6.65L13.21 7.08L12.85 6.83L12.48 7.08L12.61 6.65L12.26 6.39L12.70 6.38ZM10.55 5.96L10.70 6.38L11.14 6.39L10.79 6.65L10.92 7.08L10.55 6.83L10.19 7.08L10.32 6.65L9.96 6.39L10.41 6.38ZM9.85 3.78L9.99 4.20L10.44 4.21L10.08 4.47L10.21 4.90L9.85 4.65L9.48 4.90L9.61 4.47L9.26 4.21L9.70 4.20Z" fill="#ffffff"/></symbol><symbol id="flag-my" viewBox="0 0 40 20"><rect y="0.0000" width="40" height="1.4386" fill="#cc0001"/><rect y="1.4286" width="40" height="1.4386" fill="#ffffff"/><rect y="2.8571" width="40" height="1.4386" fill="#cc0001"/><rect y="4.2857" width="40" height="1.4386" fill="#ffffff"/><rect y="5.7143" width="40" height="1.4386" fill="#cc0001"/><rect y="7.1429" width="40" height="1.4386" fill="#ffffff"/><rect y="8.5714" width="40" height="1.4386" fill="#cc0001"/><rect y="10.0000" width="40" height="1.4386" fill="#ffffff"/><rect y="11.4286" width="40" height="1.4386" fill="#cc0001"/><rect y="12.8571" width="40" height="1.4386" fill="#ffffff"/><rect y="14.2857" width="40" height="1.4386" fill="#cc0001"/><rect y="15.7143" width="40" height="1.4386" fill="#ffffff"/><rect y="17.1429" width="40" height="1.4386" fill="#cc0001"/><rect y="18.5714" width="40" height="1.4386" fill="#ffffff"/><rect width="20" height="10" fill="#010066"/><circle cx="8.0" cy="5" r="3.15" fill="#ffcc00"/><circle cx="9.75" cy="5" r="2.9" fill="#010066"/><path d="M14.90 1.65L15.19 3.73L16.35 1.98L15.71 3.98L17.52 2.91L16.07 4.44L18.17 4.25L16.20 5.00L18.17 5.75L16.07 5.56L17.52 7.09L15.71 6.02L16.35 8.02L15.19 6.27L14.90 8.35L14.61 6.27L13.45 8.02L14.09 6.02L12.28 7.09L13.73 5.56L11.63 5.75L13.60 5.00L11.63 4.25L13.73 4.44L12.28 2.91L14.09 3.98L13.45 1.98L14.61 3.73Z" fill="#ffcc00"/></symbol><symbol id="flag-bn" viewBox="0 0 36 18"><rect width="36" height="18" fill="#f7ce00"/><g transform="rotate(-22 18 9)"><rect x="-8" y="4.4" width="52" height="3" fill="#ffffff"/><rect x="-8" y="8" width="52" height="3" fill="#141414"/></g><path d="M18 5.4c1.9 0 2.6 1.7 2.6 3.1 0 1.6-1.1 2.9-2.6 2.9s-2.6-1.3-2.6-2.9c0-1.4.7-3.1 2.6-3.1z" fill="#cf1126"/><path d="M15.2 6.6l1.6-1.1 1.2 1.5-1.7.9zM20.8 6.6l-1.6-1.1-1.2 1.5 1.7.9z" fill="#cf1126"/><rect x="17.4" y="10.6" width="1.2" height="2.6" fill="#cf1126"/></symbol><symbol id="flag-kh" viewBox="0 0 30 20"><rect width="30" height="5" fill="#032ea1"/><rect y="5" width="30" height="10" fill="#e00025"/><rect y="15" width="30" height="5" fill="#032ea1"/><path d="M15 7.2c.45 0 .8 1.5.8 3.1h-1.6c0-1.6.35-3.1.8-3.1z" fill="#ffffff"/><path d="M12.1 8.6c.3 0 .55 1.1.55 2.3h-1.1c0-1.2.25-2.3.55-2.3zM17.9 8.6c.3 0 .55 1.1.55 2.3h-1.1c0-1.2.25-2.3.55-2.3z" fill="#ffffff"/><rect x="10.6" y="10.9" width="8.8" height="2.2" fill="#ffffff"/><path d="M10 13.4h10v.9H10z" fill="#ffffff"/></symbol><symbol id="flag-la" viewBox="0 0 30 20"><rect width="30" height="6" fill="#ce1126"/><rect y="6" width="30" height="8" fill="#002868"/><rect y="14" width="30" height="6" fill="#ce1126"/><circle cx="15" cy="10" r="3" fill="#ffffff"/></symbol><symbol id="flag-mm" viewBox="0 0 30 20"><rect width="30" height="6.67" fill="#fecb00"/><rect y="6.67" width="30" height="6.66" fill="#34b233"/><rect y="13.33" width="30" height="6.67" fill="#ea2839"/><path d="M15.00 5.80L16.03 8.58L18.99 8.70L16.66 10.54L17.47 13.40L15.00 11.75L12.53 13.40L13.34 10.54L11.01 8.70L13.97 8.58Z" fill="#ffffff"/></symbol><symbol id="flag-ph" viewBox="0 0 30 20"><rect width="30" height="10" fill="#0038a8"/><rect y="10" width="30" height="10" fill="#ce1126"/><path d="M0 0h11L0 20z" fill="#ffffff"/><circle cx="3.3" cy="10" r="1.5" fill="#fcd116"/><path d="M6.40 3.05L6.65 3.76L7.40 3.78L6.80 4.23L7.02 4.95L6.40 4.52L5.78 4.95L6.00 4.23L5.40 3.78L6.15 3.76Z" fill="#fcd116"/><path d="M6.40 14.85L6.65 15.56L7.40 15.58L6.80 16.03L7.02 16.75L6.40 16.32L5.78 16.75L6.00 16.03L5.40 15.58L6.15 15.56Z" fill="#fcd116"/><path d="M1.30 8.95L1.55 9.66L2.30 9.68L1.70 10.13L1.92 10.85L1.30 10.42L0.68 10.85L0.90 10.13L0.30 9.68L1.05 9.66Z" fill="#fcd116"/></symbol><symbol id="flag-tl" viewBox="0 0 30 20"><rect width="30" height="20" fill="#dc241f"/><path d="M0 0v20l13-10z" fill="#ffc72c"/><path d="M0 0v20l9-10z" fill="#141414"/><path d="M3.90 7.90L4.40 9.31L5.90 9.35L4.71 10.26L5.13 11.70L3.90 10.85L2.67 11.70L3.09 10.26L1.90 9.35L3.40 9.31Z" fill="#ffffff"/></symbol><symbol id="flag-vn" viewBox="0 0 30 20"><rect width="30" height="20" fill="#da251d"/><path d="M15.00 3.80L16.44 8.02L20.90 8.08L17.33 10.76L18.64 15.02L15.00 12.45L11.36 15.02L12.67 10.76L9.10 8.08L13.56 8.02Z" fill="#ffff00"/></symbol><symbol id="flag-th" viewBox="0 0 30 20"><rect width="30" height="20" fill="#a51931"/><rect y="3.34" width="30" height="13.32" fill="#f4f5f8"/><rect y="6.67" width="30" height="6.66" fill="#2d2a4a"/><symbol id="flag-eng" viewBox="0 0 30 20"><rect width="30" height="20" fill="#ffffff"/><rect x="12" width="6" height="20" fill="#ce1124"/><rect y="7" width="30" height="6" fill="#ce1124"/></symbol><symbol id="flag-fr" viewBox="0 0 30 20"><rect width="10" height="20" fill="#002395"/><rect x="10" width="10" height="20" fill="#ffffff"/><rect x="20" width="10" height="20" fill="#ed2939"/></symbol><symbol id="flag-ru" viewBox="0 0 30 20"><rect width="30" height="6.667" fill="#ffffff"/><rect y="6.667" width="30" height="6.667" fill="#0039a6"/><rect y="13.333" width="30" height="6.667" fill="#d52b1e"/></symbol></symbol></svg>
+<header class="topbar">
+  <button class="burger" id="menu-toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Open menu" data-ui-aria="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="brand">
+    <b>SEA<em>/</em>ATLAS</b>
+    <span data-ui="Presentation Studio">Presentation Studio</span>
+  </div>
+  <div class="deckinfo">
+    <strong id="deck-country">Indonesia</strong>
+    <span id="deck-title">Indonesia · Presentation</span>
+  </div>
+  <div class="actions">
+    <span class="save-state" id="save-state" aria-live="polite">Saved</span>
+    <button class="btn" id="btn-edit" type="button" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4l10-10a2.8 2.8 0 0 0-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></svg>
+      <span data-ui="Edit">Edit</span>
+    </button>
+    <button class="btn btn--primary" id="btn-present" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H4z"/><path d="M12 16v4M8 20h8"/><path d="m10.5 8.5 4 2.5-4 2.5z" fill="currentColor" stroke="none"/></svg>
+      <span class="btn--label" data-ui="Present">Present</span>
+    </button>
+    <div class="menu">
+      <button class="btn" id="menu-export" type="button" aria-haspopup="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4 19h16"/></svg>
+        <span class="btn--label" data-ui="Export">Export</span>
+      </button>
+      <div class="menu__pop" id="menu-export-pop" hidden>
+        <button type="button" id="export-pdf"><span data-ui="Export PDF">Export PDF</span><small data-ui="This deck">This deck</small></button>
+        <button type="button" id="export-pdf-all"><span data-ui="Export PDF">Export PDF</span><small data-ui="All 14 decks">All 14 decks</small></button>
+        <button type="button" id="export-txt"><span data-ui="Export script TXT">Export script TXT</span><small data-ui="One page per slide">One page per slide</small></button>
+        <button type="button" id="export-docx"><span data-ui="Export script DOCX">Export script DOCX</span><small data-ui="One page per slide">One page per slide</small></button>
+        <button type="button" id="export-md"><span data-ui="Export Markdown prompt">Export Markdown prompt</span><small data-ui="Edits and layout included">Edits and layout included</small></button>
+        <hr>
+        <button type="button" id="reset-deck"><span data-ui="Reset this deck">Reset this deck</span><small data-ui="Back to the atlas defaults">Back to the atlas defaults</small></button>
+      </div>
+    </div>
+    <div class="langs" role="group" aria-label="Language" data-ui-aria="Language">
+      <button type="button" data-lang="vi" aria-pressed="false" lang="vi">VI</button>
+      <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
+      <button type="button" data-lang="fr" aria-pressed="false" lang="fr">FR</button>
+      <button type="button" data-lang="ru" aria-pressed="false" lang="ru">RU</button>
+    </div>
+  </div>
+</header>
+
+<div class="rail__scrim" id="rail-scrim" aria-hidden="true"></div>
+<aside class="rail" id="rail" aria-label="Site menu" data-ui-aria="Site menu">
+  <div class="rail__head"><b>SEA/ATLAS</b><button class="btn btn--ghost" id="rail-close" type="button" aria-label="Close menu" data-ui-aria="Close menu">✕</button></div>
+  <nav aria-label="Pages" data-ui-aria="Pages">
+    <a class="rail__item" href="index.html"><span class="rail__idx">00</span><span class="rail__name" data-ui="Home">Home</span></a>
+    <a class="rail__item" href="1.html"><span class="rail__idx">01</span><span class="rail__name">SEA/ATLAS</span></a>
+    <a class="rail__item is-active" href="3.html" aria-current="page"><span class="rail__idx">03</span><span class="rail__name" data-ui="Presentation Studio">Presentation Studio</span></a>
+  </nav>
+  <div class="rail__divider" data-ui="Countries">Countries</div>
+  <nav class="rail__nav" id="rail-list" aria-label="Countries" data-ui-aria="Countries"></nav>
+  <div class="rail__foot">
+    <p class="micro" data-ui="Edits stay in this browser">Edits stay in this browser</p>
+  </div>
+</aside>
+
+<main class="studio">
+  <aside class="filmstrip" id="filmstrip" aria-label="Slides" data-ui-aria="Slides">
+    <div class="filmstrip__head">
+      <b data-ui="Slides">Slides</b>
+      <span><i id="slide-total">11</i></span>
+    </div>
+    <div class="thumbs" id="thumbs"></div>
+    <div class="filmstrip__foot">
+      <button class="btn" id="eb-add" type="button" data-ui-title="Add slide">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        <span data-ui="Add slide">Add slide</span>
+      </button>
+    </div>
+  </aside>
+
+  <section class="workspace" aria-label="Slide canvas" data-ui-aria="Slide canvas">
+    <div class="editbar" id="editbar" hidden role="toolbar" aria-label="Edit tools" data-ui-aria="Edit tools">
+      <div class="eb__group">
+        <button class="eb" id="eb-undo" type="button" disabled title="Undo (Ctrl+Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span data-ui="Undo">Undo</span></button>
+        <button class="eb" id="eb-redo" type="button" disabled title="Redo (Ctrl+Y)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m15 14 5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/></svg><span data-ui="Redo">Redo</span></button>
+      </div>
+      <span class="ebsep"></span>
+      <div class="eb__group">
+        <button class="eb" id="eb-text" type="button"><b>T</b><span data-ui="Text">Text</span></button>
+        <button class="eb" id="eb-image" type="button"><span data-ui="Image">Image</span></button>
+        <button class="eb" id="eb-image-url" type="button" data-ui-title="Image from URL"><span data-ui="URL">URL</span></button>
+        <button class="eb" id="eb-shape" type="button"><span data-ui="Shape">Shape</span></button>
+        <button class="eb" id="eb-line" type="button"><span data-ui="Line">Line</span></button>
+      </div>
+      <span class="ebsep"></span>
+      <div class="eb__group">
+        <select id="eb-font" aria-label="Font" data-ui-aria="Font">
+          <option value="sans" data-ui="Sans">Sans</option>
+          <option value="display" data-ui="Display serif">Display serif</option>
+          <option value="mono" data-ui="Mono">Mono</option>
+          <option value="lexend" data-ui="Lexend">Lexend</option>
+          <option value="lora" data-ui="Lora">Lora</option>
+          <option value="archivo" data-ui="Archivo">Archivo</option>
+          <option value="system" data-ui="System">System</option>
+        </select>
+        <input id="eb-size" type="number" min="6" max="160" step="1" aria-label="Font size" data-ui-aria="Font size" style="width:58px">
+        <button class="eb" id="eb-bold" type="button" aria-pressed="false" title="Bold"><b>B</b></button>
+        <button class="eb" id="eb-italic" type="button" aria-pressed="false" title="Italic"><i>I</i></button>
+        <button class="eb" id="eb-underline" type="button" aria-pressed="false" title="Underline"><u>U</u></button>
+        <input id="eb-color" type="color" aria-label="Text colour" data-ui-aria="Text colour" value="#191714">
+        <input id="eb-lh" type="number" min="0.8" max="3" step="0.05" aria-label="Line height" data-ui-aria="Line height" style="width:58px">
+      </div>
+      <span class="ebsep"></span>
+      <div class="eb__group">
+        <button class="eb" id="eb-align-left" type="button" aria-pressed="false" title="Align left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h10M4 18h13"/></svg></button>
+        <button class="eb" id="eb-align-center" type="button" aria-pressed="false" title="Align centre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M7 12h10M5.5 18h13"/></svg></button>
+        <button class="eb" id="eb-align-right" type="button" aria-pressed="false" title="Align right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M10 12h10M7 18h13"/></svg></button>
+      </div>
+      <span class="ebsep"></span>
+      <div class="eb__group">
+        <button class="eb" id="eb-front" type="button" data-ui="Front">Front</button>
+        <button class="eb" id="eb-back" type="button" data-ui="Back">Back</button>
+        <button class="eb" id="eb-dup" type="button" data-ui="Duplicate">Duplicate</button>
+        <button class="eb eb--danger" id="eb-del" type="button" data-ui="Delete">Delete</button>
+      </div>
+      <span class="ebsep"></span>
+      <div class="eb__group">
+        <input id="eb-bg" type="color" aria-label="Slide background" data-ui-aria="Slide background" value="#f4ede2">
+        <button class="eb" id="eb-bg-all" type="button" data-ui="All slides">All slides</button>
+        <button class="eb" id="eb-bg-image" type="button" data-ui="Background image">Background image</button>
+        <select id="eb-bg-grad" aria-label="Background gradient" data-ui-aria="Background gradient">
+          <option value="none" data-ui="No gradient">No gradient</option>
+          <option value="accent" data-ui="Accent gradient">Accent gradient</option>
+          <option value="paper" data-ui="Paper gradient">Paper gradient</option>
+          <option value="ink" data-ui="Ink gradient">Ink gradient</option>
+        </select>
+        <input id="eb-bg-opacity" type="range" min="20" max="100" step="5" aria-label="Background opacity" data-ui-aria="Background opacity" style="width:64px">
+        <input id="eb-bg-contrast" type="range" min="50" max="150" step="5" aria-label="Background contrast" data-ui-aria="Background contrast" style="width:64px">
+        <select id="eb-fit" aria-label="Image crop" data-ui-aria="Image crop"><option value="cover">cover</option><option value="contain">contain</option></select>
+        <select id="eb-pos" aria-label="Image position" data-ui-aria="Image position"><option value="center">center</option><option value="top">top</option><option value="bottom">bottom</option><option value="left">left</option><option value="right">right</option></select>
+      </div>
+      <span class="ebsep"></span>
+      <div class="eb__group">
+        <input id="slide-title-input" type="text" aria-label="Slide name" data-ui-aria="Slide name" style="width:130px" placeholder="Slide name">
+        <select id="eb-transition" aria-label="Transition" data-ui-aria="Transition"><option value="fade">fade</option><option value="slide">slide</option><option value="none">none</option></select>
+        <button class="eb" id="eb-reset" type="button" data-ui="Reset slide">Reset slide</button>
+        <button class="eb" id="eb-dupslide" type="button" data-ui="Duplicate slide">Duplicate slide</button>
+        <button class="eb eb--danger" id="eb-delslide" type="button" data-ui="Delete slide">Delete slide</button>
+      </div>
+      <span class="ebsep"></span>
+      <div class="eb__group">
+        <select id="eb-theme-font" aria-label="Theme font" data-ui-aria="Theme font">
+          <option value="" data-ui="Theme font">Theme font</option>
+          <option value="fraunces">Fraunces</option>
+          <option value="archivo">Archivo</option>
+          <option value="lexend">Lexend</option>
+          <option value="lora">Lora</option>
+          <option value="system" data-ui="System">System</option>
+        </select>
+        <input id="eb-accent" type="color" aria-label="Accent colour" data-ui-aria="Accent colour" value="#9e2a2b">
+        <button class="eb" id="eb-theme-reset" type="button" data-ui="Reset theme">Reset theme</button>
+      </div>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="canvas" id="canvas"></div>
+      <div class="selector" id="selector" hidden>
+        <div class="selector__box"></div>
+        <span class="selector__h" data-dir="nw"></span>
+        <span class="selector__h" data-dir="ne"></span>
+        <span class="selector__h" data-dir="sw"></span>
+        <span class="selector__h" data-dir="se"></span>
+      </div>
+    </div>
+    <div class="stagebar">
+      <div class="stagebar__nav">
+        <button class="btn" id="prev" type="button" aria-label="Previous slide" data-ui-aria="Previous slide">←</button>
+        <span class="counter" id="counter">1 / 11</span>
+        <button class="btn" id="next" type="button" aria-label="Next slide" data-ui-aria="Next slide">→</button>
+      </div>
+      <span class="micro" id="slide-name"></span>
+      <span class="micro" data-ui="16:9 stage">16:9 stage</span>
+    </div>
+  </section>
+</main>
+
+<div class="present" id="present" hidden>
+  <div class="present__stage">
+    <div class="canvas" id="present-canvas"></div>
+    <div class="present__nav">
+      <button class="present__zone present__zone--prev" id="present-prev" type="button" aria-label="Previous slide" data-ui-aria="Previous slide"></button>
+      <button class="present__zone present__zone--next" id="present-next" type="button" aria-label="Next slide" data-ui-aria="Next slide"></button>
+    </div>
+  </div>
+  <button class="btn present__exit" id="present-exit" type="button" aria-label="Exit presentation" data-ui-aria="Exit presentation">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    <span data-ui="Exit">Exit</span>
+  </button>
+  <div class="island" id="island" role="button" tabindex="0" aria-label="Slide navigation" data-ui-aria="Slide navigation">
+    <span class="island__num" id="island-num">1 / 11</span>
+    <span class="island__title" id="island-title"></span>
+    <span class="island__bar"><i id="island-bar"></i></span>
+    <svg class="island__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+  </div>
+  <div class="island-panel" id="island-panel" hidden>
+    <div class="island-panel__strip" id="island-strip"></div>
+  </div>
+  <p class="present__hint" id="present-hint" data-ui="Arrow keys change slide · Esc exits">Arrow keys change slide · Esc exits</p>
+</div>
+
+<div id="print-root" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>window.PRESENTATION_DATA = null;</script>
+<script src="assets/data/presentation.js?v=20261214w"></script>
+<script>
+/* Interface strings for the studio. Slide strings come from the atlas dictionaries. */
+window.SEA_UI = {
+  en: {
+    "Presentation Studio": "Presentation Studio", "Deck title": "Presentation", "Saving": "Saving", "Saved": "Saved", "Not saved": "Not saved",
+    "Edit": "Edit", "Preview": "Preview", "Present": "Present", "Export": "Export", "Export PDF": "Export PDF", "This deck": "This deck", "Export script TXT": "Export script TXT", "Export script DOCX": "Export script DOCX", "One page per slide": "One page per slide", "Script downloaded.": "Script downloaded.",
+    "All 14 decks": "All 14 decks", "Export Markdown prompt": "Export Markdown prompt", "Edits and layout included": "Edits and layout included",
+    "Reset this deck": "Reset this deck", "Back to the atlas defaults": "Back to the atlas defaults", "Language": "Language",
+    "Open menu": "Open menu", "Close menu": "Close menu", "Site menu": "Site menu", "Pages": "Pages", "Home": "Home", "Countries": "Countries",
+    "Edits stay in this browser": "Edits stay in this browser", "Slides": "Slides", "Add slide": "Add slide", "Slide canvas": "Slide canvas",
+    "Edit tools": "Edit tools", "Undo": "Undo", "Redo": "Redo", "Text": "Text", "Image": "Image", "URL": "URL", "Shape": "Shape", "Line": "Line",
+    "Sans": "Sans", "Display serif": "Display serif", "Mono": "Mono", "Lexend": "Lexend", "Lora": "Lora", "Archivo": "Archivo", "System": "System",
+    "Font": "Font", "Font size": "Font size", "Text colour": "Text colour", "Line height": "Line height", "Front": "Front", "Back": "Back",
+    "Duplicate": "Duplicate", "Delete": "Delete", "Slide background": "Slide background", "All slides": "All slides", "Image crop": "Image crop",
+    "Image position": "Image position", "Slide name": "Slide name", "Transition": "Transition", "Reset slide": "Reset slide",
+    "Duplicate slide": "Duplicate slide", "Delete slide": "Delete slide", "Theme font": "Theme font", "Accent colour": "Accent colour",
+    "Reset theme": "Reset theme", "Previous slide": "Previous slide", "Next slide": "Next slide", "16:9 stage": "16:9 stage",
+    "Exit": "Exit", "Exit presentation": "Exit presentation", "Slide navigation": "Slide navigation",
+    "Arrow keys change slide · Esc exits": "Arrow keys change slide · Esc exits",
+    "Image unavailable": "Image unavailable", "A deck needs at least one slide.": "A deck needs at least one slide.",
+    "This is the sources slide. Delete it anyway?": "This is the sources slide. Delete it anyway?",
+    "Delete this slide?": "Delete this slide?", "Restore this slide to its default layout?": "Restore this slide to its default layout?",
+    "No default layout for this slide.": "No default layout for this slide.",
+    "Stored edits could not be read. Defaults are shown.": "Stored edits could not be read. Defaults are shown.",
+    "Add a title": "Add a title", "Add a subtitle or a line of context.": "Add a subtitle or a line of context.",
+    "Section subtitle": "Section subtitle", "Add your text here.": "Add your text here.", "Write your slide text here.": "Write your slide text here.",
+    "Theme font applied to this deck.": "Theme font applied to this deck.", "Theme reset to the atlas default.": "Theme reset to the atlas default.",
+    "Image URL": "Image URL", "That file is not an image.": "That file is not an image.",
+    "Image is too large. Use one under 700 KB.": "Image is too large. Use one under 700 KB.",
+    "That image could not be read.": "That image could not be read.",
+    "Slide name": "Slide name", "Add after the current slide": "Add after the current slide",
+    "Title slide": "Title slide", "Section slide": "Section slide", "Text slide": "Text slide", "Text and image": "Text and image", "Blank slide": "Blank slide",
+    "Choose \"Save as PDF\" in the print dialog.": "Choose \"Save as PDF\" in the print dialog.", "Nothing to export.": "Nothing to export.",
+    "Markdown prompt downloaded.": "Markdown prompt downloaded.",
+    "Delete all edits for this deck and restore the original slides?": "Delete all edits for this deck and restore the original slides?",
+    "Deck reset to the atlas defaults.": "Deck reset to the atlas defaults.", "Saved": "Saved"
+  },
+  vi: {
+    "Presentation Studio": "Xưởng trình bày", "Deck title": "Bài thuyết trình", "Saving": "Đang lưu", "Saved": "Đã lưu", "Not saved": "Chưa lưu",
+    "Edit": "Chỉnh sửa", "Preview": "Xem trước", "Present": "Trình chiếu", "Export": "Xuất", "Export PDF": "Xuất PDF", "This deck": "Bài này", "Export script TXT": "Xuất lời thoại TXT", "Export script DOCX": "Xuất lời thoại DOCX", "One page per slide": "Mỗi trang một slide", "Script downloaded.": "Đã tải lời thoại.",
+    "All 14 decks": "Cả 14 bài", "Export Markdown prompt": "Xuất prompt Markdown", "Edits and layout included": "Gồm chỉnh sửa và bố cục",
+    "Reset this deck": "Khôi phục bài này", "Back to the atlas defaults": "Về nội dung gốc của atlas", "Language": "Ngôn ngữ",
+    "Open menu": "Mở menu", "Close menu": "Đóng menu", "Site menu": "Menu trang", "Pages": "Các trang", "Home": "Trang chủ", "Countries": "Quốc gia",
+    "Edits stay in this browser": "Chỉnh sửa chỉ lưu trong trình duyệt này", "Slides": "Trang", "Add slide": "Thêm trang", "Slide canvas": "Khung trình chiếu",
+    "Edit tools": "Công cụ chỉnh sửa", "Undo": "Hoàn tác", "Redo": "Làm lại", "Text": "Chữ", "Image": "Ảnh", "URL": "URL", "Shape": "Hình", "Line": "Đường",
+    "Sans": "Sans", "Display serif": "Serif tiêu đề", "Mono": "Mono", "Lexend": "Lexend", "Lora": "Lora", "Archivo": "Archivo", "System": "Hệ thống",
+    "Font": "Phông chữ", "Font size": "Cỡ chữ", "Text colour": "Màu chữ", "Line height": "Giãn dòng", "Front": "Lên trước", "Back": "Xuống sau",
+    "Duplicate": "Nhân bản", "Delete": "Xóa", "Slide background": "Nền trang", "All slides": "Mọi trang", "Image crop": "Cách cắt ảnh",
+    "Image position": "Vị trí ảnh", "Slide name": "Tên trang", "Transition": "Chuyển trang", "Reset slide": "Khôi phục trang",
+    "Duplicate slide": "Nhân bản trang", "Delete slide": "Xóa trang", "Theme font": "Phông giao diện", "Accent colour": "Màu nhấn",
+    "Reset theme": "Khôi phục giao diện", "Previous slide": "Trang trước", "Next slide": "Trang sau", "16:9 stage": "Khung 16:9",
+    "Exit": "Thoát", "Exit presentation": "Thoát trình chiếu", "Slide navigation": "Điều hướng trang",
+    "Arrow keys change slide · Esc exits": "Phím mũi tên đổi trang · Esc để thoát",
+    "Image unavailable": "Không tải được ảnh", "A deck needs at least one slide.": "Bài thuyết trình cần ít nhất một trang.",
+    "This is the sources slide. Delete it anyway?": "Đây là trang nguồn. Vẫn xóa?",
+    "Delete this slide?": "Xóa trang này?", "Restore this slide to its default layout?": "Khôi phục trang này về bố cục gốc?",
+    "No default layout for this slide.": "Trang này không có bố cục gốc.",
+    "Stored edits could not be read. Defaults are shown.": "Không đọc được chỉnh sửa đã lưu. Đang hiện nội dung gốc.",
+    "Add a title": "Thêm tiêu đề", "Add a subtitle or a line of context.": "Thêm phụ đề hoặc một dòng bối cảnh.",
+    "Section subtitle": "Phụ đề mục", "Add your text here.": "Nhập chữ ở đây.", "Write your slide text here.": "Viết nội dung trang ở đây.",
+    "Theme font applied to this deck.": "Đã áp dụng phông giao diện cho bài này.", "Theme reset to the atlas default.": "Đã khôi phục giao diện gốc của atlas.",
+    "Image URL": "Đường dẫn ảnh", "That file is not an image.": "Tệp đó không phải ảnh.",
+    "Image is too large. Use one under 700 KB.": "Ảnh quá lớn. Dùng ảnh dưới 700 KB.",
+    "That image could not be read.": "Không đọc được ảnh đó.",
+    "Add after the current slide": "Thêm sau trang hiện tại",
+    "Title slide": "Trang tiêu đề", "Section slide": "Trang mục", "Text slide": "Trang chữ", "Text and image": "Chữ và ảnh", "Blank slide": "Trang trắng",
+    "Choose \"Save as PDF\" in the print dialog.": "Chọn \"Lưu thành PDF\" trong hộp thoại in.", "Nothing to export.": "Không có gì để xuất.",
+    "Markdown prompt downloaded.": "Đã tải prompt Markdown.",
+    "Delete all edits for this deck and restore the original slides?": "Xóa mọi chỉnh sửa của bài này và khôi phục trang gốc?",
+    "Deck reset to the atlas defaults.": "Đã khôi phục bài về nội dung gốc của atlas."
+  },
+  fr: {
+    "Presentation Studio": "Studio de présentation", "Deck title": "Présentation", "Saving": "Enregistrement", "Saved": "Enregistré", "Not saved": "Non enregistré",
+    "Edit": "Modifier", "Preview": "Aperçu", "Present": "Présenter", "Export": "Exporter", "Export PDF": "Exporter en PDF", "This deck": "Ce diaporama",
+    "All 14 decks": "Les 14 diaporamas", "Export Markdown prompt": "Exporter le prompt Markdown", "Edits and layout included": "Modifications et mise en page incluses",
+    "Reset this deck": "Réinitialiser ce diaporama", "Back to the atlas defaults": "Revenir aux valeurs de l’atlas", "Language": "Langue",
+    "Open menu": "Ouvrir le menu", "Close menu": "Fermer le menu", "Site menu": "Menu du site", "Pages": "Pages", "Home": "Accueil", "Countries": "Pays",
+    "Edits stay in this browser": "Les modifications restent dans ce navigateur", "Slides": "Diapositives", "Add slide": "Ajouter une diapositive",
+    "Slide canvas": "Zone de la diapositive", "Edit tools": "Outils de modification", "Undo": "Annuler", "Redo": "Rétablir", "Text": "Texte", "Image": "Image",
+    "URL": "URL", "Shape": "Forme", "Line": "Ligne", "Sans": "Sans", "Display serif": "Serif de titre", "Mono": "Mono", "Lexend": "Lexend", "Lora": "Lora",
+    "Archivo": "Archivo", "System": "Système", "Font": "Police", "Font size": "Taille", "Text colour": "Couleur du texte", "Line height": "Interligne",
+    "Front": "Avancer", "Back": "Reculer", "Duplicate": "Dupliquer", "Delete": "Supprimer", "Slide background": "Fond de la diapositive",
+    "All slides": "Toutes les diapositives", "Image crop": "Cadrage de l’image", "Image position": "Position de l’image", "Slide name": "Nom de la diapositive",
+    "Transition": "Transition", "Reset slide": "Réinitialiser la diapositive", "Duplicate slide": "Dupliquer la diapositive",
+    "Delete slide": "Supprimer la diapositive", "Theme font": "Police du thème", "Accent colour": "Couleur d’accent", "Reset theme": "Réinitialiser le thème",
+    "Previous slide": "Diapositive précédente", "Next slide": "Diapositive suivante", "16:9 stage": "Scène 16:9", "Exit": "Quitter",
+    "Exit presentation": "Quitter la présentation", "Slide navigation": "Navigation des diapositives",
+    "Arrow keys change slide · Esc exits": "Flèches pour changer · Échap pour quitter",
+    "Image unavailable": "Image indisponible", "A deck needs at least one slide.": "Un diaporama doit garder au moins une diapositive.",
+    "This is the sources slide. Delete it anyway?": "Ceci est la diapositive des sources. La supprimer quand même ?",
+    "Delete this slide?": "Supprimer cette diapositive ?", "Restore this slide to its default layout?": "Rétablir la mise en page d’origine ?",
+    "No default layout for this slide.": "Cette diapositive n’a pas de mise en page d’origine.",
+    "Stored edits could not be read. Defaults are shown.": "Les modifications enregistrées sont illisibles. Les valeurs d’origine sont affichées.",
+    "Add a title": "Ajouter un titre", "Add a subtitle or a line of context.": "Ajouter un sous-titre ou une ligne de contexte.",
+    "Section subtitle": "Sous-titre de section", "Add your text here.": "Saisissez votre texte ici.", "Write your slide text here.": "Écrivez le texte ici.",
+    "Theme font applied to this deck.": "Police du thème appliquée à ce diaporama.", "Theme reset to the atlas default.": "Thème rétabli à la valeur de l’atlas.",
+    "Image URL": "URL de l’image", "That file is not an image.": "Ce fichier n’est pas une image.",
+    "Image is too large. Use one under 700 KB.": "Image trop lourde. Utilisez une image de moins de 700 Ko.",
+    "That image could not be read.": "Cette image n’a pas pu être lue.",
+    "Add after the current slide": "Ajouter après la diapositive actuelle",
+    "Title slide": "Diapositive de titre", "Section slide": "Section", "Text slide": "Texte", "Text and image": "Texte et image", "Blank slide": "Diapositive vide",
+    "Choose \"Save as PDF\" in the print dialog.": "Choisissez « Enregistrer au format PDF » dans la boîte d’impression.",
+    "Nothing to export.": "Rien à exporter.", "Markdown prompt downloaded.": "Prompt Markdown téléchargé.",
+    "Delete all edits for this deck and restore the original slides?": "Supprimer toutes les modifications de ce diaporama et rétablir les diapositives d’origine ?",
+    "Deck reset to the atlas defaults.": "Diaporama rétabli aux valeurs de l’atlas."
+  },
+  ru: {
+    "Presentation Studio": "Студия презентаций", "Deck title": "Презентация", "Saving": "Сохранение", "Saved": "Сохранено", "Not saved": "Не сохранено",
+    "Edit": "Изменить", "Preview": "Просмотр", "Present": "Показ", "Export": "Экспорт", "Export PDF": "Экспорт в PDF", "This deck": "Эта презентация",
+    "All 14 decks": "Все 14 презентаций", "Export Markdown prompt": "Экспорт Markdown-промпта", "Edits and layout included": "Правки и вёрстка включены",
+    "Reset this deck": "Сбросить эту презентацию", "Back to the atlas defaults": "К исходным данным атласа", "Language": "Язык",
+    "Open menu": "Открыть меню", "Close menu": "Закрыть меню", "Site menu": "Меню сайта", "Pages": "Страницы", "Home": "Главная", "Countries": "Страны",
+    "Edits stay in this browser": "Правки хранятся в этом браузере", "Slides": "Слайды", "Add slide": "Добавить слайд", "Slide canvas": "Полотно слайда",
+    "Edit tools": "Инструменты правки", "Undo": "Отменить", "Redo": "Вернуть", "Text": "Текст", "Image": "Изображение", "URL": "Ссылка",
+    "Shape": "Фигура", "Line": "Линия", "Sans": "Без засечек", "Display serif": "Заголовочная антиква", "Mono": "Моно", "Lexend": "Lexend",
+    "Lora": "Lora", "Archivo": "Archivo", "System": "Системный", "Font": "Шрифт", "Font size": "Размер", "Text colour": "Цвет текста",
+    "Line height": "Межстрочный интервал", "Front": "Вперёд", "Back": "Назад", "Duplicate": "Дублировать", "Delete": "Удалить",
+    "Slide background": "Фон слайда", "All slides": "Все слайды", "Image crop": "Кадрирование", "Image position": "Положение изображения",
+    "Slide name": "Название слайда", "Transition": "Переход", "Reset slide": "Сбросить слайд", "Duplicate slide": "Дублировать слайд",
+    "Delete slide": "Удалить слайд", "Theme font": "Шрифт темы", "Accent colour": "Акцентный цвет", "Reset theme": "Сбросить тему",
+    "Previous slide": "Предыдущий слайд", "Next slide": "Следующий слайд", "16:9 stage": "Сцена 16:9", "Exit": "Выход",
+    "Exit presentation": "Выйти из показа", "Slide navigation": "Навигация по слайдам",
+    "Arrow keys change slide · Esc exits": "Стрелки меняют слайд · Esc — выход",
+    "Image unavailable": "Изображение недоступно", "A deck needs at least one slide.": "В презентации должен остаться хотя бы один слайд.",
+    "This is the sources slide. Delete it anyway?": "Это слайд источников. Всё равно удалить?",
+    "Delete this slide?": "Удалить этот слайд?", "Restore this slide to its default layout?": "Вернуть исходную вёрстку слайда?",
+    "No default layout for this slide.": "Для этого слайда нет исходной вёрстки.",
+    "Stored edits could not be read. Defaults are shown.": "Сохранённые правки не читаются. Показаны исходные данные.",
+    "Add a title": "Добавить заголовок", "Add a subtitle or a line of context.": "Добавить подзаголовок или строку контекста.",
+    "Section subtitle": "Подзаголовок раздела", "Add your text here.": "Введите текст здесь.", "Write your slide text here.": "Напишите текст слайда здесь.",
+    "Theme font applied to this deck.": "Шрифт темы применён к этой презентации.", "Theme reset to the atlas default.": "Тема возвращена к исходной.",
+    "Image URL": "Ссылка на изображение", "That file is not an image.": "Этот файл не является изображением.",
+    "Image is too large. Use one under 700 KB.": "Изображение слишком большое. Используйте файл до 700 КБ.",
+    "That image could not be read.": "Не удалось прочитать изображение.",
+    "Add after the current slide": "Добавить после текущего слайда",
+    "Title slide": "Титульный слайд", "Section slide": "Слайд раздела", "Text slide": "Текстовый слайд", "Text and image": "Текст и изображение", "Blank slide": "Пустой слайд",
+    "Choose \"Save as PDF\" in the print dialog.": "Выберите «Сохранить как PDF» в окне печати.",
+    "Nothing to export.": "Нечего экспортировать.", "Markdown prompt downloaded.": "Markdown-промпт скачан.",
+    "Delete all edits for this deck and restore the original slides?": "Удалить все правки этой презентации и вернуть исходные слайды?",
+    "Deck reset to the atlas defaults.": "Презентация возвращена к исходным данным атласа."
+  }
+};
+/* Background and credit labels used by the editor and by generated source slides. */
+Object.assign(SEA_UI.en, {
+  "Background image": "Background image", "Background image URL": "Background image URL", "Background gradient": "Background gradient",
+  "No gradient": "No gradient", "Accent gradient": "Accent gradient", "Paper gradient": "Paper gradient", "Ink gradient": "Ink gradient",
+  "Background opacity": "Background opacity", "Background contrast": "Background contrast", "Session sources": "Session sources", "Image credits": "Image credits",
+  "Rotate the device for a larger slide": "Rotate the device for a larger slide"
+});
+Object.assign(SEA_UI.vi, {
+  "Background image": "Ảnh nền", "Background image URL": "Đường dẫn ảnh nền", "Background gradient": "Nền chuyển màu",
+  "No gradient": "Không chuyển màu", "Accent gradient": "Chuyển màu nhấn", "Paper gradient": "Chuyển màu giấy", "Ink gradient": "Chuyển màu mực",
+  "Background opacity": "Độ mờ nền", "Background contrast": "Độ tương phản nền", "Session sources": "Nguồn trong phiên", "Image credits": "Ghi công ảnh",
+  "Rotate the device for a larger slide": "Xoay ngang thiết bị để xem slide lớn hơn"
+});
+Object.assign(SEA_UI.fr, {
+  "Background image": "Image de fond", "Background image URL": "URL de l’image de fond", "Background gradient": "Dégradé de fond",
+  "No gradient": "Sans dégradé", "Accent gradient": "Dégradé d’accent", "Paper gradient": "Dégradé papier", "Ink gradient": "Dégradé encre",
+  "Background opacity": "Opacité du fond", "Background contrast": "Contraste du fond", "Session sources": "Sources de la séance", "Image credits": "Crédits photo",
+  "Rotate the device for a larger slide": "Tournez l’appareil pour agrandir la diapositive"
+});
+Object.assign(SEA_UI.ru, {
+  "Background image": "Фоновое изображение", "Background image URL": "Ссылка на фоновое изображение", "Background gradient": "Градиент фона",
+  "No gradient": "Без градиента", "Accent gradient": "Акцентный градиент", "Paper gradient": "Бумажный градиент", "Ink gradient": "Чернильный градиент",
+  "Background opacity": "Непрозрачность фона", "Background contrast": "Контраст фона", "Session sources": "Источники сессии", "Image credits": "Авторы фотографий",
+  "Rotate the device for a larger slide": "Поверните устройство, чтобы увеличить слайд"
+});
+</script>
+<script src="assets/js/presentation.js?v=20261214w"></script>
+<script src="assets/js/presentation-editor.js?v=20261214w"></script>
+<script src="assets/js/presentation-export.js?v=20261214w"></script>
+</body>
+</html>
