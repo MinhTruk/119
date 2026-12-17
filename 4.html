@@ -3,398 +3,365 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Presentation Studio DEMO — SEA/ATLAS</title>
-<meta name="description" content="Presentation Studio DEMO for SEA/ATLAS: fourteen country decks with Economy slides, editable slides, full-screen presenting, PDF and Markdown prompt export.">
+<title>Page 4 — SEA/ATLAS</title>
+<meta name="description" content="Page 4 of SEA/ATLAS. Coming soon.">
 <link rel="icon" href="data:,">
 <link rel="preload" href="assets/fonts/atlas/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/atlas/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@300..700&display=swap">
-<link rel="stylesheet" href="assets/css/presentation.css?v=20261214f">
+<style>
+
+@font-face{font-family:Fraunces;src:url("assets/fonts/atlas/fraunces.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:Archivo;src:url("assets/fonts/atlas/archivo.woff2") format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+/* Cyrillic and Vietnamese fallbacks, fetched only when the text needs them */
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-ext-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-vietnamese-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-ext-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-vietnamese-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-ext-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-cyrillic-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:"Lora";src:url("assets/fonts/atlas/lora-vietnamese-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"PT Sans";src:url("assets/fonts/atlas/ptsans-cyrillic-ext-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:"PT Sans";src:url("assets/fonts/atlas/ptsans-cyrillic-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:"PT Sans";src:url("assets/fonts/atlas/ptsans-cyrillic-ext-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:"PT Sans";src:url("assets/fonts/atlas/ptsans-cyrillic-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-vietnamese-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-vietnamese-600.woff2") format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-vietnamese-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-vietnamese-700-full.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-latin-ext-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:"Be Vietnam Pro";src:url("assets/fonts/atlas/bevietnam-latin-700.woff2") format("woff2");font-weight:700;font-style:normal;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+:root{
+  --display:Fraunces,Lora,"Iowan Old Style",Georgia,"PT Serif",serif;
+  --sans:Archivo,"Be Vietnam Pro","PT Sans","Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --ease-out:cubic-bezier(.23,1,.32,1);
+  --pad-x:clamp(18px,4.4vw,64px);
+  --rail:268px;
+  --paper:#f4ede2;--paper-2:#ece3d4;--tint:#ece2d2;
+  --ink:#191714;--muted:#6b6358;--line:rgba(25,23,20,.15);
+  --accent:#9e2a2b;--accent-2:#2f6b4f;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.5}
+body.drawer-open{overflow:hidden}
+a{color:inherit}
+.micro{font-family:var(--mono);font-size:.6rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- top bar (same as 1.html) ---------- */
+.topbar{position:sticky;top:0;z-index:25;display:flex;align-items:center;gap:12px;padding:11px var(--pad-x);background:var(--tint);border-bottom:1px solid var(--line);transition:background-color .3s var(--ease-out)}
+.burger{position:relative;flex:none;width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:none;color:var(--ink);cursor:pointer;transition:background-color .2s var(--ease-out),border-color .2s var(--ease-out)}
+.burger span{display:block;grid-area:1/1;width:16px;height:1.5px;background:currentColor;border-radius:2px;transition:transform .3s var(--ease-out),opacity .2s var(--ease-out)}
+.burger span:nth-child(1){transform:translateY(-5px)}
+.burger span:nth-child(3){transform:translateY(5px)}
+.burger[aria-expanded="true"] span:nth-child(1){transform:rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:rotate(-45deg)}
+.burger:active{transform:scale(.96)}
+.rail__brand{margin-left:2px}
+.rail__logo{font-family:var(--display);font-size:1.34rem;font-weight:600;letter-spacing:-.02em;display:block;line-height:1}
+.rail__logo em{color:var(--accent);font-style:normal;padding:0 1px}
+.rail__brand p{margin:6px 0 0;line-height:1.4}
+@media (hover:hover) and (pointer:fine){
+  .burger:hover{background:rgba(0,0,0,.05);border-color:var(--ink)}
+}
+
+/* ---------- rail (same drawer as 1.html) ---------- */
+.rail{position:fixed;inset:0 auto 0 0;z-index:40;width:var(--rail);max-width:84vw;overflow-y:auto;overscroll-behavior:contain;display:flex;flex-direction:column;gap:clamp(14px,2.2vh,26px);padding:22px 20px 20px;background:var(--tint);border-right:1px solid var(--line);box-shadow:18px 0 48px rgba(20,18,16,.16);transform:translateX(-100%);visibility:hidden;transition:transform .34s var(--ease-out),visibility 0s linear .34s,background-color .3s var(--ease-out)}
+.rail.is-open{transform:none;visibility:visible;transition:transform .34s var(--ease-out),visibility 0s,background-color .3s var(--ease-out)}
+.rail__scrim{position:fixed;inset:0;z-index:23;background:rgba(18,16,14,.34);opacity:0;pointer-events:none;transition:opacity .34s var(--ease-out)}
+.rail__scrim.is-open{opacity:1;pointer-events:auto}
+.rail__nav{display:flex;flex-direction:column;margin-top:4px}
+.rail__item{position:relative;display:grid;grid-template-columns:24px 26px minmax(0,1fr) auto;align-items:center;gap:10px;padding:12px 10px;border:0;border-top:1px solid var(--line);background:none;text-align:left;color:var(--muted);font-size:.9rem;letter-spacing:-.005em;text-decoration:none;transition:color .18s var(--ease-out),background-color .18s var(--ease-out),transform .18s var(--ease-out)}
+.rail__item:last-child{border-bottom:1px solid var(--line)}
+.rail__item:active{transform:scale(.985)}
+.rail__item.is-active{color:var(--accent);background:var(--paper);transform:translateX(3px)}
+.rail__item.is-active .rail__name{font-weight:600}
+.rail__item.is-active::before{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:3px;background:var(--accent)}
+@media (hover:hover) and (pointer:fine){
+  a.rail__item:hover{color:var(--ink);background:rgba(0,0,0,.035)}
+  a.rail__item.is-active:hover{color:var(--accent);background:var(--paper)}
+}
+.rail__idx{font-family:var(--mono);font-size:.56rem;letter-spacing:.12em}
+.rail__flag svg{width:26px;height:auto;display:block;border:1px solid rgba(0,0,0,.14);border-radius:2px;padding:2px;color:var(--muted)}
+.rail__flag--lib{font-family:var(--mono);font-size:.5rem;letter-spacing:.08em;color:var(--accent);display:flex;align-items:center;justify-content:center;height:18px;border:1px solid var(--line);border-radius:2px;background:var(--paper)}
+.rail__flag--lock{display:flex;align-items:center;justify-content:center;height:20px}
+.rail__flag--lock svg{width:15px;height:15px;border:0;padding:0;color:var(--accent);opacity:.75}
+.rail__name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rail__code{font-family:var(--mono);font-size:.54rem;letter-spacing:.12em;opacity:.65}
+.rail__code--lock{opacity:.85;color:var(--accent);letter-spacing:.04em}
+.rail__code--go{display:flex;align-items:center}
+.rail__code--go svg{width:13px;height:13px;color:var(--accent)}
+.rail__item--locked{cursor:not-allowed}
+@media (max-width:860px){.rail__name{overflow:visible;text-overflow:clip}}
+.rail__divider{display:flex;align-items:center;gap:8px;margin:14px 0 6px;padding:0 10px}
+.rail__divider span{font-family:var(--mono);font-size:.52rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.rail__divider::after{content:"";flex:1;height:1px;background:var(--line)}
+.rail__foot{margin-top:auto;display:flex;flex-direction:column;gap:7px;padding-top:14px;border-top:1px solid var(--line)}
+.rail__count{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;color:var(--accent)}
+.rail__foot p{margin:0;line-height:1.45}
+.rail__langlabel{margin:8px 0 0}
+.rail__lang{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
+.rail__lang button{display:inline-flex;align-items:center;justify-content:center;min-height:40px;font-family:var(--mono);font-size:.52rem;letter-spacing:.07em;text-transform:uppercase;border:1px solid var(--line);background:none;border-radius:999px;padding:9px 12px;cursor:pointer;color:var(--muted);transition:color .18s var(--ease-out),border-color .18s var(--ease-out),background-color .18s var(--ease-out)}
+.rail__lang button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+@media (hover:hover) and (pointer:fine){
+  .rail__lang button:hover{color:var(--ink);border-color:var(--ink)}
+  .rail__lang button[aria-pressed="true"]:hover{color:var(--paper)}
+}
+
+/* ---------- coming soon ---------- */
+.coming{padding:clamp(28px,6vw,72px) var(--pad-x)}
+.coming__lock{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border:1px solid var(--line);border-radius:50%;color:var(--accent);margin:0 0 26px;animation:rise .5s var(--ease-out) both}
+.coming__lock svg{width:30px;height:30px}
+.coming__word{font-family:var(--display);font-size:clamp(2.4rem,9vw,6.5rem);font-weight:600;letter-spacing:-.03em;line-height:1;margin:0 0 18px;animation:rise .5s var(--ease-out) both}
+.coming__note{font-size:clamp(1rem,1.6vw,1.2rem);line-height:1.65;max-width:58ch;margin:0 0 30px;color:var(--ink)}
+.coming__back{display:inline-flex;align-items:center;min-height:44px;padding:12px 8px;margin:-12px -8px;gap:8px;font-family:var(--mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);text-decoration:none}
+.coming__back:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.coming__back:hover{text-decoration:underline}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+:lang(ru) .coming__word{letter-spacing:-.02em;hyphens:auto}:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){
+  .rail{transition:visibility 0s}
+  .coming__word,.coming__lock{animation:fade .2s ease both}
+  .rail__item,.rail__lang button,.burger,.burger span,.coming__back{transition:none}
+}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+
+.foot{margin-top:clamp(40px,8vw,96px);padding-top:22px;border-top:1px solid var(--line);max-width:760px}
+.foot h2{font-family:var(--display);font-size:1.4rem;font-weight:600;letter-spacing:-.018em;margin:0 0 14px}
+.foot p{line-height:1.65;margin:0 0 12px}
+.foot ul{margin:0 0 18px;padding-left:1.2em;line-height:1.7}
+.foot a{color:var(--accent);text-decoration:none}
+.foot a:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.foot a:hover{text-decoration:underline}}
+.foot__social{display:flex;flex-wrap:wrap;gap:4px 8px;margin:0 0 14px}.foot__social a{display:inline-flex;align-items:center;min-height:44px;padding:10px 12px}
+</style>
 </head>
-<body>
-<svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute"><symbol id="flag-id" viewBox="0 0 30 20"><rect width="30" height="10" fill="#ce1126"/><rect y="10" width="30" height="10" fill="#ffffff"/></symbol><symbol id="flag-sg" viewBox="0 0 30 20"><rect width="30" height="10" fill="#ee2536"/><rect y="10" width="30" height="10" fill="#ffffff"/><circle cx="7.0" cy="5" r="3.5" fill="#ffffff"/><circle cx="8.9" cy="5" r="3.1" fill="#ee2536"/><path d="M11.70 2.43L11.85 2.85L12.29 2.86L11.94 3.13L12.06 3.55L11.70 3.30L11.34 3.55L11.46 3.13L11.11 2.86L11.55 2.85ZM13.55 3.78L13.70 4.20L14.14 4.21L13.79 4.47L13.92 4.90L13.55 4.65L13.19 4.90L13.32 4.47L12.96 4.21L13.41 4.20ZM12.85 5.96L12.99 6.38L13.44 6.39L13.08 6.65L13.21 7.08L12.85 6.83L12.48 7.08L12.61 6.65L12.26 6.39L12.70 6.38ZM10.55 5.96L10.70 6.38L11.14 6.39L10.79 6.65L10.92 7.08L10.55 6.83L10.19 7.08L10.32 6.65L9.96 6.39L10.41 6.38ZM9.85 3.78L9.99 4.20L10.44 4.21L10.08 4.47L10.21 4.90L9.85 4.65L9.48 4.90L9.61 4.47L9.26 4.21L9.70 4.20Z" fill="#ffffff"/></symbol><symbol id="flag-my" viewBox="0 0 40 20"><rect y="0.0000" width="40" height="1.4386" fill="#cc0001"/><rect y="1.4286" width="40" height="1.4386" fill="#ffffff"/><rect y="2.8571" width="40" height="1.4386" fill="#cc0001"/><rect y="4.2857" width="40" height="1.4386" fill="#ffffff"/><rect y="5.7143" width="40" height="1.4386" fill="#cc0001"/><rect y="7.1429" width="40" height="1.4386" fill="#ffffff"/><rect y="8.5714" width="40" height="1.4386" fill="#cc0001"/><rect y="10.0000" width="40" height="1.4386" fill="#ffffff"/><rect y="11.4286" width="40" height="1.4386" fill="#cc0001"/><rect y="12.8571" width="40" height="1.4386" fill="#ffffff"/><rect y="14.2857" width="40" height="1.4386" fill="#cc0001"/><rect y="15.7143" width="40" height="1.4386" fill="#ffffff"/><rect y="17.1429" width="40" height="1.4386" fill="#cc0001"/><rect y="18.5714" width="40" height="1.4386" fill="#ffffff"/><rect width="20" height="10" fill="#010066"/><circle cx="8.0" cy="5" r="3.15" fill="#ffcc00"/><circle cx="9.75" cy="5" r="2.9" fill="#010066"/><path d="M14.90 1.65L15.19 3.73L16.35 1.98L15.71 3.98L17.52 2.91L16.07 4.44L18.17 4.25L16.20 5.00L18.17 5.75L16.07 5.56L17.52 7.09L15.71 6.02L16.35 8.02L15.19 6.27L14.90 8.35L14.61 6.27L13.45 8.02L14.09 6.02L12.28 7.09L13.73 5.56L11.63 5.75L13.60 5.00L11.63 4.25L13.73 4.44L12.28 2.91L14.09 3.98L13.45 1.98L14.61 3.73Z" fill="#ffcc00"/></symbol><symbol id="flag-bn" viewBox="0 0 36 18"><rect width="36" height="18" fill="#f7ce00"/><g transform="rotate(-22 18 9)"><rect x="-8" y="4.4" width="52" height="3" fill="#ffffff"/><rect x="-8" y="8" width="52" height="3" fill="#141414"/></g><path d="M18 5.4c1.9 0 2.6 1.7 2.6 3.1 0 1.6-1.1 2.9-2.6 2.9s-2.6-1.3-2.6-2.9c0-1.4.7-3.1 2.6-3.1z" fill="#cf1126"/><path d="M15.2 6.6l1.6-1.1 1.2 1.5-1.7.9zM20.8 6.6l-1.6-1.1-1.2 1.5 1.7.9z" fill="#cf1126"/><rect x="17.4" y="10.6" width="1.2" height="2.6" fill="#cf1126"/></symbol><symbol id="flag-kh" viewBox="0 0 30 20"><rect width="30" height="5" fill="#032ea1"/><rect y="5" width="30" height="10" fill="#e00025"/><rect y="15" width="30" height="5" fill="#032ea1"/><path d="M15 7.2c.45 0 .8 1.5.8 3.1h-1.6c0-1.6.35-3.1.8-3.1z" fill="#ffffff"/><path d="M12.1 8.6c.3 0 .55 1.1.55 2.3h-1.1c0-1.2.25-2.3.55-2.3zM17.9 8.6c.3 0 .55 1.1.55 2.3h-1.1c0-1.2.25-2.3.55-2.3z" fill="#ffffff"/><rect x="10.6" y="10.9" width="8.8" height="2.2" fill="#ffffff"/><path d="M10 13.4h10v.9H10z" fill="#ffffff"/></symbol><symbol id="flag-la" viewBox="0 0 30 20"><rect width="30" height="6" fill="#ce1126"/><rect y="6" width="30" height="8" fill="#002868"/><rect y="14" width="30" height="6" fill="#ce1126"/><circle cx="15" cy="10" r="3" fill="#ffffff"/></symbol><symbol id="flag-mm" viewBox="0 0 30 20"><rect width="30" height="6.67" fill="#fecb00"/><rect y="6.67" width="30" height="6.66" fill="#34b233"/><rect y="13.33" width="30" height="6.67" fill="#ea2839"/><path d="M15.00 5.80L16.03 8.58L18.99 8.70L16.66 10.54L17.47 13.40L15.00 11.75L12.53 13.40L13.34 10.54L11.01 8.70L13.97 8.58Z" fill="#ffffff"/></symbol><symbol id="flag-ph" viewBox="0 0 30 20"><rect width="30" height="10" fill="#0038a8"/><rect y="10" width="30" height="10" fill="#ce1126"/><path d="M0 0h11L0 20z" fill="#ffffff"/><circle cx="3.3" cy="10" r="1.5" fill="#fcd116"/><path d="M6.40 3.05L6.65 3.76L7.40 3.78L6.80 4.23L7.02 4.95L6.40 4.52L5.78 4.95L6.00 4.23L5.40 3.78L6.15 3.76Z" fill="#fcd116"/><path d="M6.40 14.85L6.65 15.56L7.40 15.58L6.80 16.03L7.02 16.75L6.40 16.32L5.78 16.75L6.00 16.03L5.40 15.58L6.15 15.56Z" fill="#fcd116"/><path d="M1.30 8.95L1.55 9.66L2.30 9.68L1.70 10.13L1.92 10.85L1.30 10.42L0.68 10.85L0.90 10.13L0.30 9.68L1.05 9.66Z" fill="#fcd116"/></symbol><symbol id="flag-tl" viewBox="0 0 30 20"><rect width="30" height="20" fill="#dc241f"/><path d="M0 0v20l13-10z" fill="#ffc72c"/><path d="M0 0v20l9-10z" fill="#141414"/><path d="M3.90 7.90L4.40 9.31L5.90 9.35L4.71 10.26L5.13 11.70L3.90 10.85L2.67 11.70L3.09 10.26L1.90 9.35L3.40 9.31Z" fill="#ffffff"/></symbol><symbol id="flag-vn" viewBox="0 0 30 20"><rect width="30" height="20" fill="#da251d"/><path d="M15.00 3.80L16.44 8.02L20.90 8.08L17.33 10.76L18.64 15.02L15.00 12.45L11.36 15.02L12.67 10.76L9.10 8.08L13.56 8.02Z" fill="#ffff00"/></symbol><symbol id="flag-th" viewBox="0 0 30 20"><rect width="30" height="20" fill="#a51931"/><rect y="3.34" width="30" height="13.32" fill="#f4f5f8"/><rect y="6.67" width="30" height="6.66" fill="#2d2a4a"/><symbol id="flag-eng" viewBox="0 0 30 20"><rect width="30" height="20" fill="#ffffff"/><rect x="12" width="6" height="20" fill="#ce1124"/><rect y="7" width="30" height="6" fill="#ce1124"/></symbol><symbol id="flag-fr" viewBox="0 0 30 20"><rect width="10" height="20" fill="#002395"/><rect x="10" width="10" height="20" fill="#ffffff"/><rect x="20" width="10" height="20" fill="#ed2939"/></symbol><symbol id="flag-ru" viewBox="0 0 30 20"><rect width="30" height="6.667" fill="#ffffff"/><rect y="6.667" width="30" height="6.667" fill="#0039a6"/><rect y="13.333" width="30" height="6.667" fill="#d52b1e"/></symbol></symbol></svg>
+<body data-title-key="Page 4 — SEA/ATLAS">
 <header class="topbar">
-  <button class="burger" id="menu-toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Open menu" data-ui-aria="Open menu">
+  <button class="burger" id="menu-toggle" type="button" aria-expanded="false" aria-controls="rail" aria-label="Open menu" data-i18n-aria="Open menu">
     <span></span><span></span><span></span>
   </button>
-  <div class="brand">
-    <b>SEA<em>/</em>ATLAS</b>
-    <span data-ui="Presentation Studio">Presentation Studio</span><span class="demo-badge" data-ui="Demo badge">DEMO</span>
-  </div>
-  <div class="deckinfo">
-    <strong id="deck-country">Indonesia</strong>
-    <span id="deck-title">Indonesia · Presentation</span>
-  </div>
-  <div class="actions">
-    <span class="save-state" id="save-state" aria-live="polite">Saved</span>
-    <button class="btn" id="btn-edit" type="button" aria-pressed="false">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4l10-10a2.8 2.8 0 0 0-4-4L4 16v4Z"/><path d="m13.5 6.5 4 4"/></svg>
-      <span data-ui="Edit">Edit</span>
-    </button>
-    <button class="btn btn--primary" id="btn-present" type="button">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H4z"/><path d="M12 16v4M8 20h8"/><path d="m10.5 8.5 4 2.5-4 2.5z" fill="currentColor" stroke="none"/></svg>
-      <span class="btn--label" data-ui="Present">Present</span>
-    </button>
-    <div class="menu">
-      <button class="btn" id="menu-export" type="button" aria-haspopup="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7.5 10.5 4.5 4.5 4.5-4.5"/><path d="M4 19h16"/></svg>
-        <span class="btn--label" data-ui="Export">Export</span>
-      </button>
-      <div class="menu__pop" id="menu-export-pop" hidden>
-        <button type="button" id="export-pdf"><span data-ui="Export PDF">Export PDF</span><small data-ui="This deck">This deck</small></button>
-        <button type="button" id="export-pdf-all"><span data-ui="Export PDF">Export PDF</span><small data-ui="All 14 decks">All 14 decks</small></button>
-        <button type="button" id="export-md"><span data-ui="Export Markdown prompt">Export Markdown prompt</span><small data-ui="Edits and layout included">Edits and layout included</small></button>
-        <hr>
-        <button type="button" id="reset-deck"><span data-ui="Reset this deck">Reset this deck</span><small data-ui="Back to the atlas defaults">Back to the atlas defaults</small></button>
-      </div>
-    </div>
-    <div class="langs" role="group" aria-label="Language" data-ui-aria="Language">
-      <button type="button" data-lang="vi" aria-pressed="false" lang="vi">VI</button>
-      <button type="button" data-lang="en" aria-pressed="true" lang="en">EN</button>
-      <button type="button" data-lang="fr" aria-pressed="false" lang="fr">FR</button>
-      <button type="button" data-lang="ru" aria-pressed="false" lang="ru">RU</button>
-    </div>
+  <div class="rail__brand">
+    <span class="rail__logo">SEA<em>/</em>ATLAS</span>
+    <p class="micro" data-i18n="A field guide to fourteen countries">A field guide to fourteen countries</p>
   </div>
 </header>
-
 <div class="rail__scrim" id="rail-scrim" aria-hidden="true"></div>
-<aside class="rail" id="rail" aria-label="Site menu" data-ui-aria="Site menu">
-  <div class="rail__head"><b>SEA/ATLAS</b><button class="btn btn--ghost" id="rail-close" type="button" aria-label="Close menu" data-ui-aria="Close menu">✕</button></div>
-  <nav aria-label="Pages" data-ui-aria="Pages">
-    <a class="rail__item" href="index.html"><span class="rail__idx">00</span><span class="rail__name" data-ui="Home">Home</span></a>
-    <a class="rail__item" href="1.html"><span class="rail__idx">01</span><span class="rail__name">SEA/ATLAS</span></a>
-    <a class="rail__item" href="3.html"><span class="rail__idx">03</span><span class="rail__name" data-ui="Presentation Studio">Presentation Studio</span><span class="rail__code rail__code--go demo-badge">DEMO</span></a>
-    <a class="rail__item is-active" href="4.html" aria-current="page"><span class="rail__idx">04</span><span class="rail__name" data-ui="Presentation Studio demo">Presentation Studio DEMO</span><span class="rail__code rail__code--go demo-badge">DEMO</span></a>
+
+<aside class="rail" id="rail" aria-label="Site menu" data-i18n-aria="Site menu">
+  <div class="rail__divider"><span data-i18n="Pages">Pages</span></div>
+  <nav class="rail__nav" aria-label="Site menu" data-i18n-aria="Site menu">
+      <a class="rail__item" href="index.html">
+        <span class="rail__idx">00</span>
+        <span class="rail__flag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.5 12 4l8 7.5"/><path d="M6.5 9.5V20h11V9.5"/><path d="M10 20v-5h4v5"/></svg></span>
+        <span class="rail__name" data-i18n="Home">Home</span>
+        <span class="rail__code"></span>
+      </a>
+      <a class="rail__item" href="1.html">
+        <span class="rail__idx">01</span>
+        <span class="rail__flag rail__flag--lib" aria-hidden="true">SEA</span>
+        <span class="rail__name">SEA/Atlas</span>
+        <span class="rail__code rail__code--go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M9 7h8v8"/></svg></span>
+      </a>
+      <a class="rail__item" href="2.html">
+        <span class="rail__idx">02</span>
+        <span class="rail__flag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v5.2L4.8 17a2.4 2.4 0 0 0 2.1 3.6h10.2A2.4 2.4 0 0 0 19.2 17L14 8.2V3"/><path d="M7.5 14h9"/></svg></span>
+        <span class="rail__name" data-i18n="Chemistry Studio">Chemistry Studio</span>
+        <span class="rail__code"></span>
+      </a>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">03</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 3">Page 3</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked is-active" aria-disabled="true" aria-current="page">
+        <span class="rail__idx">04</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 4">Page 4</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">05</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 5">Page 5</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">06</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 6">Page 6</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">07</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 7">Page 7</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">08</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 8">Page 8</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">09</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 9">Page 9</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">10</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 10">Page 10</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">11</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 11">Page 11</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">12</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 12">Page 12</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">13</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 13">Page 13</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">14</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 14">Page 14</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">15</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 15">Page 15</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">16</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 16">Page 16</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">17</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 17">Page 17</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">18</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 18">Page 18</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">19</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 19">Page 19</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
+      <span class="rail__item rail__item--locked" aria-disabled="true">
+        <span class="rail__idx">20</span>
+        <span class="rail__flag rail__flag--lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></span>
+        <span class="rail__name" data-i18n="Page 20">Page 20</span>
+        <span class="rail__code rail__code--lock" data-i18n="Coming soon">Coming soon</span>
+      </span>
   </nav>
-  <div class="rail__divider" data-ui="Countries">Countries</div>
-  <nav class="rail__nav" id="rail-list" aria-label="Countries" data-ui-aria="Countries"></nav>
   <div class="rail__foot">
-    <p class="micro" data-ui="Edits stay in this browser">Edits stay in this browser</p>
+    <span class="rail__count" data-i18n="20 pages">20 pages</span>
+    <p class="micro rail__langlabel" data-i18n="Supported languages">Supported languages</p>
+    <div class="rail__lang" role="group" aria-label="Language" data-i18n-aria="Language">
+      <button type="button" data-lang="vi" aria-pressed="false" lang="vi">Tiếng Việt</button>
+      <button type="button" data-lang="en" aria-pressed="true" lang="en">English</button>
+      <button type="button" data-lang="fr" aria-pressed="false" lang="fr">Français</button>
+      <button type="button" data-lang="ru" aria-pressed="false" lang="ru">Русский</button>
+    </div>
   </div>
 </aside>
 
-<main class="studio">
-  <aside class="filmstrip" id="filmstrip" aria-label="Slides" data-ui-aria="Slides">
-    <div class="filmstrip__head">
-      <b data-ui="Slides">Slides</b>
-      <span><i id="slide-total">11</i></span>
-    </div>
-    <div class="thumbs" id="thumbs"></div>
-    <div class="filmstrip__foot">
-      <button class="btn" id="eb-add" type="button" data-ui-title="Add slide">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
-        <span data-ui="Add slide">Add slide</span>
-      </button>
-    </div>
-  </aside>
+<main class="coming">
+  <div class="coming__lock" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3" fill="currentColor" stroke="none"/></svg></div>
+  <h1 class="coming__word"><span data-i18n="Page 4">Page 4</span></h1>
+  <p class="coming__note" data-i18n="This page is not ready yet. Please come back later.">This page is not ready yet. Please come back later.</p>
+  <a class="coming__back" href="index.html" data-i18n="Back to home">Back to home</a>
 
-  <section class="workspace" aria-label="Slide canvas" data-ui-aria="Slide canvas">
-    <div class="editbar" id="editbar" hidden role="toolbar" aria-label="Edit tools" data-ui-aria="Edit tools">
-      <div class="eb__group">
-        <button class="eb" id="eb-undo" type="button" disabled title="Undo (Ctrl+Z)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span data-ui="Undo">Undo</span></button>
-        <button class="eb" id="eb-redo" type="button" disabled title="Redo (Ctrl+Y)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m15 14 5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/></svg><span data-ui="Redo">Redo</span></button>
-      </div>
-      <span class="ebsep"></span>
-      <div class="eb__group">
-        <button class="eb" id="eb-text" type="button"><b>T</b><span data-ui="Text">Text</span></button>
-        <button class="eb" id="eb-image" type="button"><span data-ui="Image">Image</span></button>
-        <button class="eb" id="eb-image-url" type="button" data-ui-title="Image from URL"><span data-ui="URL">URL</span></button>
-        <button class="eb" id="eb-shape" type="button"><span data-ui="Shape">Shape</span></button>
-        <button class="eb" id="eb-line" type="button"><span data-ui="Line">Line</span></button>
-      </div>
-      <span class="ebsep"></span>
-      <div class="eb__group">
-        <select id="eb-font" aria-label="Font" data-ui-aria="Font">
-          <option value="sans" data-ui="Sans">Sans</option>
-          <option value="display" data-ui="Display serif">Display serif</option>
-          <option value="mono" data-ui="Mono">Mono</option>
-          <option value="lexend" data-ui="Lexend">Lexend</option>
-          <option value="lora" data-ui="Lora">Lora</option>
-          <option value="archivo" data-ui="Archivo">Archivo</option>
-          <option value="system" data-ui="System">System</option>
-        </select>
-        <input id="eb-size" type="number" min="6" max="160" step="1" aria-label="Font size" data-ui-aria="Font size" style="width:58px">
-        <button class="eb" id="eb-bold" type="button" aria-pressed="false" title="Bold"><b>B</b></button>
-        <button class="eb" id="eb-italic" type="button" aria-pressed="false" title="Italic"><i>I</i></button>
-        <button class="eb" id="eb-underline" type="button" aria-pressed="false" title="Underline"><u>U</u></button>
-        <input id="eb-color" type="color" aria-label="Text colour" data-ui-aria="Text colour" value="#191714">
-        <input id="eb-lh" type="number" min="0.8" max="3" step="0.05" aria-label="Line height" data-ui-aria="Line height" style="width:58px">
-      </div>
-      <span class="ebsep"></span>
-      <div class="eb__group">
-        <button class="eb" id="eb-align-left" type="button" aria-pressed="false" title="Align left"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h10M4 18h13"/></svg></button>
-        <button class="eb" id="eb-align-center" type="button" aria-pressed="false" title="Align centre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M7 12h10M5.5 18h13"/></svg></button>
-        <button class="eb" id="eb-align-right" type="button" aria-pressed="false" title="Align right"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M10 12h10M7 18h13"/></svg></button>
-      </div>
-      <span class="ebsep"></span>
-      <div class="eb__group">
-        <button class="eb" id="eb-front" type="button" data-ui="Front">Front</button>
-        <button class="eb" id="eb-back" type="button" data-ui="Back">Back</button>
-        <button class="eb" id="eb-dup" type="button" data-ui="Duplicate">Duplicate</button>
-        <button class="eb eb--danger" id="eb-del" type="button" data-ui="Delete">Delete</button>
-      </div>
-      <span class="ebsep"></span>
-      <div class="eb__group">
-        <input id="eb-bg" type="color" aria-label="Slide background" data-ui-aria="Slide background" value="#f4ede2">
-        <button class="eb" id="eb-bg-all" type="button" data-ui="All slides">All slides</button>
-        <button class="eb" id="eb-bg-image" type="button" data-ui="Background image">Background image</button>
-        <select id="eb-bg-grad" aria-label="Background gradient" data-ui-aria="Background gradient">
-          <option value="none" data-ui="No gradient">No gradient</option>
-          <option value="accent" data-ui="Accent gradient">Accent gradient</option>
-          <option value="paper" data-ui="Paper gradient">Paper gradient</option>
-          <option value="ink" data-ui="Ink gradient">Ink gradient</option>
-        </select>
-        <input id="eb-bg-opacity" type="range" min="20" max="100" step="5" aria-label="Background opacity" data-ui-aria="Background opacity" style="width:64px">
-        <input id="eb-bg-contrast" type="range" min="50" max="150" step="5" aria-label="Background contrast" data-ui-aria="Background contrast" style="width:64px">
-        <select id="eb-fit" aria-label="Image crop" data-ui-aria="Image crop"><option value="cover">cover</option><option value="contain">contain</option></select>
-        <select id="eb-pos" aria-label="Image position" data-ui-aria="Image position"><option value="center">center</option><option value="top">top</option><option value="bottom">bottom</option><option value="left">left</option><option value="right">right</option></select>
-      </div>
-      <span class="ebsep"></span>
-      <div class="eb__group">
-        <input id="slide-title-input" type="text" aria-label="Slide name" data-ui-aria="Slide name" style="width:130px" placeholder="Slide name">
-        <select id="eb-transition" aria-label="Transition" data-ui-aria="Transition"><option value="fade">fade</option><option value="slide">slide</option><option value="none">none</option></select>
-        <button class="eb" id="eb-reset" type="button" data-ui="Reset slide">Reset slide</button>
-        <button class="eb" id="eb-dupslide" type="button" data-ui="Duplicate slide">Duplicate slide</button>
-        <button class="eb eb--danger" id="eb-delslide" type="button" data-ui="Delete slide">Delete slide</button>
-      </div>
-      <span class="ebsep"></span>
-      <div class="eb__group">
-        <select id="eb-theme-font" aria-label="Theme font" data-ui-aria="Theme font">
-          <option value="" data-ui="Theme font">Theme font</option>
-          <option value="fraunces">Fraunces</option>
-          <option value="archivo">Archivo</option>
-          <option value="lexend">Lexend</option>
-          <option value="lora">Lora</option>
-          <option value="system" data-ui="System">System</option>
-        </select>
-        <input id="eb-accent" type="color" aria-label="Accent colour" data-ui-aria="Accent colour" value="#9e2a2b">
-        <button class="eb" id="eb-theme-reset" type="button" data-ui="Reset theme">Reset theme</button>
-      </div>
+  <footer class="foot">
+    <h2 data-i18n="Terms and legal policy">Terms and legal policy</h2>
+    <p><span data-i18n="Founder: Minh Trúc">Founder: Minh Trúc</span></p>
+    <div class="foot__social">
+      <a href="https://www.facebook.com/meionyxx" target="_blank" rel="noopener"><span data-i18n="Facebook">Facebook</span></a>
+      <a href="https://www.tiktok.com/@meionyx" target="_blank" rel="noopener"><span data-i18n="Tik Tok">TikTok</span></a>
     </div>
-
-    <div class="stage" id="stage">
-      <div class="canvas" id="canvas"></div>
-      <div class="selector" id="selector" hidden>
-        <div class="selector__box"></div>
-        <span class="selector__h" data-dir="nw"></span>
-        <span class="selector__h" data-dir="ne"></span>
-        <span class="selector__h" data-dir="sw"></span>
-        <span class="selector__h" data-dir="se"></span>
-      </div>
-    </div>
-    <div class="stagebar">
-      <div class="stagebar__nav">
-        <button class="btn" id="prev" type="button" aria-label="Previous slide" data-ui-aria="Previous slide">←</button>
-        <span class="counter" id="counter">1 / 11</span>
-        <button class="btn" id="next" type="button" aria-label="Next slide" data-ui-aria="Next slide">→</button>
-      </div>
-      <span class="micro" id="slide-name"></span>
-      <span class="micro" data-ui="16:9 stage">16:9 stage</span>
-    </div>
-  </section>
+    <p data-i18n="This site is a personal project. Page 2 is open; pages 3 to 20 are locked and will open later.">This site is a personal project. Page 2 is open; pages 3 to 20 are locked and will open later.</p>
+    <ul>
+      <li data-i18n="Using this site means you accept these terms. Content is for information and learning.">Using this site means you accept these terms. Content is for information and learning.</li>
+      <li data-i18n="Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.">Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.</li>
+    </ul>
+  </footer>
 </main>
 
-<div class="present" id="present" hidden>
-  <div class="present__stage">
-    <div class="canvas" id="present-canvas"></div>
-    <div class="present__nav">
-      <button class="present__zone present__zone--prev" id="present-prev" type="button" aria-label="Previous slide" data-ui-aria="Previous slide"></button>
-      <button class="present__zone present__zone--next" id="present-next" type="button" aria-label="Next slide" data-ui-aria="Next slide"></button>
-    </div>
-  </div>
-  <button class="btn present__exit" id="present-exit" type="button" aria-label="Exit presentation" data-ui-aria="Exit presentation">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
-    <span data-ui="Exit">Exit</span>
-  </button>
-  <div class="island" id="island" role="button" tabindex="0" aria-label="Slide navigation" data-ui-aria="Slide navigation">
-    <span class="island__num" id="island-num">1 / 11</span>
-    <span class="island__title" id="island-title"></span>
-    <span class="island__bar"><i id="island-bar"></i></span>
-    <svg class="island__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-  </div>
-  <div class="island-panel" id="island-panel" hidden>
-    <div class="island-panel__strip" id="island-strip"></div>
-  </div>
-  <p class="present__hint" id="present-hint" data-ui="Arrow keys change slide · Esc exits">Arrow keys change slide · Esc exits</p>
-</div>
-
-<div id="print-root" aria-hidden="true"></div>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-<script>window.PRESENTATION_DATA = null;</script>
-<script src="assets/data/presentation-demo.js?v=20261214f"></script>
 <script>
-/* Interface strings for the studio. Slide strings come from the atlas dictionaries. */
-window.SEA_UI = {
-  en: {
-    "Presentation Studio": "Presentation Studio", "Presentation Studio demo": "Presentation Studio DEMO", "Demo badge": "DEMO", "Deck title": "Presentation", "Saving": "Saving", "Saved": "Saved", "Not saved": "Not saved",
-    "Edit": "Edit", "Preview": "Preview", "Present": "Present", "Export": "Export", "Export PDF": "Export PDF", "This deck": "This deck",
-    "All 14 decks": "All 14 decks", "Export Markdown prompt": "Export Markdown prompt", "Edits and layout included": "Edits and layout included",
-    "Reset this deck": "Reset this deck", "Back to the atlas defaults": "Back to the atlas defaults", "Language": "Language",
-    "Open menu": "Open menu", "Close menu": "Close menu", "Site menu": "Site menu", "Pages": "Pages", "Home": "Home", "Countries": "Countries",
-    "Edits stay in this browser": "Edits stay in this browser", "Slides": "Slides", "Add slide": "Add slide", "Slide canvas": "Slide canvas",
-    "Edit tools": "Edit tools", "Undo": "Undo", "Redo": "Redo", "Text": "Text", "Image": "Image", "URL": "URL", "Shape": "Shape", "Line": "Line",
-    "Sans": "Sans", "Display serif": "Display serif", "Mono": "Mono", "Lexend": "Lexend", "Lora": "Lora", "Archivo": "Archivo", "System": "System",
-    "Font": "Font", "Font size": "Font size", "Text colour": "Text colour", "Line height": "Line height", "Front": "Front", "Back": "Back",
-    "Duplicate": "Duplicate", "Delete": "Delete", "Slide background": "Slide background", "All slides": "All slides", "Image crop": "Image crop",
-    "Image position": "Image position", "Slide name": "Slide name", "Transition": "Transition", "Reset slide": "Reset slide",
-    "Duplicate slide": "Duplicate slide", "Delete slide": "Delete slide", "Theme font": "Theme font", "Accent colour": "Accent colour",
-    "Reset theme": "Reset theme", "Previous slide": "Previous slide", "Next slide": "Next slide", "16:9 stage": "16:9 stage",
-    "Exit": "Exit", "Exit presentation": "Exit presentation", "Slide navigation": "Slide navigation",
-    "Arrow keys change slide · Esc exits": "Arrow keys change slide · Esc exits",
-    "Image unavailable": "Image unavailable", "A deck needs at least one slide.": "A deck needs at least one slide.",
-    "This is the sources slide. Delete it anyway?": "This is the sources slide. Delete it anyway?",
-    "Delete this slide?": "Delete this slide?", "Restore this slide to its default layout?": "Restore this slide to its default layout?",
-    "No default layout for this slide.": "No default layout for this slide.",
-    "Stored edits could not be read. Defaults are shown.": "Stored edits could not be read. Defaults are shown.",
-    "Add a title": "Add a title", "Add a subtitle or a line of context.": "Add a subtitle or a line of context.",
-    "Section subtitle": "Section subtitle", "Add your text here.": "Add your text here.", "Write your slide text here.": "Write your slide text here.",
-    "Theme font applied to this deck.": "Theme font applied to this deck.", "Theme reset to the atlas default.": "Theme reset to the atlas default.",
-    "Image URL": "Image URL", "That file is not an image.": "That file is not an image.",
-    "Image is too large. Use one under 700 KB.": "Image is too large. Use one under 700 KB.",
-    "That image could not be read.": "That image could not be read.",
-    "Slide name": "Slide name", "Add after the current slide": "Add after the current slide",
-    "Title slide": "Title slide", "Section slide": "Section slide", "Text slide": "Text slide", "Text and image": "Text and image", "Blank slide": "Blank slide",
-    "Choose \"Save as PDF\" in the print dialog.": "Choose \"Save as PDF\" in the print dialog.", "Nothing to export.": "Nothing to export.",
-    "Markdown prompt downloaded.": "Markdown prompt downloaded.",
-    "Delete all edits for this deck and restore the original slides?": "Delete all edits for this deck and restore the original slides?",
-    "Deck reset to the atlas defaults.": "Deck reset to the atlas defaults.", "Saved": "Saved"
-  },
-  vi: {
-    "Presentation Studio": "Xưởng trình bày", "Presentation Studio demo": "Xưởng trình bày DEMO", "Demo badge": "DEMO", "Deck title": "Bài thuyết trình", "Saving": "Đang lưu", "Saved": "Đã lưu", "Not saved": "Chưa lưu",
-    "Edit": "Chỉnh sửa", "Preview": "Xem trước", "Present": "Trình chiếu", "Export": "Xuất", "Export PDF": "Xuất PDF", "This deck": "Bài này",
-    "All 14 decks": "Cả 14 bài", "Export Markdown prompt": "Xuất prompt Markdown", "Edits and layout included": "Gồm chỉnh sửa và bố cục",
-    "Reset this deck": "Khôi phục bài này", "Back to the atlas defaults": "Về nội dung gốc của atlas", "Language": "Ngôn ngữ",
-    "Open menu": "Mở menu", "Close menu": "Đóng menu", "Site menu": "Menu trang", "Pages": "Các trang", "Home": "Trang chủ", "Countries": "Quốc gia",
-    "Edits stay in this browser": "Chỉnh sửa chỉ lưu trong trình duyệt này", "Slides": "Trang", "Add slide": "Thêm trang", "Slide canvas": "Khung trình chiếu",
-    "Edit tools": "Công cụ chỉnh sửa", "Undo": "Hoàn tác", "Redo": "Làm lại", "Text": "Chữ", "Image": "Ảnh", "URL": "URL", "Shape": "Hình", "Line": "Đường",
-    "Sans": "Sans", "Display serif": "Serif tiêu đề", "Mono": "Mono", "Lexend": "Lexend", "Lora": "Lora", "Archivo": "Archivo", "System": "Hệ thống",
-    "Font": "Phông chữ", "Font size": "Cỡ chữ", "Text colour": "Màu chữ", "Line height": "Giãn dòng", "Front": "Lên trước", "Back": "Xuống sau",
-    "Duplicate": "Nhân bản", "Delete": "Xóa", "Slide background": "Nền trang", "All slides": "Mọi trang", "Image crop": "Cách cắt ảnh",
-    "Image position": "Vị trí ảnh", "Slide name": "Tên trang", "Transition": "Chuyển trang", "Reset slide": "Khôi phục trang",
-    "Duplicate slide": "Nhân bản trang", "Delete slide": "Xóa trang", "Theme font": "Phông giao diện", "Accent colour": "Màu nhấn",
-    "Reset theme": "Khôi phục giao diện", "Previous slide": "Trang trước", "Next slide": "Trang sau", "16:9 stage": "Khung 16:9",
-    "Exit": "Thoát", "Exit presentation": "Thoát trình chiếu", "Slide navigation": "Điều hướng trang",
-    "Arrow keys change slide · Esc exits": "Phím mũi tên đổi trang · Esc để thoát",
-    "Image unavailable": "Không tải được ảnh", "A deck needs at least one slide.": "Bài thuyết trình cần ít nhất một trang.",
-    "This is the sources slide. Delete it anyway?": "Đây là trang nguồn. Vẫn xóa?",
-    "Delete this slide?": "Xóa trang này?", "Restore this slide to its default layout?": "Khôi phục trang này về bố cục gốc?",
-    "No default layout for this slide.": "Trang này không có bố cục gốc.",
-    "Stored edits could not be read. Defaults are shown.": "Không đọc được chỉnh sửa đã lưu. Đang hiện nội dung gốc.",
-    "Add a title": "Thêm tiêu đề", "Add a subtitle or a line of context.": "Thêm phụ đề hoặc một dòng bối cảnh.",
-    "Section subtitle": "Phụ đề mục", "Add your text here.": "Nhập chữ ở đây.", "Write your slide text here.": "Viết nội dung trang ở đây.",
-    "Theme font applied to this deck.": "Đã áp dụng phông giao diện cho bài này.", "Theme reset to the atlas default.": "Đã khôi phục giao diện gốc của atlas.",
-    "Image URL": "Đường dẫn ảnh", "That file is not an image.": "Tệp đó không phải ảnh.",
-    "Image is too large. Use one under 700 KB.": "Ảnh quá lớn. Dùng ảnh dưới 700 KB.",
-    "That image could not be read.": "Không đọc được ảnh đó.",
-    "Add after the current slide": "Thêm sau trang hiện tại",
-    "Title slide": "Trang tiêu đề", "Section slide": "Trang mục", "Text slide": "Trang chữ", "Text and image": "Chữ và ảnh", "Blank slide": "Trang trắng",
-    "Choose \"Save as PDF\" in the print dialog.": "Chọn \"Lưu thành PDF\" trong hộp thoại in.", "Nothing to export.": "Không có gì để xuất.",
-    "Markdown prompt downloaded.": "Đã tải prompt Markdown.",
-    "Delete all edits for this deck and restore the original slides?": "Xóa mọi chỉnh sửa của bài này và khôi phục trang gốc?",
-    "Deck reset to the atlas defaults.": "Đã khôi phục bài về nội dung gốc của atlas."
-  },
-  fr: {
-    "Presentation Studio": "Studio de présentation", "Presentation Studio demo": "Studio de présentation DÉMO", "Demo badge": "DÉMO", "Deck title": "Présentation", "Saving": "Enregistrement", "Saved": "Enregistré", "Not saved": "Non enregistré",
-    "Edit": "Modifier", "Preview": "Aperçu", "Present": "Présenter", "Export": "Exporter", "Export PDF": "Exporter en PDF", "This deck": "Ce diaporama",
-    "All 14 decks": "Les 14 diaporamas", "Export Markdown prompt": "Exporter le prompt Markdown", "Edits and layout included": "Modifications et mise en page incluses",
-    "Reset this deck": "Réinitialiser ce diaporama", "Back to the atlas defaults": "Revenir aux valeurs de l’atlas", "Language": "Langue",
-    "Open menu": "Ouvrir le menu", "Close menu": "Fermer le menu", "Site menu": "Menu du site", "Pages": "Pages", "Home": "Accueil", "Countries": "Pays",
-    "Edits stay in this browser": "Les modifications restent dans ce navigateur", "Slides": "Diapositives", "Add slide": "Ajouter une diapositive",
-    "Slide canvas": "Zone de la diapositive", "Edit tools": "Outils de modification", "Undo": "Annuler", "Redo": "Rétablir", "Text": "Texte", "Image": "Image",
-    "URL": "URL", "Shape": "Forme", "Line": "Ligne", "Sans": "Sans", "Display serif": "Serif de titre", "Mono": "Mono", "Lexend": "Lexend", "Lora": "Lora",
-    "Archivo": "Archivo", "System": "Système", "Font": "Police", "Font size": "Taille", "Text colour": "Couleur du texte", "Line height": "Interligne",
-    "Front": "Avancer", "Back": "Reculer", "Duplicate": "Dupliquer", "Delete": "Supprimer", "Slide background": "Fond de la diapositive",
-    "All slides": "Toutes les diapositives", "Image crop": "Cadrage de l’image", "Image position": "Position de l’image", "Slide name": "Nom de la diapositive",
-    "Transition": "Transition", "Reset slide": "Réinitialiser la diapositive", "Duplicate slide": "Dupliquer la diapositive",
-    "Delete slide": "Supprimer la diapositive", "Theme font": "Police du thème", "Accent colour": "Couleur d’accent", "Reset theme": "Réinitialiser le thème",
-    "Previous slide": "Diapositive précédente", "Next slide": "Diapositive suivante", "16:9 stage": "Scène 16:9", "Exit": "Quitter",
-    "Exit presentation": "Quitter la présentation", "Slide navigation": "Navigation des diapositives",
-    "Arrow keys change slide · Esc exits": "Flèches pour changer · Échap pour quitter",
-    "Image unavailable": "Image indisponible", "A deck needs at least one slide.": "Un diaporama doit garder au moins une diapositive.",
-    "This is the sources slide. Delete it anyway?": "Ceci est la diapositive des sources. La supprimer quand même ?",
-    "Delete this slide?": "Supprimer cette diapositive ?", "Restore this slide to its default layout?": "Rétablir la mise en page d’origine ?",
-    "No default layout for this slide.": "Cette diapositive n’a pas de mise en page d’origine.",
-    "Stored edits could not be read. Defaults are shown.": "Les modifications enregistrées sont illisibles. Les valeurs d’origine sont affichées.",
-    "Add a title": "Ajouter un titre", "Add a subtitle or a line of context.": "Ajouter un sous-titre ou une ligne de contexte.",
-    "Section subtitle": "Sous-titre de section", "Add your text here.": "Saisissez votre texte ici.", "Write your slide text here.": "Écrivez le texte ici.",
-    "Theme font applied to this deck.": "Police du thème appliquée à ce diaporama.", "Theme reset to the atlas default.": "Thème rétabli à la valeur de l’atlas.",
-    "Image URL": "URL de l’image", "That file is not an image.": "Ce fichier n’est pas une image.",
-    "Image is too large. Use one under 700 KB.": "Image trop lourde. Utilisez une image de moins de 700 Ko.",
-    "That image could not be read.": "Cette image n’a pas pu être lue.",
-    "Add after the current slide": "Ajouter après la diapositive actuelle",
-    "Title slide": "Diapositive de titre", "Section slide": "Section", "Text slide": "Texte", "Text and image": "Texte et image", "Blank slide": "Diapositive vide",
-    "Choose \"Save as PDF\" in the print dialog.": "Choisissez « Enregistrer au format PDF » dans la boîte d’impression.",
-    "Nothing to export.": "Rien à exporter.", "Markdown prompt downloaded.": "Prompt Markdown téléchargé.",
-    "Delete all edits for this deck and restore the original slides?": "Supprimer toutes les modifications de ce diaporama et rétablir les diapositives d’origine ?",
-    "Deck reset to the atlas defaults.": "Diaporama rétabli aux valeurs de l’atlas."
-  },
-  ru: {
-    "Presentation Studio": "Студия презентаций", "Presentation Studio demo": "Студия презентаций DEMO", "Demo badge": "ДЕМО", "Deck title": "Презентация", "Saving": "Сохранение", "Saved": "Сохранено", "Not saved": "Не сохранено",
-    "Edit": "Изменить", "Preview": "Просмотр", "Present": "Показ", "Export": "Экспорт", "Export PDF": "Экспорт в PDF", "This deck": "Эта презентация",
-    "All 14 decks": "Все 14 презентаций", "Export Markdown prompt": "Экспорт Markdown-промпта", "Edits and layout included": "Правки и вёрстка включены",
-    "Reset this deck": "Сбросить эту презентацию", "Back to the atlas defaults": "К исходным данным атласа", "Language": "Язык",
-    "Open menu": "Открыть меню", "Close menu": "Закрыть меню", "Site menu": "Меню сайта", "Pages": "Страницы", "Home": "Главная", "Countries": "Страны",
-    "Edits stay in this browser": "Правки хранятся в этом браузере", "Slides": "Слайды", "Add slide": "Добавить слайд", "Slide canvas": "Полотно слайда",
-    "Edit tools": "Инструменты правки", "Undo": "Отменить", "Redo": "Вернуть", "Text": "Текст", "Image": "Изображение", "URL": "Ссылка",
-    "Shape": "Фигура", "Line": "Линия", "Sans": "Без засечек", "Display serif": "Заголовочная антиква", "Mono": "Моно", "Lexend": "Lexend",
-    "Lora": "Lora", "Archivo": "Archivo", "System": "Системный", "Font": "Шрифт", "Font size": "Размер", "Text colour": "Цвет текста",
-    "Line height": "Межстрочный интервал", "Front": "Вперёд", "Back": "Назад", "Duplicate": "Дублировать", "Delete": "Удалить",
-    "Slide background": "Фон слайда", "All slides": "Все слайды", "Image crop": "Кадрирование", "Image position": "Положение изображения",
-    "Slide name": "Название слайда", "Transition": "Переход", "Reset slide": "Сбросить слайд", "Duplicate slide": "Дублировать слайд",
-    "Delete slide": "Удалить слайд", "Theme font": "Шрифт темы", "Accent colour": "Акцентный цвет", "Reset theme": "Сбросить тему",
-    "Previous slide": "Предыдущий слайд", "Next slide": "Следующий слайд", "16:9 stage": "Сцена 16:9", "Exit": "Выход",
-    "Exit presentation": "Выйти из показа", "Slide navigation": "Навигация по слайдам",
-    "Arrow keys change slide · Esc exits": "Стрелки меняют слайд · Esc — выход",
-    "Image unavailable": "Изображение недоступно", "A deck needs at least one slide.": "В презентации должен остаться хотя бы один слайд.",
-    "This is the sources slide. Delete it anyway?": "Это слайд источников. Всё равно удалить?",
-    "Delete this slide?": "Удалить этот слайд?", "Restore this slide to its default layout?": "Вернуть исходную вёрстку слайда?",
-    "No default layout for this slide.": "Для этого слайда нет исходной вёрстки.",
-    "Stored edits could not be read. Defaults are shown.": "Сохранённые правки не читаются. Показаны исходные данные.",
-    "Add a title": "Добавить заголовок", "Add a subtitle or a line of context.": "Добавить подзаголовок или строку контекста.",
-    "Section subtitle": "Подзаголовок раздела", "Add your text here.": "Введите текст здесь.", "Write your slide text here.": "Напишите текст слайда здесь.",
-    "Theme font applied to this deck.": "Шрифт темы применён к этой презентации.", "Theme reset to the atlas default.": "Тема возвращена к исходной.",
-    "Image URL": "Ссылка на изображение", "That file is not an image.": "Этот файл не является изображением.",
-    "Image is too large. Use one under 700 KB.": "Изображение слишком большое. Используйте файл до 700 КБ.",
-    "That image could not be read.": "Не удалось прочитать изображение.",
-    "Add after the current slide": "Добавить после текущего слайда",
-    "Title slide": "Титульный слайд", "Section slide": "Слайд раздела", "Text slide": "Текстовый слайд", "Text and image": "Текст и изображение", "Blank slide": "Пустой слайд",
-    "Choose \"Save as PDF\" in the print dialog.": "Выберите «Сохранить как PDF» в окне печати.",
-    "Nothing to export.": "Нечего экспортировать.", "Markdown prompt downloaded.": "Markdown-промпт скачан.",
-    "Delete all edits for this deck and restore the original slides?": "Удалить все правки этой презентации и вернуть исходные слайды?",
-    "Deck reset to the atlas defaults.": "Презентация возвращена к исходным данным атласа."
+window.I18N = {"vi":{"Home":"Trang chủ","Pages":"Các trang","Coming soon":"Sắp ra mắt","This page is not ready yet. Please come back later.":"Trang này chưa sẵn sàng. Vui lòng quay lại sau.","Supported languages":"Ngôn ngữ được hỗ trợ","Open menu":"Mở menu","Site menu":"Menu trang","Language":"Ngôn ngữ","20 pages":"20 trang","A field guide to fourteen countries":"Cẩm nang mười bốn quốc gia","Home — SEA/ATLAS":"Trang chủ — SEA/ATLAS","Back to home":"Về trang chủ","Terms and legal policy":"Điều khoản và chính sách pháp lý","Founder: Minh Trúc":"Người sáng lập: Minh Trúc","Facebook":"Facebook","Tik Tok":"TikTok","Using this site means you accept these terms. Content is for information and learning.":"Sử dụng trang này đồng nghĩa bạn chấp nhận các điều khoản này. Nội dung dùng để thông tin và học tập.","Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.":"Lựa chọn ngôn ngữ được lưu trong trình duyệt của bạn (sea-atlas-lang) để các trang đồng bộ. Chúng tôi không thu thập dữ liệu cá nhân hay dùng cookie theo dõi.","Page 2":"Trang 2","Page 2 — SEA/ATLAS":"Trang 2 — SEA/ATLAS","Page 3":"Trang 3","Page 3 — SEA/ATLAS":"Trang 3 — SEA/ATLAS","Page 4":"Trang 4","Page 4 — SEA/ATLAS":"Trang 4 — SEA/ATLAS","Page 5":"Trang 5","Page 5 — SEA/ATLAS":"Trang 5 — SEA/ATLAS","Page 6":"Trang 6","Page 6 — SEA/ATLAS":"Trang 6 — SEA/ATLAS","Page 7":"Trang 7","Page 7 — SEA/ATLAS":"Trang 7 — SEA/ATLAS","Page 8":"Trang 8","Page 8 — SEA/ATLAS":"Trang 8 — SEA/ATLAS","Page 9":"Trang 9","Page 9 — SEA/ATLAS":"Trang 9 — SEA/ATLAS","Page 10":"Trang 10","Page 10 — SEA/ATLAS":"Trang 10 — SEA/ATLAS","Page 11":"Trang 11","Page 11 — SEA/ATLAS":"Trang 11 — SEA/ATLAS","Page 12":"Trang 12","Page 12 — SEA/ATLAS":"Trang 12 — SEA/ATLAS","Page 13":"Trang 13","Page 13 — SEA/ATLAS":"Trang 13 — SEA/ATLAS","Page 14":"Trang 14","Page 14 — SEA/ATLAS":"Trang 14 — SEA/ATLAS","Page 15":"Trang 15","Page 15 — SEA/ATLAS":"Trang 15 — SEA/ATLAS","Page 16":"Trang 16","Page 16 — SEA/ATLAS":"Trang 16 — SEA/ATLAS","Page 17":"Trang 17","Page 17 — SEA/ATLAS":"Trang 17 — SEA/ATLAS","Page 18":"Trang 18","Page 18 — SEA/ATLAS":"Trang 18 — SEA/ATLAS","Page 19":"Trang 19","Page 19 — SEA/ATLAS":"Trang 19 — SEA/ATLAS","Page 20":"Trang 20","Page 20 — SEA/ATLAS":"Trang 20 — SEA/ATLAS","Chemistry Studio":"Chemistry Studio","This site is a personal project. Page 2 is open; pages 3 to 20 are locked and will open later.":"Trang này là dự án cá nhân. Trang 2 đã mở; các trang 3 đến 20 đang khóa và sẽ mở sau."},"en":{"Home":"Home","Pages":"Pages","Coming soon":"Coming soon","This page is not ready yet. Please come back later.":"This page is not ready yet. Please come back later.","Supported languages":"Supported languages","Open menu":"Open menu","Site menu":"Site menu","Language":"Language","20 pages":"20 pages","A field guide to fourteen countries":"A field guide to fourteen countries","Home — SEA/ATLAS":"Home — SEA/ATLAS","Back to home":"Back to home","Terms and legal policy":"Terms and legal policy","Founder: Minh Trúc":"Founder: Minh Trúc","Facebook":"Facebook","Tik Tok":"TikTok","Using this site means you accept these terms. Content is for information and learning.":"Using this site means you accept these terms. Content is for information and learning.","Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.":"Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.","Page 2":"Page 2","Page 2 — SEA/ATLAS":"Page 2 — SEA/ATLAS","Page 3":"Page 3","Page 3 — SEA/ATLAS":"Page 3 — SEA/ATLAS","Page 4":"Page 4","Page 4 — SEA/ATLAS":"Page 4 — SEA/ATLAS","Page 5":"Page 5","Page 5 — SEA/ATLAS":"Page 5 — SEA/ATLAS","Page 6":"Page 6","Page 6 — SEA/ATLAS":"Page 6 — SEA/ATLAS","Page 7":"Page 7","Page 7 — SEA/ATLAS":"Page 7 — SEA/ATLAS","Page 8":"Page 8","Page 8 — SEA/ATLAS":"Page 8 — SEA/ATLAS","Page 9":"Page 9","Page 9 — SEA/ATLAS":"Page 9 — SEA/ATLAS","Page 10":"Page 10","Page 10 — SEA/ATLAS":"Page 10 — SEA/ATLAS","Page 11":"Page 11","Page 11 — SEA/ATLAS":"Page 11 — SEA/ATLAS","Page 12":"Page 12","Page 12 — SEA/ATLAS":"Page 12 — SEA/ATLAS","Page 13":"Page 13","Page 13 — SEA/ATLAS":"Page 13 — SEA/ATLAS","Page 14":"Page 14","Page 14 — SEA/ATLAS":"Page 14 — SEA/ATLAS","Page 15":"Page 15","Page 15 — SEA/ATLAS":"Page 15 — SEA/ATLAS","Page 16":"Page 16","Page 16 — SEA/ATLAS":"Page 16 — SEA/ATLAS","Page 17":"Page 17","Page 17 — SEA/ATLAS":"Page 17 — SEA/ATLAS","Page 18":"Page 18","Page 18 — SEA/ATLAS":"Page 18 — SEA/ATLAS","Page 19":"Page 19","Page 19 — SEA/ATLAS":"Page 19 — SEA/ATLAS","Page 20":"Page 20","Page 20 — SEA/ATLAS":"Page 20 — SEA/ATLAS","Chemistry Studio":"Chemistry Studio","This site is a personal project. Page 2 is open; pages 3 to 20 are locked and will open later.":"This site is a personal project. Page 2 is open; pages 3 to 20 are locked and will open later."},"fr":{"Home":"Accueil","Pages":"Pages","Coming soon":"Bientôt","This page is not ready yet. Please come back later.":"Cette page n'est pas encore prête. Revenez plus tard.","Supported languages":"Langues prises en charge","Open menu":"Ouvrir le menu","Site menu":"Menu du site","Language":"Langue","20 pages":"20 pages","A field guide to fourteen countries":"Guide de quatorze pays","Home — SEA/ATLAS":"Accueil — SEA/ATLAS","Back to home":"Retour à l'accueil","Terms and legal policy":"Conditions et mentions légales","Founder: Minh Trúc":"Fondateur : Minh Trúc","Facebook":"Facebook","Tik Tok":"TikTok","Using this site means you accept these terms. Content is for information and learning.":"Utiliser ce site vaut acceptation de ces conditions. Le contenu est destiné à l'information et à l'apprentissage.","Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.":"Votre choix de langue est enregistré dans votre navigateur (sea-atlas-lang) pour synchroniser les pages. Nous ne collectons pas de données personnelles et n'utilisons pas de cookies de suivi.","Page 2":"Page 2","Page 2 — SEA/ATLAS":"Page 2 — SEA/ATLAS","Page 3":"Page 3","Page 3 — SEA/ATLAS":"Page 3 — SEA/ATLAS","Page 4":"Page 4","Page 4 — SEA/ATLAS":"Page 4 — SEA/ATLAS","Page 5":"Page 5","Page 5 — SEA/ATLAS":"Page 5 — SEA/ATLAS","Page 6":"Page 6","Page 6 — SEA/ATLAS":"Page 6 — SEA/ATLAS","Page 7":"Page 7","Page 7 — SEA/ATLAS":"Page 7 — SEA/ATLAS","Page 8":"Page 8","Page 8 — SEA/ATLAS":"Page 8 — SEA/ATLAS","Page 9":"Page 9","Page 9 — SEA/ATLAS":"Page 9 — SEA/ATLAS","Page 10":"Page 10","Page 10 — SEA/ATLAS":"Page 10 — SEA/ATLAS","Page 11":"Page 11","Page 11 — SEA/ATLAS":"Page 11 — SEA/ATLAS","Page 12":"Page 12","Page 12 — SEA/ATLAS":"Page 12 — SEA/ATLAS","Page 13":"Page 13","Page 13 — SEA/ATLAS":"Page 13 — SEA/ATLAS","Page 14":"Page 14","Page 14 — SEA/ATLAS":"Page 14 — SEA/ATLAS","Page 15":"Page 15","Page 15 — SEA/ATLAS":"Page 15 — SEA/ATLAS","Page 16":"Page 16","Page 16 — SEA/ATLAS":"Page 16 — SEA/ATLAS","Page 17":"Page 17","Page 17 — SEA/ATLAS":"Page 17 — SEA/ATLAS","Page 18":"Page 18","Page 18 — SEA/ATLAS":"Page 18 — SEA/ATLAS","Page 19":"Page 19","Page 19 — SEA/ATLAS":"Page 19 — SEA/ATLAS","Page 20":"Page 20","Page 20 — SEA/ATLAS":"Page 20 — SEA/ATLAS","Chemistry Studio":"Studio de chimie","This site is a personal project. Page 2 is open; pages 3 to 20 are locked and will open later.":"Ce site est un projet personnel. La page 2 est ouverte ; les pages 3 à 20 sont verrouillées et ouvriront plus tard."},"ru":{"Home":"Главная","Pages":"Страницы","Coming soon":"Скоро","This page is not ready yet. Please come back later.":"Эта страница ещё не готова. Возвращайтесь позже.","Supported languages":"Поддерживаемые языки","Open menu":"Открыть меню","Site menu":"Меню сайта","Language":"Язык","20 pages":"20 страниц","A field guide to fourteen countries":"Справочник по четырнадцати странам","Home — SEA/ATLAS":"Главная — SEA/ATLAS","Back to home":"На главную","Terms and legal policy":"Условия и правовая политика","Founder: Minh Trúc":"Основатель: Minh Trúc","Facebook":"Facebook","Tik Tok":"TikTok","Using this site means you accept these terms. Content is for information and learning.":"Использование сайта означает принятие этих условий. Материалы предназначены для информации и учёбы.","Your language choice is saved in your browser (sea-atlas-lang) so pages stay in sync. We do not collect personal data or use cookies for tracking.":"Выбор языка сохраняется в вашем браузере (sea-atlas-lang), чтобы страницы оставались синхронными. Мы не собираем личные данные и не используем отслеживающие cookie.","Page 2":"Страница 2","Page 2 — SEA/ATLAS":"Страница 2 — SEA/ATLAS","Page 3":"Страница 3","Page 3 — SEA/ATLAS":"Страница 3 — SEA/ATLAS","Page 4":"Страница 4","Page 4 — SEA/ATLAS":"Страница 4 — SEA/ATLAS","Page 5":"Страница 5","Page 5 — SEA/ATLAS":"Страница 5 — SEA/ATLAS","Page 6":"Страница 6","Page 6 — SEA/ATLAS":"Страница 6 — SEA/ATLAS","Page 7":"Страница 7","Page 7 — SEA/ATLAS":"Страница 7 — SEA/ATLAS","Page 8":"Страница 8","Page 8 — SEA/ATLAS":"Страница 8 — SEA/ATLAS","Page 9":"Страница 9","Page 9 — SEA/ATLAS":"Страница 9 — SEA/ATLAS","Page 10":"Страница 10","Page 10 — SEA/ATLAS":"Страница 10 — SEA/ATLAS","Page 11":"Страница 11","Page 11 — SEA/ATLAS":"Страница 11 — SEA/ATLAS","Page 12":"Страница 12","Page 12 — SEA/ATLAS":"Страница 12 — SEA/ATLAS","Page 13":"Страница 13","Page 13 — SEA/ATLAS":"Страница 13 — SEA/ATLAS","Page 14":"Страница 14","Page 14 — SEA/ATLAS":"Страница 14 — SEA/ATLAS","Page 15":"Страница 15","Page 15 — SEA/ATLAS":"Страница 15 — SEA/ATLAS","Page 16":"Страница 16","Page 16 — SEA/ATLAS":"Страница 16 — SEA/ATLAS","Page 17":"Страница 17","Page 17 — SEA/ATLAS":"Страница 17 — SEA/ATLAS","Page 18":"Страница 18","Page 18 — SEA/ATLAS":"Страница 18 — SEA/ATLAS","Page 19":"Страница 19","Page 19 — SEA/ATLAS":"Страница 19 — SEA/ATLAS","Page 20":"Страница 20","Page 20 — SEA/ATLAS":"Страница 20 — SEA/ATLAS","Chemistry Studio":"Химическая студия","This site is a personal project. Page 2 is open; pages 3 to 20 are locked and will open later.":"Этот сайт — личный проект. Страница 2 открыта; страницы 3–20 закрыты и откроются позже."}};
+;(function () {
+  var LANGS = ["vi", "en", "fr", "ru"];
+  var lang = "en";
+  try { lang = window.localStorage.getItem("sea-atlas-lang") || "en"; } catch (e) {}
+  if (LANGS.indexOf(lang) < 0) { lang = "en"; }
+  var dict = window.I18N;
+  var TITLE_KEY = document.body.getAttribute("data-title-key") || "Home \u2014 SEA/ATLAS";
+  function setLang(code) {
+    lang = LANGS.indexOf(code) >= 0 ? code : "en";
+    try { window.localStorage.setItem("sea-atlas-lang", lang); } catch (e) {}
+    document.documentElement.lang = lang;
+    var d = dict[lang] || {};
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
+      var k = el.getAttribute("data-i18n");
+      if (d[k]) { el.textContent = d[k]; }
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-aria]"), function (el) {
+      var k = el.getAttribute("data-i18n-aria");
+      if (d[k]) { el.setAttribute("aria-label", d[k]); }
+    });
+    if (d[TITLE_KEY]) { document.title = d[TITLE_KEY]; }
+    Array.prototype.forEach.call(document.querySelectorAll(".rail__lang button"), function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
+    });
   }
-};
-/* Background and credit labels used by the editor and by generated source slides. */
-Object.assign(SEA_UI.en, {
-  "Background image": "Background image", "Background image URL": "Background image URL", "Background gradient": "Background gradient",
-  "No gradient": "No gradient", "Accent gradient": "Accent gradient", "Paper gradient": "Paper gradient", "Ink gradient": "Ink gradient",
-  "Background opacity": "Background opacity", "Background contrast": "Background contrast", "Session sources": "Session sources", "Image credits": "Image credits",
-  "Rotate the device for a larger slide": "Rotate the device for a larger slide"
-});
-Object.assign(SEA_UI.vi, {
-  "Background image": "Ảnh nền", "Background image URL": "Đường dẫn ảnh nền", "Background gradient": "Nền chuyển màu",
-  "No gradient": "Không chuyển màu", "Accent gradient": "Chuyển màu nhấn", "Paper gradient": "Chuyển màu giấy", "Ink gradient": "Chuyển màu mực",
-  "Background opacity": "Độ mờ nền", "Background contrast": "Độ tương phản nền", "Session sources": "Nguồn trong phiên", "Image credits": "Ghi công ảnh",
-  "Rotate the device for a larger slide": "Xoay ngang thiết bị để xem slide lớn hơn"
-});
-Object.assign(SEA_UI.fr, {
-  "Background image": "Image de fond", "Background image URL": "URL de l’image de fond", "Background gradient": "Dégradé de fond",
-  "No gradient": "Sans dégradé", "Accent gradient": "Dégradé d’accent", "Paper gradient": "Dégradé papier", "Ink gradient": "Dégradé encre",
-  "Background opacity": "Opacité du fond", "Background contrast": "Contraste du fond", "Session sources": "Sources de la séance", "Image credits": "Crédits photo",
-  "Rotate the device for a larger slide": "Tournez l’appareil pour agrandir la diapositive"
-});
-Object.assign(SEA_UI.ru, {
-  "Background image": "Фоновое изображение", "Background image URL": "Ссылка на фоновое изображение", "Background gradient": "Градиент фона",
-  "No gradient": "Без градиента", "Accent gradient": "Акцентный градиент", "Paper gradient": "Бумажный градиент", "Ink gradient": "Чернильный градиент",
-  "Background opacity": "Непрозрачность фона", "Background contrast": "Контраст фона", "Session sources": "Источники сессии", "Image credits": "Авторы фотографий",
-  "Rotate the device for a larger slide": "Поверните устройство, чтобы увеличить слайд"
-});
+  Array.prototype.forEach.call(document.querySelectorAll(".rail__lang button"), function (b) {
+    b.addEventListener("click", function () { setLang(b.getAttribute("data-lang")); });
+  });
+  var rail = document.getElementById("rail");
+  var scrim = document.getElementById("rail-scrim");
+  var toggle = document.getElementById("menu-toggle");
+  function setOpen(open) {
+    rail.classList.toggle("is-open", open);
+    scrim.classList.toggle("is-open", open);
+    document.body.classList.toggle("drawer-open", open);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  toggle.addEventListener("click", function () { setOpen(!rail.classList.contains("is-open")); });
+  scrim.addEventListener("click", function () { setOpen(false); });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && rail.classList.contains("is-open")) { setOpen(false); toggle.focus(); }
+  });
+  setLang(lang);
+})();
 </script>
-<script src="assets/js/presentation-demo.js?v=20261214f"></script>
-<script src="assets/js/presentation-editor-demo.js?v=20261214f"></script>
-<script src="assets/js/presentation-export-demo.js?v=20261214f"></script>
 </body>
 </html>
