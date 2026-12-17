@@ -5,10 +5,9 @@ Personal class project site: https://minhtruk.github.io/119/
 Pages:
 - `1.html` — SEA/Atlas: the 14-country field guide (single source of country content).
 - `2.html` — Chemistry Studio.
-- `3.html` — Presentation Studio (11 slides per country, PDF/Markdown/TXT/DOCX script export).
-- `4.html` — Presentation Studio DEMO (12 slides per country, with Economy).
-- `5.html` — Presentation Studio TESTING: same studio as 4.html plus a testing panel (dashboard, rubric /10, gerund and ASEAN-vocabulary checks, Q&A, team table, Now I Can, export tests, all-country audit). No unlock code. Edits are stored separately (`sea-atlas-deck-test:v3:`) and never overwrite 3.html or 4.html data.
+- `3.html`, `4.html`, `5.html` — locked "Coming soon" pages. They held Presentation Studio, Presentation Studio DEMO and Presentation Studio TESTING. Their content was removed on 2026-12-17 and stays in git history.
+- `6.html` to `20.html` — locked "Coming soon" pages.
 
-Static site, no build step. Open `5.html` directly on GitHub Pages.
+Static site, no build step. Open `index.html` directly on GitHub Pages. Only pages 1 and 2 are open; pages 3 to 20 are locked.
 
-Testing notes and known limits: see `CHANGELOG.md`.
+History and earlier testing notes: see `CHANGELOG.md`.

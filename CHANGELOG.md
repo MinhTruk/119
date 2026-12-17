@@ -1,5 +1,12 @@
 # Changelog
 
+## Pages 3, 4 and 5 locked (2026-12-17)
+
+- `3.html`, `4.html`, `5.html`: all Presentation Studio content removed. Each page is now the same locked "Coming soon" page as `6.html`, with its own page number and active menu item.
+- `index.html`: the three Presentation Studio items (3, 4, 5) now show as locked in the page menu and on the home grid, with a lock icon and "Coming soon". The footer and meta description now say pages 3 to 20 are locked.
+- `README.md`: page list updated to match.
+- The earlier Presentation Studio code stays in git history before commit `0662a2c`.
+
 ## 5.html — Presentation Studio TESTING (2026-12-14)
 
 Added `5.html`: the TESTING version of THE COLOURS OF ASEAN – PRESENTATION STUDIO.
